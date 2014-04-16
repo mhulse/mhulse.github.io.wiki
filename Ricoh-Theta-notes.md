@@ -16,3 +16,5 @@
 <blockquote data-width="500" data-height="375" class="ricoh-theta-spherical-image" >Intelligent Drive Simulator #theta360 - <a href="https://theta360.com/s/Aet" target="_blank">Spherical Image - RICOH THETA</a></blockquote>
 <script async src="https://theta360.com/widgets.js" charset="utf-8"></script>
 ```
+
+Looks like it uses Flash for those that support it and HTML5 for mobile devices that don't like Flash.
