@@ -8,6 +8,8 @@
 
  For some reason, this gives me a precise grid (i.e., the lines match the document grid).
 
+ Once you have a grid, select: Object >> Live Paint >> Make
+
 1. If everything is setup correctly, your document grid, live paint grid and document guides should line up precisely:
 
  ![screen shot 2014-06-01 at 6 46 36 pm](https://cloud.githubusercontent.com/assets/218624/3143389/d582ea96-e9f7-11e3-9239-f5aa875bdd26.png)
