@@ -10,7 +10,7 @@
 
  Once you have a grid, select: Object >> Live Paint >> Make
 
- **IMPORTANT:** Get rid of the stroke on the rectangle as early as possible. I think I've noticed oddness when making a Live Paint object when the grid had a stroke.
+ **IMPORTANT:** Get rid of the stroke on the rectangle as early as possible. I think I've noticed oddness when making a Live Paint object when the grid had a stroke. If all goes well, you should be able to turn on and off "Pixel Preview" without any aliasing of painted grid elements.
 
 1. If everything is setup correctly, your document grid, live paint grid and document guides should line up precisely:
 
