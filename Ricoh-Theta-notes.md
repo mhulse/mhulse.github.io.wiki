@@ -1,4 +1,24 @@
-## Sharing
+### Q: How to connect to Theta via command line?
+
+Use [gphoto2](http://www.gphoto.org/proj/gphoto2/)
+
+Some tips can be found here: [Play with Ricoh THETA w/o Smartphones](http://mimosa-pudica.net/ricoh-theta.html)
+
+Unfortunately, I wasn't able to get it to work on my computer. I've filed an issue here:
+
+* [[Gphoto-user] Ricoh Theta: PTIP: Connection refused](http://sourceforge.net/p/gphoto/mailman/message/32241059/)
+
+More info to come.
+
+### Q: How to load the Theta as a mounted hard drive?
+
+Looking through older threads via this group, I found a link to this page:
+
+http://goo.gl/kf2ejx
+
+It says that the Ricoh Theta can be mounted as a "mass storage device"!
+
+> Approach is simple. "Connecting the USB while pressing the shutter button and WiFi". If successful, LED shutter part is blinking red, THETA will be recognized as a USB mass storage.
 
 ### Q: Can one upload pano to Theta's site without using Facebook?
 
