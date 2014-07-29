@@ -1,5 +1,3 @@
-Generating Pygment test files:
-
 ```bash
 # Create a test file in desired location with code you want to highlight.
 # I'm using `virtualenvwrapper` with `pygments`, so:
