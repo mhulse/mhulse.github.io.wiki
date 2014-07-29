@@ -1,3 +1,5 @@
+**IMPORTANT!!!** Always turn on "Automatically write changes to XMP" in the catalog settings (i.e., when creating a new catalog, the first thing you should do is turn this setting **on**).
+
 ![screen shot 2014-07-26 at 6 00 20 pm](https://cloud.githubusercontent.com/assets/218624/3730559/012b0a02-16d5-11e4-974a-6baaf0e2ebe2.png)
 ![screen shot 2014-07-26 at 6 00 23 pm](https://cloud.githubusercontent.com/assets/218624/3730565/01592162-16d5-11e4-8495-b50ad92460c2.png)
 ![screen shot 2014-07-26 at 6 00 25 pm](https://cloud.githubusercontent.com/assets/218624/3730561/0145970a-16d5-11e4-9616-d70c61eb18c0.png)
