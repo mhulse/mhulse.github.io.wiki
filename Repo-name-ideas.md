@@ -40,3 +40,4 @@ Data:
 * Yin Yang: Up the Yin Yang!
 * Wazoo: American version of above: Up the wazoo!
 * Badass harmonica (http://youtu.be/lyuwBW9lNa8)
+* ManBearPig: 50% Man, 50% Bear and 50% Pig.
