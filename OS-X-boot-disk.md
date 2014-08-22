@@ -1,7 +1,7 @@
 ### Making boot disk:
 
 1. Visit and follow: http://www.macworld.com/article/2055589/how-to-format-a-startup-drive-for-a-mac.html (apply steps to at least 8GB thumb drive).
-1. Follow steps here: http://www.macworld.com/article/2056561/how-to-make-a-bootable-mavericks-install-drive.html (basically, have "Untitled" drive mounted and run: `sudo /Applications/Install\ OS\ X\ Mavericks.app/Contents/Resources/createinstallmedia --volume /Volumes/Untitled --applicationpath /Applications/Install\ OS\ X\ Mavericks.app --nointeraction`
+1. Follow steps here: http://www.macworld.com/article/2056561/how-to-make-a-bootable-mavericks-install-drive.html TL;DR: Have "Untitled" drive mounted and run: `sudo /Applications/Install\ OS\ X\ Mavericks.app/Contents/Resources/createinstallmedia --volume /Volumes/Untitled --applicationpath /Applications/Install\ OS\ X\ Mavericks.app --nointeraction`
 
 ### Fresh install:
 
