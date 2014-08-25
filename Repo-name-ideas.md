@@ -15,6 +15,10 @@ Episodes that I could pull a gif from:
 1. Season 3, ep. 22: Angel's in the police interrogation room and spells out the name R-O-C-K-F-O-R-D. Could be good gif if the repo name was Rockford.]
 1. IIRC, season 2, ep 1 (two parter) has some good Rockfordisms.
 
+### Raising Arizona:
+
+> Maybe it was Utah.
+
 ### More Star Trek
 
 Data:
