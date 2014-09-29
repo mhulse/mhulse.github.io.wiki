@@ -2,7 +2,9 @@
 
 ---
 
-[This page/site](http://www.globalstewards.org/junkmail.htm) has a lot of good tips and links.
+[This site](http://www.globalstewards.org) has a lot of good tips and links:
+
+* [Stop Junk Mail at Home and Work (and switch the rest to paperless!)](http://www.globalstewards.org/junkmail.htm)
 
 ### [DMAchoice](https://www.dmachoice.org/index.php):
 
