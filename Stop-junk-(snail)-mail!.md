@@ -2,6 +2,8 @@
 
 ---
 
+[This page/site](http://www.globalstewards.org/junkmail.htm) has a lot of good tips and links.
+
 ### [DMAchoice](https://www.dmachoice.org/index.php):
 
 Create an account at DMAchoice, add addresses (home, work, P.O. Box, other) via your profile and then turn off junk mail (for all addresses) for each category of junk mail:
