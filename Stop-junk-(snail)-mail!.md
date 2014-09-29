@@ -6,6 +6,8 @@
 
 * [Stop Junk Mail at Home and Work (and switch the rest to paperless!)](http://www.globalstewards.org/junkmail.htm)
 
+---
+
 ### [DMAchoice](https://www.dmachoice.org/index.php):
 
 Create an account at DMAchoice, add addresses (home, work, P.O. Box, other) via your profile and then turn off junk mail (for all addresses) for each category of junk mail:
