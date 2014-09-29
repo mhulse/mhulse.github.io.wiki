@@ -1,3 +1,7 @@
+**SEE ALSO:** [[Stop junk (snail) mail!]]
+
+---
+
 To freeze credit reports, visit 3 major credit reporting sites:
 
 1. <https://freeze.transunion.com>  
