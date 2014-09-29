@@ -1,4 +1,6 @@
-**SEE ALSO:** 
+**SEE ALSO:** [[Placing credit freezes]]
+
+---
 
 ### [DMAchoice](https://www.dmachoice.org/index.php):
 
