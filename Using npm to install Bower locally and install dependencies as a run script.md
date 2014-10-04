@@ -69,7 +69,7 @@ When all is said and done, this is what your `bower.json` file should look like:
 
 ```bash
 {
-  "name": "foo",
+  "name": "bower",
   "devDependencies": {}
 }
 ```
@@ -84,7 +84,7 @@ Using Bower‘s `--save-dev` flag, this will save the package information to you
 
 ```bash
 {
-  "name": "foo",
+  "name": "bower",
   "devDependencies": {
     "normalize-css": "~3.0.2"
   }
