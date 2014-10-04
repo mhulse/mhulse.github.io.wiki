@@ -124,7 +124,8 @@ $ npm run bower install
 If you were to take the complete json files listed above, put them in `foo/`, then you could run:
 
 ```bash
-npm install
-npm run bower install
+$ cd foo
+$ npm install
+$ npm run bower install
 ```
 Done!
