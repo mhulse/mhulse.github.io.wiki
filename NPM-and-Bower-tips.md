@@ -118,3 +118,13 @@ Install local Bower dependencies (via npm):
 # Use this if using bower.json for first time:
 $ npm run bower install
 ```
+
+### Belated TL;DR:
+
+If you were to take the complete json files listed above, put them in `foo/`, then you could run:
+
+```bash
+npm install
+npm run bower install
+```
+Done!
