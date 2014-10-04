@@ -95,7 +95,12 @@ Note that when running scripts via npm, if you need to pass flags to said script
 
 ```bash
 # The Bower version:
-$ npm run bower -- -v
+$ npm run bower -- -v
+
+> npm@0.0.0 bower /Volumes/storage/Users/mhulse/Desktop/foo
+> bower -v
+
+1.3.12
 ```
 
 That’s it!
