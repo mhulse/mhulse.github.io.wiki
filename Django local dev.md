@@ -161,7 +161,7 @@ part_number = models.IntegerField(null=True, blank=True,)
 
 If you notice that your model fields are not very well organized (like, the description field is on the top), well, we can fix that too! Crack open `admin.py`.
 
-There’s a ton you can do here. More than I can list. Here’s the docs.
+There’s a ton you can do here. More than I can list. [Here’s the docs](https://docs.djangoproject.com/en/dev/ref/contrib/admin/).
 
 One example would be an “inline” model (this means, having one model show inside another model, which allows you to add an unlimited (by default) number of child entries inside of another model.
 
