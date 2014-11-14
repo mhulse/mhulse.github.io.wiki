@@ -65,6 +65,26 @@ Create your app:
 $ python manage.py startapp baz
 ```
 
+Here’s what things should look like now:
+
+```bash
+FOO/
+  └──manage.py
+  └──baz/
+      └──migrations/
+      └──__init__.py
+      └──admin.py
+      └──models.py
+      └──tests.py
+      └──views.py
+  └──FOO/
+      └──__init__.py
+      └──__init__.py
+      └──settings.py
+      └──urls.py
+      └──wsgi.py
+```
+
 Create tables in the database for existing boilerplate apps (like the admin):
 
 ```bash
@@ -141,4 +161,57 @@ part_number = models.IntegerField(null=True, blank=True,)
 
 If you notice that your model fields are not very well organized (like, the description field is on the top), well, we can fix that too! Crack open `admin.py`.
 
+There’s a ton you can do here. More than I can list. Here’s the docs.
 
+One example would be an “inline” model (this means, having one model show inside another model, which allows you to add an unlimited (by default) number of child entries inside of another model.
+
+For example, here’s a mode:
+
+```python
+class Quote(Base):
+    
+    name = models.CharField(max_length=255, blank=True)
+    
+    quote = models.ForeignKey('Lead', blank=True, null=True,)
+```
+
+In `admin.py`, do this:
+
+```
+from django.contrib import admin
+from baz.models import *
+
+class QuoteAdminInline(admin.TabularInline):
+    
+    #----------------------------------
+    # Fields:
+    #----------------------------------
+    
+    fields = (
+        'name',
+        'notes',
+    )
+    
+    model = Quote
+    
+    extra = 1
+
+class LeadAdmin(admin.ModelAdmin):
+    
+    inlines = [
+        QuoteAdminInline,
+    ]
+
+class QuoteAdmin(admin.ModelAdmin):
+    
+    pass
+
+admin.site.register(Lead, LeadAdmin)
+admin.site.register(Quote, QuoteAdmin)
+```
+
+Now you should get this:
+
+![screen shot 2014-11-13 at 11 11 40 pm](https://cloud.githubusercontent.com/assets/218624/5042471/7f31c260-6b8a-11e4-806b-21f40ec56026.png)
+
+That‘s an inline model. You can now add as many dynamic entries as you want. :+1:
