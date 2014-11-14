@@ -177,7 +177,7 @@ class Quote(Base):
 
 In `admin.py`, do this:
 
-```
+```python
 from django.contrib import admin
 from baz.models import *
 
