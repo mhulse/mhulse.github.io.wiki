@@ -139,3 +139,6 @@ If you see any form labels that are **bold**, that means they are **required**; 
 part_number = models.IntegerField(null=True, blank=True,)
 ```
 
+If you notice that your model fields are not very well organized (like, the description field is on the top), well, we can fix that too! Crack open `admin.py`.
+
+
