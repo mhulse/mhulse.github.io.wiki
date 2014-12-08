@@ -4,7 +4,7 @@
 
 ### Star Wars:
 
-["nerf herder"](https://www.youtube.com/watch?v=SSwyNN7ms00)
+Use ["nerf herder"](https://www.youtube.com/watch?v=SSwyNN7ms00) and/or some other good clips [found here](https://www.youtube.com/watch?v=p1BlfldOnjI).
 
 ### Brewster Millions:
 
