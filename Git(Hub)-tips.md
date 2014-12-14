@@ -14,7 +14,11 @@ $ git fetch upstream
 $ git checkout master
 # Merge:
 $ git merge upstream/master
+# Check status:
+$ git remote update && git status
 ```
+
+At this point, you’ll want to commit/sync any changes you just pulled from upstream.
 
 * [Configuring a remote for a fork](https://help.github.com/articles/configuring-a-remote-for-a-fork/)
 * [Syncing a fork](https://help.github.com/articles/syncing-a-fork/)
