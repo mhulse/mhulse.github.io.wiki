@@ -26,7 +26,7 @@ Make virtual environment:
 ```bash
 $ mkvirtualenv FOO
 # Python 3:
-mkvirtualenv --python=/usr/local/bin/python3 FOO
+$ mkvirtualenv --python=/usr/local/bin/python3 FOO
 ```
 
 This will activate the environment.
