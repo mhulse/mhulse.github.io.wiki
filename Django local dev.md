@@ -1,4 +1,19 @@
-Assuming you have your environment already setup.
+Assuming you already have your environment setup.
+
+---
+
+**Note:** You should use Python 3; install using:
+
+```bash
+# List available packages:
+$ brew search python
+# Install python3 package:
+$ brew install python3
+# Check python version:
+$ python3 --version
+```
+
+---
 
 Navigate to your local development location:
 
