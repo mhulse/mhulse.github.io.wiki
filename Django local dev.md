@@ -29,7 +29,14 @@ $ mkvirtualenv FOO
 $ mkvirtualenv --python=/usr/local/bin/python3 FOO
 ```
 
-This will activate the environment.
+This will create and activate the environment.
+
+Check Python version:
+
+```bash
+$ python -V
+Python 3.4.2
+```
 
 Exit the environment using:
 
