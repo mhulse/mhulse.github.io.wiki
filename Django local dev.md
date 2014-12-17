@@ -1,8 +1,10 @@
-Assuming you already have your environment setup.
+Before installation, check your python version and path for comparison’s sake.
 
----
+Details here:
 
-**Note:** You should use Python 3; install using:
+[Homebrew and Python](https://github.com/mxcl/homebrew/wiki/Homebrew-and-Python)
+
+Install Python `3.x` using Homebrew:
 
 ```bash
 # List available packages:
@@ -13,9 +15,109 @@ $ brew install python3
 $ python3 --version
 ```
 
----
+Cool factor: `pip3` comes with `$ brew install python`! Nice!
 
-Navigate to your local development location:
+**IMPORTANT:** Python `3.x` comes with `pip3`. Python `2.x` comes with plain ol’ `pip`. **If using Python `3.x`, use `pip3`**.
+
+Now you could check/compare stuff by running:
+
+```bash
+$ which python
+/usr/bin/python
+```
+
+The above is the brew python.
+
+... or:
+
+```bash
+$ python3
+Python 3.4.2 (default, Oct 19 2014, 17:55:38) 
+[GCC 4.2.1 Compatible Apple LLVM 6.0 (clang-600.0.54)] on darwin
+Type "help", "copyright", "credits" or "license" for more information.
+>>> 
+```
+
+... which will start the interactive python interpreter and show you the version number (among other things).
+
+Also, this:
+
+```bash
+$ brew info python3
+```
+
+... will give you lots of details as well.
+
+Next, install `virtualenv` and `virtualenvwrapper`.
+
+Some good instructions found here:
+
+[Installing Pip, Virtualenv & VirtualenvWrapper on OS X](https://jamiecurle.co.uk/blog/installing-pip-virtualenv-and-virtualenvwrapper-on-os-x/)
+
+```bash
+pip3 install virtualenv 
+```
+
+Once done, you can see if it’s installed via:
+
+```bash
+$ pip3 freeze
+```
+
+You can also type:
+
+```bash
+$ which virtualenv
+/usr/local/bin/virtualenv
+```
+
+... or:
+
+```bash
+$ virtualenv
+You must provide a DEST_DIR
+Usage: virtualenv [OPTIONS] DEST_DIR
+...
+```
+
+Next, install `virtualenvwrapper`:
+
+```bash
+pip install virtualenvwrapper
+```
+
+Setup your `virtualenvs` folder.
+
+```bash
+cd; mkdir .virtualenvs
+```
+
+Add these lines to your `.bash_profile`:
+
+```bash
+# Python virtual environments:
+# https://github.com/registerguard/registerguard.github.com/wiki/Install-python,-virtualenv,-virtualenvwrapper-in-a-brew-environment
+export WORKON_HOME=$HOME/.virtualenvs
+#export WORKON_HOME=/tmp/foo/.virtualenvs
+export VIRTUALENVWRAPPER_VIRTUALENV_ARGS='--no-site-packages'
+export PIP_VIRTUALENV_BASE=$WORKON_HOME
+export PIP_RESPECT_VIRTUALENV=true
+if [[ -r /usr/local/bin/virtualenvwrapper.sh ]]; then
+    source /usr/local/bin/virtualenvwrapper.sh
+else
+    echo "WARNING: Can't find virtualenvwrapper.sh"
+fi
+```
+
+Open a new terminal window and type:
+
+```bash
+$ mkvirtualenv
+```
+
+... to see if everything is setup properly.
+
+Now, navigate to your local development location:
 
 ```bash
 $ cd dev/
