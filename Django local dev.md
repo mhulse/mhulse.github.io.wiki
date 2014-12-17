@@ -24,9 +24,9 @@ $ cd dev/
 Make virtual environment:
 
 ```bash
-$ mkvirtualenv FOO
+$ mkvirtualenv FOO --no-site-packages
 # Python 3:
-$ mkvirtualenv --python=/usr/local/bin/python3 FOO
+$ mkvirtualenv --python=/usr/local/bin/python3 FOO --no-site-packages
 ```
 
 This will create and activate the environment.
