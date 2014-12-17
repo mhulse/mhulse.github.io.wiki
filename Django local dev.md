@@ -86,7 +86,22 @@ Next, install `virtualenvwrapper`:
 pip3 install virtualenvwrapper
 ```
 
-Setup your `virtualenvs` folder.
+Once that’s complete, check out what’s installed globally:
+
+```bash
+$ pip3 list
+argparse (1.3.0)
+pbr (0.10.3)
+pip (1.5.6)
+setuptools (2.1)
+six (1.8.0)
+stevedore (1.1.0)
+virtualenv (1.11.6)
+virtualenv-clone (0.2.5)
+virtualenvwrapper (4.3.1)
+```
+
+Now, setup your `virtualenvs` folder.
 
 ```bash
 cd; mkdir .virtualenvs
@@ -96,16 +111,17 @@ Add these lines to your `.bash_profile`:
 
 ```bash
 # Python virtual environments:
-# https://github.com/registerguard/registerguard.github.com/wiki/Install-python,-virtualenv,-virtualenvwrapper-in-a-brew-environment
 export WORKON_HOME=$HOME/.virtualenvs
-#export WORKON_HOME=/tmp/foo/.virtualenvs
+export VIRTUALENVWRAPPER_VIRTUALENV=`which virtualenv`
 export VIRTUALENVWRAPPER_VIRTUALENV_ARGS='--no-site-packages'
+export VIRTUALENVWRAPPER_PYTHON=`which python3`
 export PIP_VIRTUALENV_BASE=$WORKON_HOME
 export PIP_RESPECT_VIRTUALENV=true
 if [[ -r /usr/local/bin/virtualenvwrapper.sh ]]; then
-    source /usr/local/bin/virtualenvwrapper.sh
+  #source /usr/local/bin/virtualenvwrapper.sh
+  source `which virtualenvwrapper.sh`
 else
-    echo "WARNING: Can't find virtualenvwrapper.sh"
+  echo "WARNING: Can't find virtualenvwrapper.sh"
 fi
 ```
 
