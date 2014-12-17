@@ -83,7 +83,7 @@ Usage: virtualenv [OPTIONS] DEST_DIR
 Next, install `virtualenvwrapper`:
 
 ```bash
-pip install virtualenvwrapper
+pip3 install virtualenvwrapper
 ```
 
 Setup your `virtualenvs` folder.
@@ -161,7 +161,7 @@ $ workon
 With your `FOO` environment activated, install Django:
 
 ```bash
-$ pip install django
+$ pip3 install django
 ```
 
 Create the Django project:
