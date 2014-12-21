@@ -85,7 +85,7 @@ On your iOS device, back in the current network settings, do this:
 
 ### Test
 
-You should now be able to connect to your local machine’s `vhost`s using your mobile device using spoofed domain from above (i.e., <http://git.proxy>).
+You should now be able to connect to your local machine’s `vhost`s using your mobile device using spoofed domain from above (i.e., <http://git.proxy>); **note that the `http://` is required** when trying to connect from you i-device.
 
 ### Further reading
 
