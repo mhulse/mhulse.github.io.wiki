@@ -17,3 +17,15 @@
 ### 5) Use columns to track progress:
 
 ![gitban-05](https://cloud.githubusercontent.com/assets/218624/5590869/44d5bf08-90f7-11e4-8ab0-eb846a52c34a.png)
+
+I created the “GitBan” system for use at [The Register-Guard](http://registerguard.com/) to track development issues.
+
+## Links
+
+* [The Register-Guard on GitHub](https://github.com/registerguard)
+* [Wikipedia: Kanban (development)](http://en.wikipedia.org/wiki/Kanban_%28development%29)
+* [Wikipedia: Git (software)](http://en.wikipedia.org/wiki/Git_%28software%29)
+* [TechCrunch: What Exactly Is GitHub Anyway?](http://techcrunch.com/2012/07/14/what-exactly-is-github-anyway/)
+* [GitHub: Features](https://github.com/features)
+* [GitHub: Issues 2.0: The Next Generation](https://github.com/blog/831-issues-2-0-the-next-generation)
+
