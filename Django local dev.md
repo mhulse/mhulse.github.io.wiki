@@ -245,6 +245,8 @@ You should see this:
 
 ![it-worked](https://cloud.githubusercontent.com/assets/218624/5041334/3c1ba510-6b74-11e4-9964-5b6752ae5746.png)
 
+**Don’t forget to start your [Postgres database](http://postgresapp.com/)!**
+
 Next, [create your models](https://docs.djangoproject.com/en/dev/intro/tutorial01/#creating-models).
 
 Add app to the `INSTALLED_APPS` tuple in your project’s `settings.py`:
