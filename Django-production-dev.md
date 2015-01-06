@@ -1,0 +1,47 @@
+I'm on a WebFaction server, using Apache, Python 3.x and ModWsgi 3.x
+
+First, ssh to server and clone repo:
+
+```bash
+$ git clone https://mhulse@bitbucket.org/repower/repower.git
+```
+
+Next, [follow these steps](https://community.webfaction.com/questions/4253/simple-virtualenv-usage-with-django/10797) via the terminal:
+
+```bash
+$ PYTHONVER=3.3
+$ PYTHON=python${PYTHONVER}
+$ mkdir -p $HOME/{bin,tmp,lib/$PYTHON,.virtualenvs}
+$ easy_install-${PYTHONVER} pip
+$ pip3 install --user virtualenv
+$ pip3 install --user virtualenvwrapper
+```
+
+Add this to your `.bashrc` file:
+
+```apache
+# https://community.webfaction.com/questions/4253/simple-virtualenv-usage-with-django/10797
+PATH="$HOME/bin:$PATH"
+TEMP="$HOME/tmp"
+alias python=${PYTHON}
+export PYTHON=${PYTHON}
+export WORKON_HOME="$HOME/.virtualenvs"
+export VIRTUALENVWRAPPER_TMPDIR="$WORKON_HOME/tmp"
+export VIRTUALENVWRAPPER_VIRTUALENV=`which virtualenv`
+export VIRTUALENVWRAPPER_VIRTUALENV_ARGS='--no-site-packages'
+export VIRTUALENVWRAPPER_PYTHON=`which python3`
+export PIP_VIRTUALENV_BASE=$WORKON_HOME
+export PIP_RESPECT_VIRTUALENV=true
+if [[ -r `which virtualenvwrapper.sh` ]]; then
+	source `which virtualenvwrapper.sh`
+else
+	echo "WARNING: Can't find virtualenvwrapper.sh"
+fi
+```
+
+And reload things:
+
+```bash
+source $HOME/.bashrc
+hash -r
+```
