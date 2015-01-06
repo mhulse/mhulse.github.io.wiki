@@ -91,6 +91,18 @@ $ tail -f logs/user/error_repower.log
 
 Keep this tab open and keep tabs on server errors as this will help you debug your setup.
 
+### Application setup
+
+In the WebFaction control panel, setup a `mod_wsgi 4.2.8/Python 3.4` application and assign it to a website.
+
+In terminal, navigate to your app and delete the `htdocs` folder:
+
+```bash
+$ rm -r htdocs
+```
+
+
+
 
 ### Links
 
