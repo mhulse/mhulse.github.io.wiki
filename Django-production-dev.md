@@ -68,7 +68,14 @@ $ mkvirtualenv --python=/usr/local/bin/python3 repower --no-site-packages
 Navigate to your version controlled git-installed project and run:
 
 ```bash
-$ pip3 install 
+$ pip3 install -r requirements.txt
+```
+
+Restart apache:
+
+```bash
+$ ../apache2/bin/restart
+```
 
 ### Links
 
