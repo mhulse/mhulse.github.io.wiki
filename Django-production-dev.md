@@ -77,6 +77,15 @@ Restart apache:
 $ ../apache2/bin/restart
 ```
 
+Right about now is a good time to ssh into the server via a new terminal tab and run:
+
+```bash
+$ tail -f logs/user/error_repower.log
+```
+
+Keep this tab open and keep tabs on server errors as this will help you debug your setup.
+
+
 ### Links
 
 - [mbrochh / install_venv.sh](https://gist.github.com/mbrochh/8826147)
