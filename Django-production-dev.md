@@ -46,6 +46,12 @@ source $HOME/.bashrc
 hash -r
 ```
 
+Make a `virtualenv`:
+
+```bash
+$ mkvirtualenv --python=/usr/local/bin/python3 repower --no-site-packages
+```
+
 Add a `sitecustomize.py` to your `virtualenv`:
 
 ```bash
