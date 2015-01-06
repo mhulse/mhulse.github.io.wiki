@@ -13,8 +13,8 @@ $ PYTHONVER=3.3
 $ PYTHON=python${PYTHONVER}
 $ mkdir -p $HOME/{bin,tmp,lib/$PYTHON,.virtualenvs}
 $ easy_install-${PYTHONVER} pip
-$ pip3 install --user virtualenv
-$ pip3 install --user virtualenvwrapper
+$ pip3 install virtualenv --no-use-wheel
+$ pip3 install --install-option="--user" virtualenvwrapper --no-use-wheel
 ```
 
 Add this to your `.bashrc` file:
@@ -45,3 +45,31 @@ And reload things:
 source $HOME/.bashrc
 hash -r
 ```
+
+Add a `sitecustomize.py` to your `virtualenv`:
+
+```bash
+$ touch ~/.virtualenvs/repower/sitecustomize.py
+```
+
+While you're in there, append this to the `activate` file inside your virtualenv:
+
+```apache
+export DJANGO_SETTINGS_MODULE="repower.settings.production"
+echo $DJANGO_SETTINGS_MODULE
+```
+
+Now, back in your terminal, make an `virtualenv`:
+
+```bash
+$ mkvirtualenv --python=/usr/local/bin/python3 repower --no-site-packages
+```
+
+Navigate to your version controlled git-installed project and run:
+
+```bash
+$ pip3 install 
+
+### Links
+
+- [mbrochh / install_venv.sh](https://gist.github.com/mbrochh/8826147)
