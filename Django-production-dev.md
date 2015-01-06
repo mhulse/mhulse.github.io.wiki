@@ -65,10 +65,10 @@ export DJANGO_SETTINGS_MODULE="repower.settings.production"
 echo $DJANGO_SETTINGS_MODULE
 ```
 
-Now, back in your terminal, make an `virtualenv`:
+Activate your virtualenv:
 
 ```bash
-$ mkvirtualenv --python=/usr/local/bin/python3 repower --no-site-packages
+$ workon repower
 ```
 
 Navigate to your version controlled git-installed project and run:
