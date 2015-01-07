@@ -1,4 +1,4 @@
-I'm on a WebFaction server, using Apache, mod_wsgi 4.2.8/Python 3.4
+I'm on a [WebFaction](https://www.webfaction.com/?aid=10444) server, using Apache, mod_wsgi 4.2.8/Python 3.4
 
 First, ssh to server and clone repo:
 
