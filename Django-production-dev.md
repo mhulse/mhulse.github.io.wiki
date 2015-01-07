@@ -203,6 +203,20 @@ application = get_wsgi_application()
 
 Put the above in your project's `wsgi.py`.
 
+### Static files
+
+Create a `Static only (no .htaccess)` app:
+
+![screen shot 2015-01-06 at 10 31 39 pm](https://cloud.githubusercontent.com/assets/218624/5641800/d42e7e8c-95f3-11e4-93a4-ea6637061bcf.png)
+
+And add it to your existing website (no trailing slash on `/static`:
+
+![screen shot 2015-01-06 at 10 31 39 pm](https://cloud.githubusercontent.com/assets/218624/5641812/036caa8e-95f4-11e4-8d4a-cd5591f36b36.png)
+
+After a few minutes, you should be able to visit http://site.com/static
+
+...
+
 ### Links
 
 - [mbrochh / install_venv.sh](https://gist.github.com/mbrochh/8826147)
