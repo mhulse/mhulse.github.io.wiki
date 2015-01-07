@@ -91,7 +91,7 @@ Do this:
 
 ```bash
 $ ssh-keygen
-# No pass (or do, if you want)
+# No pass (though, it's recommended)
 $ chmod 644 ~/.ssh/id_rsa.pub
 $ ssh-agent bash
 $ ssh-add
@@ -118,6 +118,16 @@ You can use git or hg to connect to Bitbucket. Shell access is disabled.
 ```
 
  Verify that the command returns your account name.
+
+1. Add this to your repo's config:
+
+ ```text
+[remote "origin"]
+	url = git@bitbucket.org:repower/repower.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+```
+
+1. Log out and back in to the server. You should now be able to push/pull without passwords.
 
 * [Set up SSH for Git](https://confluence.atlassian.com/display/BITBUCKET/Set+up+SSH+for+Git)
 * [Easy Bitbucket push and pulls with ssh on webfaction.](http://madlabmg.com/2011/10/05/easy-bitbucket-push-and-pulls-with-ssh-on-webfaction/)
