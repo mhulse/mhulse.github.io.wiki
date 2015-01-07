@@ -215,7 +215,19 @@ And add it to your existing website (no trailing slash on `/static`:
 
 After a few minutes, you should be able to visit http://site.com/static
 
-...
+In your "common" or "base" settings file, use:
+
+```python
+STATIC_ROOT = join(dirname(dirname(SITE_ROOT)), 'repower_static')
+```
+
+Next, run:
+
+```bash
+$ python manage.py collectstatic
+```
+
+Boom!
 
 ### Links
 
