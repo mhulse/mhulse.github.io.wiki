@@ -93,6 +93,7 @@ $ ssh-keygen
 $ chmod 644 ~/.ssh/id_rsa.pub
 $ ssh-agent bash
 $ ssh-add
+```
 
 Now we need to add the public key to BitBucket
 
