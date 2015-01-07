@@ -2,7 +2,8 @@ I'm on a [WebFaction](https://www.webfaction.com/?aid=10444) server, using Apach
 
 ---
 
-### !!!!!!!!!! [USE Python3.4 `pyvenv`](https://github.com/mhulse/mhulse.github.io/wiki/WebFaction-Django-Python-tips-notes#pythons-venv) instead of the following !!!!!!!!!!
+### !!!!!!!!!! [USE Python3.4 `pyvenv`](https://github.com/mhulse/mhulse.github.io/wiki/WebFaction-Django-Python-tips-notes#pythons-venv)  
+instead of the following !!!!!!!!!!
 
 First, ssh to server and clone repo:
 
