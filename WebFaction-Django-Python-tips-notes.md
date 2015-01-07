@@ -85,6 +85,31 @@ Now you can use `pip` (in the `venv`) to install dependencies/packages.
 
 ---
 
+### Specify a default Django settings file using `pyvenv`
+
+Append this to `~/username/.virtualenvs/repower/bin/activate`:
+
+```bash
+export DJANGO_SETTINGS_MODULE="repower.settings.production"
+echo $DJANGO_SETTINGS_MODULE
+```
+
+And:
+
+```bash
+$ source ~/.bash_profile
+```
+
+Now, when activating the virtual environment, you'll see the settings echoed upon instantiation:
+
+```bash
+$ repower
+repower_root.settings.production
+(repower) [mhulse@web419 repower]$ source ~/.bash_profile 
+``` 
+
+---
+
 ### SSH key bitbucket
 
 Do this:
