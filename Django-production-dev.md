@@ -1,5 +1,9 @@
 I'm on a [WebFaction](https://www.webfaction.com/?aid=10444) server, using Apache, mod_wsgi 4.2.8/Python 3.4
 
+---
+
+# [USE Python3.4 `pyvenv`](https://github.com/mhulse/mhulse.github.io/wiki/WebFaction-Django-Python-tips-notes#pythons-venv) instead of the following!
+
 First, ssh to server and clone repo:
 
 ```bash
@@ -70,6 +74,8 @@ Activate your virtualenv:
 ```bash
 $ workon repower
 ```
+
+---
 
 Navigate to your version controlled git-installed project and run:
 
