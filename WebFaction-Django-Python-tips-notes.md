@@ -101,6 +101,23 @@ Now we need to add the public key to BitBucket
 
 1. Log in to Bitbucket.
 1. Click on your user icon and choose ‘Manage account‘ tab
-1. Under the ‘SSH keys‘ pane, do one of the following:
-    * Copy and paste `cat ~/.ssh/id_rsa.pub | pbcopy` the text from your public key file (`~/.ssh/id_rsa.pub`) into the text input box and click the ‘Add key’ button, or …
-    * Click the ‘Choose File‘ button, browse to your public key, then click the ‘Upload key‘ button
+1. Under the ‘SSH keys‘ pane, copy and paste `cat ~/.ssh/id_rsa.pub | pbcopy` the text from your public key file (`~/.ssh/id_rsa.pub`) into the text input box and click the ‘Add key’ button.
+1. In the `.ssh` directory, add a file named `config` (no extension) with these contents:
+
+ ```text
+Host bitbucket.org
+ IdentityFile ~/.ssh/id_rsa
+```
+
+1. Run `$ source ~/.bash_profile`
+1. Check if everything is working: `$ ssh -T git@bitbucket.org`; you should get this back:
+
+ ```text
+conq: logged in as tutorials.
+You can use git or hg to connect to Bitbucket. Shell access is disabled.
+```
+
+ Verify that the command returns your account name.
+
+* [Set up SSH for Git](https://confluence.atlassian.com/display/BITBUCKET/Set+up+SSH+for+Git)
+* [Easy Bitbucket push and pulls with ssh on webfaction.](http://madlabmg.com/2011/10/05/easy-bitbucket-push-and-pulls-with-ssh-on-webfaction/)
