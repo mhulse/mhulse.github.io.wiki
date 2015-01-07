@@ -156,3 +156,21 @@ You can use git or hg to connect to Bitbucket. Shell access is disabled.
 
 * [Set up SSH for Git](https://confluence.atlassian.com/display/BITBUCKET/Set+up+SSH+for+Git)
 * [Easy Bitbucket push and pulls with ssh on webfaction.](http://madlabmg.com/2011/10/05/easy-bitbucket-push-and-pulls-with-ssh-on-webfaction/)
+
+---
+
+### If you get `Address already in use: make_sock` …
+
+If you see:
+
+> Address already in use: make_sock: could not bind to address
+
+And there's a port number output, like `20261`, then, do this:
+
+```bash
+$ netstat -ltnp | grep ':20261'
+```
+
+Find the process number and `kill` it.
+
+---
