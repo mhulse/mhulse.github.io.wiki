@@ -83,6 +83,8 @@ $ repower
 
 Now you can use `pip` (in the `venv`) to install dependencies/packages.
 
+---
+
 ### SSH key bitbucket
 
 Do this:
