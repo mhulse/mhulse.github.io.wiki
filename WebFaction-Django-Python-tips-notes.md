@@ -1,5 +1,7 @@
 Misc. notes working my way through Django/Python dev setup on WebFaction.
 
+---
+
 ### Default Python:
 
 Add this to `.bash_profile`:
