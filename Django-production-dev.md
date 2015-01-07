@@ -229,6 +229,30 @@ $ python manage.py collectstatic
 
 Boom!
 
+### Database
+
+Assuming you already created that and have your `secrets.py` setup properly:
+
+```bash
+$ python manage.py migrate
+```
+
+### User
+
+Finally, create a super user so you can login to your admin:
+
+```
+$ python manage.py createsuperuser
+```
+
+… and follow on-screen instructions.
+
+### Other?
+
+From here, it's a matter of pushing/pulling Git changes and running `$ python manage.py makemigrations appname`!
+
+**WOOT!**
+
 ### Links
 
 - [mbrochh / install_venv.sh](https://gist.github.com/mbrochh/8826147)
