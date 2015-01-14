@@ -6,5 +6,5 @@
 ![screen shot 2014-07-26 at 6 00 27 pm](https://cloud.githubusercontent.com/assets/218624/3730562/0146267a-16d5-11e4-9288-ec53ad5f3976.png)
 ![screen shot 2014-07-26 at 6 00 32 pm](https://cloud.githubusercontent.com/assets/218624/3730563/0146e998-16d5-11e4-849a-233de78cb9e8.png)
 ![screen shot 2014-07-26 at 6 00 43 pm](https://cloud.githubusercontent.com/assets/218624/3730566/015c9bb2-16d5-11e4-987d-46cba5a5ea4b.png)
-![screen shot 2014-07-26 at 6 00 50 pm](https://cloud.githubusercontent.com/assets/218624/3730560/013d42da-16d5-11e4-973c-95a18ee542e0.png)
+![lr-settings-02](https://cloud.githubusercontent.com/assets/218624/5733954/93de0ccc-9b60-11e4-816f-b687220e126d.png)
 ![screen shot 2014-07-26 at 6 00 53 pm](https://cloud.githubusercontent.com/assets/218624/3730564/0155a898-16d5-11e4-9299-e71f566fb7b5.png)
