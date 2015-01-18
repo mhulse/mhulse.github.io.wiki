@@ -89,6 +89,12 @@ $ workon repower
 
 * [SSH key bitbucket](https://github.com/mhulse/mhulse.github.io/wiki/WebFaction-Django-Python-tips-notes#ssh-key-bitbucket)
 
+### NEED GIT SETUP INFO HERE
+
+............
+
+**NEXT:**
+
 Navigate to your version controlled git-installed project and run:
 
 ```bash
