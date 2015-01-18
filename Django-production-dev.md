@@ -138,11 +138,7 @@ Keep this tab open and keep tabs on server errors as this will help you debug yo
 
 ### Apache setup
 
-In terminal, navigate to your app and delete the `htdocs` folder:
-
-```bash
-$ rm -r htdocs
-```
+Server setup stuffs follow …
 
 ### `httpd.conf`
 
