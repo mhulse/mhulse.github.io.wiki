@@ -136,7 +136,7 @@ Now we need to add the public key to BitBucket
 
 1. Log in to Bitbucket.
 1. Click on your user icon and choose ‘Manage account‘ tab
-1. Under the ‘SSH keys‘ pane, copy and paste `cat ~/.ssh/id_rsa.pub | pbcopy` the text from your public key file (`~/.ssh/id_rsa.pub`) into the text input box and click the ‘Add key’ button.
+1. Under the ‘SSH keys‘ pane, copy and paste `cat ~/.ssh/id_rsa.pub | pbcopy` ([`pbcopy` does not work on WebFaction](https://community.webfaction.com/questions/18172/pbcopy-alternative)) the text from your public key file (`~/.ssh/id_rsa.pub`) into the text input box and click the ‘Add key’ button (remove any extra line endings).
 1. In the `.ssh` directory, add a file named `config` (no extension) with these contents:
 
  ```text
