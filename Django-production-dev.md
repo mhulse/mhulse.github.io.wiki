@@ -103,7 +103,7 @@ Do this:
 Navigate to your version controlled git-installed project and run:
 
 ```bash
-$ pip3 install -r requirements.txt
+$ pip install -r requirements.txt
 ```
 
 Restart apache:
