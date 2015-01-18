@@ -113,6 +113,10 @@ $ repower
 
 Now you can use `pip` (in the `venv`) to install dependencies/packages.
 
+#### Links
+
+- [mbrochh / install_venv.sh](https://gist.github.com/mbrochh/8826147)
+
 ---
 
 ### Specify a default Django settings file using `pyvenv`
