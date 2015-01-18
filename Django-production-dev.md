@@ -81,6 +81,10 @@ $ workon repower
 
 ---
 
+**DO THIS NEXT:**
+
+* [Specify a default Django settings file using `pyvenv`](https://github.com/mhulse/mhulse.github.io/wiki/WebFaction-Django-Python-tips-notes#specify-a-default-django-settings-file-using-pyvenv)
+
 Navigate to your version controlled git-installed project and run:
 
 ```bash
