@@ -137,9 +137,9 @@ Now we need to add the public key to BitBucket
 1. Log in to Bitbucket.
 1. Click on your user icon and choose ‘Manage account‘ tab
 1. Under the ‘SSH keys‘ pane, copy and paste `cat ~/.ssh/id_rsa.pub | pbcopy` ([`pbcopy` does not work on WebFaction](https://community.webfaction.com/questions/18172/pbcopy-alternative)) the text from your public key file (`~/.ssh/id_rsa.pub`) into the text input box and click the ‘Add key’ button (remove any extra line endings).
-1. In the `.ssh` directory, add a file named `config` (no extension) with these contents:
+1. In the `.ssh` directory, add a file named `config` (no extension) with these contents (tabs are stripped for some reason, sorry):
 
- ```apache
+ ```
 Host bitbucket.org
 	IdentityFile ~/.ssh/id_rsa
 ```
@@ -154,7 +154,7 @@ You can use git or hg to connect to Bitbucket. Shell access is disabled.
 
  Verify that the command returns your account name.
 
-1. Add this to your Git repo's `.git` config:
+1. Add this to your Git repo's `.git` config (tabs are being stripped, sorry):
 
  ```apache
 [remote "origin"]
@@ -162,7 +162,7 @@ You can use git or hg to connect to Bitbucket. Shell access is disabled.
 	fetch = +refs/heads/*:refs/remotes/origin/*
 ```
 
- Here's a complete example:
+ Here's a complete example (tabs stripped, sorry):
 
  ```
 [core]
