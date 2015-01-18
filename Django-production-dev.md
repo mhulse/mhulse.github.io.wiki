@@ -81,9 +81,12 @@ $ workon repower
 
 ---
 
-### NEED GIT SETUP INFO HERE
+### Clone git repo
 
-............
+```bash
+$ cd ~/webapps/appname_root
+$ git clone git@bitbucket.org:user/repo.git
+```
 
 ### Default Django settings file
 
