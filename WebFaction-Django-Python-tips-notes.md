@@ -115,7 +115,7 @@ Now, when activating the virtual environment, you'll see the settings echoed upo
 ```bash
 $ repower
 repower_root.settings.production
-(repower) [mhulse@web419 repower]$
+(repower) [mhulse@web419 repower]$ 
 ``` 
 
 ---
