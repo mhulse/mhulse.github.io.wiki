@@ -184,3 +184,18 @@ $ netstat -ltnp | grep ':20261'
 Find the process number and `kill` it.
 
 ---
+
+### Helpful bash aliases
+
+Put in `.bash_profile` or `.bashrc`:
+
+```bash
+# Restart Apache:
+alias arest='~/webapps/repower_root/apache2/bin/restart'
+
+# Server and HTTP error logs:
+alias herr='tail -f -n 500 ~/logs/frontend/error_repower.log'
+alias serr='tail -f -n 500 ~/logs/user/error_repower_root.log'
+```
+
+… and reload your profile by sourcing it.
