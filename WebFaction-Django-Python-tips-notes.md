@@ -191,11 +191,13 @@ Put in `.bash_profile` or `.bashrc`:
 
 ```bash
 # Restart Apache:
-alias arest='~/webapps/repower_root/apache2/bin/restart'
+alias arest='~/webapps/appname_root/apache2/bin/restart'
 
 # Server and HTTP error logs:
-alias herr='tail -f -n 500 ~/logs/frontend/error_repower.log'
-alias serr='tail -f -n 500 ~/logs/user/error_repower_root.log'
+alias herr='tail -f -n 500 ~/logs/frontend/error_appname.log'
+alias serr='tail -f -n 500 ~/logs/user/error_appname_root.log'
 ```
 
 … and reload your profile by sourcing it.
+
+---
