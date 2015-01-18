@@ -100,7 +100,13 @@ Do this:
 
 ### Django project/app setup
 
-Navigate to your version controlled git-installed project and run:
+Navigate to your version controlled git-installed project and **enable your virtual environment**:
+
+```bash
+$ repower
+```
+
+Now you can safely install your Django project's required modules:
 
 ```bash
 $ pip install -r requirements.txt
