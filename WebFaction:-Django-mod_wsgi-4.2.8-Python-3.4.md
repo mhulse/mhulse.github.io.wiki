@@ -60,3 +60,13 @@ Steps to Django bliss on WebFaction servers.
 		* **Confirm password:** ***************
 
 1. Click **Save** button.
+
+Finally, in terminal, navigate to your app and delete the `htdocs` folder:
+
+```bash
+$ rm -r htdocs
+```
+
+Next, follow these instructions:
+
+* [Django production dev](https://github.com/mhulse/mhulse.github.io/wiki/Django-production-dev)
