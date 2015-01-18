@@ -207,7 +207,7 @@ import sys
 lazy_path = lambda p1, p2: os.path.abspath(os.path.join(p1, p2))
 
 # Dynamically resolve paths.
-VIRTUALENV_PATH = '/home/mhulse/.virtualenvs'
+VIRTUALENV_PATH = '~/.virtualenvs'
 SITE_PACKAGES_PATH = lazy_path(VIRTUALENV_PATH, 'repower/lib/python3.4/site-packages') 
 
 WORKING_PATH = os.path.abspath(os.path.dirname(__file__))
@@ -234,7 +234,27 @@ application = get_wsgi_application()
 
 Put the above in your project's `wsgi.py`.
 
+Restart Apache:
+
+Restart apache:
+
+```bash
+$ ../apache2/bin/restart
+# Or, if using custom alias:
+$ arest
+```
+
+And it couldn't hurt to reload your profile:
+
+```bash
+$ source ~/.bash_profile
+```
+
 ### Static files
+
+---
+
+# THIS PART SHOULD BE COMPLETED:
 
 Create a `Static only (no .htaccess)` app:
 
@@ -252,6 +272,8 @@ In your "common" or "base" settings file, use:
 STATIC_ROOT = join(dirname(dirname(SITE_ROOT)), 'repower_static')
 ```
 
+---
+
 Next, run:
 
 ```bash
@@ -259,6 +281,8 @@ $ python manage.py collectstatic
 ```
 
 Boom!
+
+**Note:** You can use `--dry-run` to test `collectstatic` before anything gets copied.
 
 ### Database
 
