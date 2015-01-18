@@ -116,12 +116,16 @@ Restart apache:
 
 ```bash
 $ ../apache2/bin/restart
+# Or, if using custom alias:
+$ arest
 ```
 
 Right about now is a good time to ssh into the server via a new terminal tab and run:
 
 ```bash
 $ tail -f logs/user/error_repower.log
+# Or, if using custom alias:
+$ herr
 ```
 
 Keep this tab open and keep tabs on server errors as this will help you debug your setup.
