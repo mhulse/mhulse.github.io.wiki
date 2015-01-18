@@ -20,6 +20,23 @@ $ source ~/.bash_profile
 
 ---
 
+### Default `pip`
+
+Add this to `.bash_profile`:
+
+```bash
+# Default pip
+alias pip=pip3.4
+```
+
+Reload your changes:
+
+```bash
+$ source ~/.bash_profile
+```
+
+---
+
 ### Python's `venv`
 
 First, in your home directory, make:
@@ -37,6 +54,9 @@ alias python=python3.4
 
 # Default pyvenv
 alias pyvenv=pyvenv-3.4
+
+# Default pip
+alias pip=pip3.4
 ```
 
 … and then reload your profile:
