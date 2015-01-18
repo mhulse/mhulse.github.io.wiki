@@ -141,7 +141,7 @@ Now we need to add the public key to BitBucket
 
  ```text
 Host bitbucket.org
- IdentityFile ~/.ssh/id_rsa
+    IdentityFile ~/.ssh/id_rsa
 ```
 
 1. Run `$ source ~/.bash_profile`
@@ -156,7 +156,7 @@ You can use git or hg to connect to Bitbucket. Shell access is disabled.
 
 1. Add this to your Git repo's `.git` config:
 
- ```
+ ```config
 [remote "origin"]
 	url = git@bitbucket.org:user/repo.git
 	fetch = +refs/heads/*:refs/remotes/origin/*
@@ -164,7 +164,7 @@ You can use git or hg to connect to Bitbucket. Shell access is disabled.
 
  Here's a complete example:
 
- ```
+ ```config
 [core]
 	repositoryformatversion = 0
 	filemode = true
