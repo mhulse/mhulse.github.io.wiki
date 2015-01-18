@@ -154,11 +154,11 @@ You can use git or hg to connect to Bitbucket. Shell access is disabled.
 
  Verify that the command returns your account name.
 
-1. Add this to your repo's config:
+1. Add this to your Git repo's `.git` config:
 
  ```text
 [remote "origin"]
-	url = git@bitbucket.org:repower/repower.git
+	url = git@bitbucket.org:user/repo.git
 	fetch = +refs/heads/*:refs/remotes/origin/*
 ```
 
