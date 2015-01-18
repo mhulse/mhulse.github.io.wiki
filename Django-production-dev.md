@@ -254,7 +254,7 @@ $ source ~/.bash_profile
 
 ---
 
-# THIS PART SHOULD BE COMPLETED:
+### THIS PART WAS COMPLETED IN ABOVE STEPS
 
 Create a `Static only (no .htaccess)` app:
 
