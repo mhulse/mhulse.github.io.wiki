@@ -28,11 +28,21 @@ First, in your home directory, make:
 $ mkdir -p ~/.virtualenvs
 ```
 
-In your `.bash_profile`, add this:
+In your `.bash_profile`, append this:
 
 ```bash
+# Default Python
+# http://docs.webfaction.com/software/python.html#creating-a-python-alias
+alias python=python3.4
+
 # Default pyvenv
 alias pyvenv=pyvenv-3.4
+```
+
+… and then reload your profile:
+
+```bash
+$ source ~/.bash_profile
 ```
 
 Create the environment:
