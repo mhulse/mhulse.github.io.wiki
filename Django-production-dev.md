@@ -85,6 +85,10 @@ $ workon repower
 
 * [Specify a default Django settings file using `pyvenv`](https://github.com/mhulse/mhulse.github.io/wiki/WebFaction-Django-Python-tips-notes#specify-a-default-django-settings-file-using-pyvenv)
 
+**IF USING BITBUCKET**, then do this:
+
+* [SSH key bitbucket](https://github.com/mhulse/mhulse.github.io/wiki/WebFaction-Django-Python-tips-notes#ssh-key-bitbucket)
+
 Navigate to your version controlled git-installed project and run:
 
 ```bash
