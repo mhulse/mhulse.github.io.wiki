@@ -156,10 +156,31 @@ You can use git or hg to connect to Bitbucket. Shell access is disabled.
 
 1. Add this to your Git repo's `.git` config:
 
- ```text
+ ```
 [remote "origin"]
 	url = git@bitbucket.org:user/repo.git
 	fetch = +refs/heads/*:refs/remotes/origin/*
+```
+
+ Here's a complete example:
+
+ ```
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+[remote "origin"]
+	url = git@bitbucket.org:user/repo.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[branch "master"]
+	remote = origin
+	merge = refs/heads/master
+[user]
+	email = foo@domain.com
+	name = First Last
+[push]
+	default = simple
 ```
 
 1. Log out and back in to the server. You should now be able to push/pull without passwords.
