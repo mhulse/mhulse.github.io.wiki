@@ -304,10 +304,10 @@ $ python manage.py createsuperuser
 
 ### Other?
 
-From here, it's a matter of pushing/pulling Git changes and running `$ python manage.py makemigrations appname`!
+From here, it's a matter of pushing/pulling Git changes and running `$ python manage.py migrate appname` (on production) or `$ python manage.py makemigrations appname` (on local)!
 
 **WOOT!**
 
-### Links
+Next, check out:
 
-- [mbrochh / install_venv.sh](https://gist.github.com/mbrochh/8826147)
+* [Django local dev](https://github.com/mhulse/mhulse.github.io/wiki/Django-local-dev)
