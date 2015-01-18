@@ -2,6 +2,12 @@ I'm on a [WebFaction](https://www.webfaction.com/?aid=10444) server, using Apach
 
 ---
 
+### WebFaction control panel setup
+
+Follow these steps:
+
+* [WebFaction: Django mod_wsgi 4.2.8 Python 3.4](https://github.com/mhulse/mhulse.github.io/wiki/WebFaction:-Django-mod_wsgi-4.2.8-Python-3.4)
+
 ### !!!!!!!!!!
 
 ### [USE Python3.4 `pyvenv`](https://github.com/mhulse/mhulse.github.io/wiki/WebFaction-Django-Python-tips-notes#pythons-venv)instead of the following
@@ -130,9 +136,7 @@ $ herr
 
 Keep this tab open and keep tabs on server errors as this will help you debug your setup.
 
-### Application setup
-
-In the WebFaction control panel, setup a `mod_wsgi 4.2.8/Python 3.4` application and assign it to a website.
+### Apache setup
 
 In terminal, navigate to your app and delete the `htdocs` folder:
 
