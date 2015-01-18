@@ -164,7 +164,7 @@ You can use git or hg to connect to Bitbucket. Shell access is disabled.
 
  Here's a complete example:
 
- ```apache
+ ```
 [core]
 	repositoryformatversion = 0
 	filemode = true
