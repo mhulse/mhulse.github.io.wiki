@@ -32,11 +32,12 @@ Copy/paste/replace the contents of your settings file with:
 {
 	"always_show_minimap_viewport": true,
 	"auto_complete": true,
+	"auto_indent": true,
 	"auto_match_enabled": true,
 	"bold_folder_labels": true,
 	"caret_style": "phase",
 	"close_windows_when_empty": false,
-	"color_scheme": "Packages/User/Monokai Soda.tmTheme",
+	"color_scheme": "Packages/User/Monokai Soda (SL).tmTheme",
 	"detect_indentation": false,
 	"drag_text": true,
 	"draw_indent_guides": true,
