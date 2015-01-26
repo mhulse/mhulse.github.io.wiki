@@ -1,0 +1,1 @@
+http://od-eon.com/blogs/calvin/postgresql-cheat-sheet-beginners/
