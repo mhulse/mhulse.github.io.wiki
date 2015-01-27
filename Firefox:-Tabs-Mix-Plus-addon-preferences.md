@@ -4,4 +4,4 @@
 
 ![screen shot 2015-01-26 at 1 13 56 pm](https://cloud.githubusercontent.com/assets/218624/5908651/5294fef8-a55e-11e4-889a-8fc43021c950.png)
 
-![screen shot 2015-01-26 at 1 13 40 pm](https://cloud.githubusercontent.com/assets/218624/5908652/52966932-a55e-11e4-8b1d-d965f07afe00.png)
+![screen shot 2015-01-27 at 9 17 22 am](https://cloud.githubusercontent.com/assets/218624/5923120/cdcce340-a605-11e4-8e99-95a44d8b6843.png)
