@@ -8,9 +8,9 @@ Once installed, open xCode's prefs and install anything seen here:
 
 It can't hurt to check the "Check for and install updates automatically" checkbox. :+1:
 
-### Dotfizzles
+### Dot files …
 
-Now's a good time to setup your command line bits. Here's mine. Installing now …
+Now's a good time to setup your command line bits. [Here's mine](https://github.com/mhulse/dotfizzles). Installing now …
 
 ### IDE
 
