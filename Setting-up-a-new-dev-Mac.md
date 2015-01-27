@@ -27,3 +27,13 @@ $ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/maste
 ```
 
 Most up-to-date instructions can be found on the Homebrew landing page.
+
+Once installed, immediately run:
+
+```bash
+$ brew update
+$ brew upgrade
+$ brew doctor
+```
+
+Fix any issue that may arise.
