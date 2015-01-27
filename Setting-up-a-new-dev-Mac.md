@@ -37,3 +37,7 @@ $ brew doctor
 ```
 
 Fix any issue that may arise. Follow the on-screen instructions.
+
+### Restart and agreements
+
+At this point, now that xCode and Homebrew are installed, restart your machines and open xCode; agree to anything it asks.
