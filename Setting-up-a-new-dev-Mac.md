@@ -36,4 +36,4 @@ $ brew upgrade
 $ brew doctor
 ```
 
-Fix any issue that may arise.
+Fix any issue that may arise. Follow the on-screen instructions.
