@@ -1,3 +1,27 @@
+### Database backup and testing
+
+1. Login to WebFaction’s Control Panel and go to the [Databases section](https://my.webfaction.com/databases).
+1. Click on the [phpPgAdmin link](https://webxxxx.webfaction.com/phpPgAdmin/).
+1. Login to phpPgAdmin.
+1. Click on the `public` schema and click on “Export” (far right).
+1. Use these settngs:
+
+ ![phpPgAdmin.png](https://bitbucket.org/repo/aeRpX9/images/3175686656-phpPgAdmin.png)
+
+1. Click “Export”.
+1. On your local machine, start [`psql`](http://postgresapp.com/) and open [pgAdmin3](http://www.pgadmin.org/download/macosx.php).
+1. In pgAdmin3, double-click on database to connect, then click on the `public` schema.
+1. Click on Plugins > PSQL Console.
+1. From the command line, run:
+
+ ```sql
+\i /path/to/yourfile.sql
+```
+
+ **Tip:** From the command line, you can type `\i ` and then drag/drop the `.sql` file into the the terminal window and hit return key.
+
+### ALTERing existing table
+
 To **enlarge an existing column**:
 
 ```sql
