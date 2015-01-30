@@ -60,3 +60,9 @@ $ java -version
 ```bash
 $ catalina start
 ```
+
+View available commands:
+
+```bash
+$ catalina -h
+```
