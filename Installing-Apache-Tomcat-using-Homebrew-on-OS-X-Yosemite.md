@@ -1,3 +1,11 @@
+### OR, you can skip the below instructions and use …
+
+… [Bitnami Tomcat Installers](https://bitnami.com/stack/tomcat/installer)!
+
+Why? Because once you install Homebrew's version of Tomcat, you have to edit Brew-installed Tomcat files … I don't like the thought of touching Brew's packages directly, so I don't think using Brew to run Tomcat is the best option.
+
+---
+
 Assuming that Homebrew is already installed/setup.
 
 Run daily boilerplate commands:
