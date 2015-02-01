@@ -6,7 +6,7 @@
 1. Click on the `public` schema and click on “Export” (far right).
 1. Use these settngs:
 
- ![phpPgAdmin.png](https://bitbucket.org/repo/aeRpX9/images/3175686656-phpPgAdmin.png)
+ ![settings](https://cloud.githubusercontent.com/assets/218624/5991040/81ec4fa8-a987-11e4-8323-7ef61ca794b9.png)
 
 1. Click “Export”.
 1. On your local machine, start [`psql`](http://postgresapp.com/) and open [pgAdmin3](http://www.pgadmin.org/download/macosx.php).
