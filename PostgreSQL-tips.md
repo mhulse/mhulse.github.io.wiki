@@ -3,19 +3,20 @@
 1. Login to WebFaction’s Control Panel and go to the [Databases section](https://my.webfaction.com/databases).
 1. Click on the [phpPgAdmin link](https://webxxxx.webfaction.com/phpPgAdmin/).
 1. Login to phpPgAdmin.
-1. Click on the `public` schema and click on “Export” (far right).
-1. Use these settngs:
-
- ![settings](https://cloud.githubusercontent.com/assets/218624/5991040/81ec4fa8-a987-11e4-8323-7ef61ca794b9.png)
-
+1. In the left pane of the phpPgAdmin window, expand Servers, expand PostgreSQL, and then click the name of the database that you want to export.
+1. On the top menu bar, click “Export” (far right).
+1. Under Format, click Structure and data.
+1. Under Options, in the Format list box, select SQL.
+1. Under Options, click Download.
 1. Click “Export”.
 1. On your local machine, start [`psql`](http://postgresapp.com/) and open [pgAdmin3](http://www.pgadmin.org/download/macosx.php).
-1. In pgAdmin3, double-click on database to connect, then click on the `public` schema.
+1. In pgAdmin3, right-click on the database and select Delete/Drop…
+1. Re-create the database by right-clicking on "Databases" icon and choosing "New Database…"; just input the name and and click “OK”.
 1. Click on Plugins > PSQL Console.
 1. From the command line, run:
 
  ```sql
-\i /path/to/yourfile.sql
+\i /path/to/your-dumped-phpPgAdmin.sql
 ```
 
  **Tip:** From the command line, you can type `\i ` and then drag/drop the `.sql` file into the the terminal window and hit return key.
