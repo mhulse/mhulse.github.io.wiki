@@ -1,3 +1,5 @@
+# Use `pyvenv` instead of `virtualenvwrapper`: [[WebFaction-Django-Python-tips-notes#pythons-venv]]
+
 Before installation, check your python version and path for comparison’s sake.
 
 Details here:
