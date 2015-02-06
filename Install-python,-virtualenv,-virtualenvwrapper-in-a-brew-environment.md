@@ -1,6 +1,4 @@
-### Update/related info here:
-
-[[Django local dev]]
+### Update/related info here: [[Django local dev]]
 
 **TL;DR:** I now use Python 3.4.x and `pyvenv`, so, ignore any mention of `virtualenv(wrapper)` in my WIKI page(s).
 
