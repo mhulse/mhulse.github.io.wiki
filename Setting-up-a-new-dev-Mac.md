@@ -175,4 +175,4 @@ I like using the GitHub for Mac (or Windows) app to manage my local dev repos:
 
 When first starting the app, follow the on-screen instructions and install the command line tools:
 
-![screen shot 2015-02-05 at 5 22 29 pm](https://cloud.githubusercontent.com/assets/218624/6072872/c2cd7934-ad5b-11e4-974d-aca167fea840.png)
+![command-line-tools](https://cloud.githubusercontent.com/assets/218624/6072901/1348e3da-ad5c-11e4-9827-f9ad5eddf512.png)
