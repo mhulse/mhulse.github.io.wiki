@@ -172,3 +172,7 @@ Now you can [create a `pyvenv`](https://github.com/mhulse/mhulse.github.io/wiki/
 I like using the GitHub for Mac (or Windows) app to manage my local dev repos:
 
 [GitHub for Mac](https://mac.github.com/)
+
+When first starting the app, follow the on-screen instructions and install the command line tools:
+
+![screen shot 2015-02-05 at 5 22 29 pm](https://cloud.githubusercontent.com/assets/218624/6072872/c2cd7934-ad5b-11e4-974d-aca167fea840.png)
