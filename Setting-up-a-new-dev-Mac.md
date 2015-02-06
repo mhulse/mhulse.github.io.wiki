@@ -122,6 +122,8 @@ $ rvm install current && rvm use current
 $ gem update
 ```
 
+I’d restart your machine at this point.
+
 **See also:** [Ruby tips](https://github.com/mhulse/mhulse.github.io/wiki/Ruby-tips)
 
 ### Bundler!
@@ -131,6 +133,8 @@ Like `pyvenv` for Python, [Bundler](http://bundler.io/) provides a consistent en
 ```bash
 $ gem install bundler
 ```
+
+I have [example Bundler usage instructions here](https://github.com/mhulse/mhulse.github.io#installation-notes).
 
 ## Python 3.4.x!
 
