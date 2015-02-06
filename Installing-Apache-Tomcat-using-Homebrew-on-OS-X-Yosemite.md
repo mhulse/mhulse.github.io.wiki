@@ -57,6 +57,18 @@ Don't click anything. Based on [Apple's instructions](http://support.apple.com/e
 
 … and download/install Java. I only point this out because the `$ java -version` command takes you to a different URL; I'm sure they are the same, but I'll follow Apple's URLs just because I'll know who to blame if shit hits the fan. :wink:
 
+Add this to your `.bash_profile`:
+
+ ```bash
+export JAVA_HOME='/Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Home'
+```
+
+Reload your profile (or, restart computer):
+
+ ```bash
+$ source ~/.bash_profile
+```
+
 Now, if you reload your shell and run:
 
 ```bash
