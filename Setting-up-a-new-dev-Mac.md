@@ -154,3 +154,9 @@ $ source ~/.bash_profile
 Now you can [create a `pyvenv`](https://github.com/mhulse/mhulse.github.io/wiki/WebFaction-Django-Python-tips-notes#pythons-venv) and use pip to install packages within your environment.
 
 **See also:** [Django local dev](https://github.com/mhulse/mhulse.github.io/wiki/Django-local-dev)
+
+### GitHub for Mac
+
+I like using the GitHub for Mac (or Windows) app to manage my local dev repos:
+
+[GitHub for Mac](https://mac.github.com/)
