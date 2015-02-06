@@ -124,6 +124,14 @@ $ gem update
 
 **See also:** [Ruby tips](https://github.com/mhulse/mhulse.github.io/wiki/Ruby-tips)
 
+### Bundler!
+
+Like `pyvenv` for Python, [Bundler](http://bundler.io/) provides a consistent environment for Ruby projects, so … let’s install it:
+
+```bash
+$ gem install bundler
+```
+
 ## Python 3.4.x!
 
 At the command line prompt:
