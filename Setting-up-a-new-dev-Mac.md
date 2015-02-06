@@ -167,7 +167,7 @@ Now you can [create a `pyvenv`](https://github.com/mhulse/mhulse.github.io/wiki/
 
 **See also:** [Django local dev](https://github.com/mhulse/mhulse.github.io/wiki/Django-local-dev)
 
-### GitHub for Mac
+## GitHub for Mac
 
 I like using the GitHub for Mac (or Windows) app to manage my local dev repos:
 
