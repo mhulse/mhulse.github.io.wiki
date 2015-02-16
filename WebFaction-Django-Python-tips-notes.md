@@ -128,7 +128,7 @@ export DJANGO_SETTINGS_MODULE="repower.settings.production"
 echo $DJANGO_SETTINGS_MODULE
 ```
 
-And:
+And, optionally:
 
 ```bash
 $ source ~/.bash_profile
@@ -140,7 +140,9 @@ Now, when activating the virtual environment, you'll see the settings echoed upo
 $ repower
 repower_root.settings.production
 (repower) [mhulse@web419 repower]$ 
-``` 
+```
+
+**Important:** Dont’d forget to swap `production` for `local` if developing locally.
 
 ---
 
