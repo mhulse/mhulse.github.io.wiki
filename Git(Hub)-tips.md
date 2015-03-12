@@ -35,6 +35,18 @@ git merge NEW-BRANCH-NAME
 git push origin master
 ```
 
+Once fork has been merged:
+
+```bash
+git fetch --all
+
+git rebase upstream/master
+
+git push origin master
+
+git remote update && git status
+```
+
 ### Update local fork with upstream/original
 
 ```bash
