@@ -1,11 +1,17 @@
 ### Working with origin/master upstream repo
 
-First I edited my locally-cloned repo’s config:
+Clone repo locally.
+
+Fork repo on GitHub or BitBucket.
+
+Next, edit the locally-cloned repo’s config:
 
 ```text
 [remote "origin"]
 	url = git@bitbucket.org:mhulse/REPO.git
 ```
+
+Or just fork, then clone your fork and skip the above step.
 
 ```bash
 git remote add upstream git@bitbucket.org:USER/REPO.git
