@@ -16,8 +16,6 @@ Or just fork, then clone your fork and skip the above step.
 ```bash
 $ git remote add upstream git@bitbucket.org:USER/REPO.git
 
-$ git remote list
-
 $ git remote show
 
 $ git fetch upstream
