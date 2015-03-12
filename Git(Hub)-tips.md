@@ -1,7 +1,13 @@
-### Misc notes
+### Working with origin/master upstream repo
+
+First I edited my locally-cloned repo’s config:
+
+```text
+[remote "origin"]
+	url = git@bitbucket.org:mhulse/REPO.git
+```
 
 ```bash
-
 git remote add upstream git@bitbucket.org:USER/REPO.git
 
 git remote list
