@@ -24,6 +24,8 @@ $ git fetch upstream
 
 $ git checkout -b NEW-BRANCH-NAME
 
+$ git add .
+
 $ git commit -am 'COMMIT MESSAGE HERE'
 
 $ git checkout master
