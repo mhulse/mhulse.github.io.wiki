@@ -1,3 +1,28 @@
+### Misc notes
+
+```bash
+
+git remote add upstream git@bitbucket.org:USER/REPO.git
+
+git remote list
+
+git remote show
+
+git fetch upstream
+
+git checkout -b NEW-BRANCH-NAME
+
+git commit -am 'COMMIT MESSAGE HERE'
+
+git checkout master
+
+git rebase upstream/master
+
+git merge NEW-BRANCH-NAME
+
+git push origin master
+```
+
 ### Update local fork with upstream/original
 
 ```bash
