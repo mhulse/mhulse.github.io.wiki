@@ -14,37 +14,37 @@ Next, edit the locally-cloned repo’s config:
 Or just fork, then clone your fork and skip the above step.
 
 ```bash
-git remote add upstream git@bitbucket.org:USER/REPO.git
+$ git remote add upstream git@bitbucket.org:USER/REPO.git
 
-git remote list
+$ git remote list
 
-git remote show
+$ git remote show
 
-git fetch upstream
+$ git fetch upstream
 
-git checkout -b NEW-BRANCH-NAME
+$ git checkout -b NEW-BRANCH-NAME
 
-git commit -am 'COMMIT MESSAGE HERE'
+$ git commit -am 'COMMIT MESSAGE HERE'
 
-git checkout master
+$ git checkout master
 
-git rebase upstream/master
+$ git rebase upstream/master
 
-git merge NEW-BRANCH-NAME
+$ git merge NEW-BRANCH-NAME
 
-git push origin master
+$ git push origin master
 ```
 
 Once fork has been merged:
 
 ```bash
-git fetch --all
+$ git fetch --all
 
-git rebase upstream/master
+$ git rebase upstream/master
 
-git push origin master
+$ git push origin master
 
-git remote update && git status
+$ git remote update && git status
 ```
 
 ### Update local fork with upstream/original
