@@ -1,3 +1,25 @@
+### Feature branch push
+
+```bash
+# In feature branch ("ui-start" for example):
+$ git co ui-start
+# Make changes here, then:
+$ git status
+$ git add .
+$ git commit -a # Opens vim to do long commit message; first line is where you'd put issue number.
+# Add lines to top of open file.
+# Use :wq to exit (write and quit)
+# Or, short commit message:
+$ git commit -am 'Short commit message goes here'
+$ git co master
+$ git fetch upstream
+$ git rebase upstream/master
+# Go back to your feature branch:
+$ git co ui-start
+$ git log
+$ git push origin ui-start
+```
+
 ### Catching up
 
 ```bash
