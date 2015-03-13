@@ -29,23 +29,14 @@ Or just fork, then clone your fork and skip the above step.
 
 ```bash
 $ git remote add upstream git@bitbucket.org:USER/REPO.git
-
 $ git remote show
-
 $ git fetch upstream
-
 $ git checkout -b NEW-BRANCH-NAME
-
 $ git add .
-
 $ git commit -am 'COMMIT MESSAGE HERE'
-
 $ git checkout master
-
 $ git rebase upstream/master
-
 $ git merge NEW-BRANCH-NAME
-
 $ git push origin master
 ```
 
@@ -53,11 +44,8 @@ Once fork has been merged:
 
 ```bash
 $ git fetch --all
-
 $ git rebase upstream/master
-
 $ git push origin master
-
 $ git remote update && git status
 ```
 
