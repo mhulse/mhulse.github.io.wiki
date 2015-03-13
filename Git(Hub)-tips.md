@@ -1,3 +1,17 @@
+### Catching up
+
+```bash
+$ git status
+$ git fetch upstream
+$ git co master
+# If you have local uncommited changes that you don’t care about:
+$ git co . # Nukes everything.
+$ git co master
+$ git rebase upstream/master
+$ git push origin master
+$ git lg # View log
+```
+
 ### Working with origin/master upstream repo
 
 Clone repo locally.
