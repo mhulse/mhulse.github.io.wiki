@@ -9,13 +9,13 @@
 1. If not (above command returns nothing) then run: `ssh-agent /bin/bash`.
 1. Add newly-created key to the `ssh-agent`: `$ ssh-add ~/.ssh/id_rsa`.
 1. View list of keys the `ssh-agent` is managing: `$ ssh-add -l`.
+1. Run `$ cat ~/.ssh/id_rsa.pub` and copy the output to your clipboard.
 
 ## Add key to BitBucket
 
 1. On BitBucket, choose `avatar` > `Manage Account`.
 1. Switch to the account you want to manage and click `SSH keys`; add a new key which should be named to match the server name (e.g., `dev.foodomain.com`).
-1. Back in terminal, run `$ cat ~/.ssh/id_rsa.pub` and copy the output to your clipboard.
-1. Back in the BitBucket window, paste the key into the `Key` field and click `Add key`.
+1. Paste the key into the `Key` field and click `Add key`.
 
 ## Clone BitBucket repo
 
