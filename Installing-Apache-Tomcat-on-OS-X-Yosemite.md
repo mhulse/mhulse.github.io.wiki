@@ -47,6 +47,7 @@ $ ./ctlscript.sh restart
 # ./ctlscript.sh (start|stop|restart) apache
 # ./ctlscript.sh (start|stop|restart) mysql
 # ./ctlscript.sh (start|stop|restart) tomcat
+```
 
 Check out the `README.txt` file at the root of Bitnami’s Tomcat install for more useful information.
 
