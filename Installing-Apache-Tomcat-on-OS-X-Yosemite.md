@@ -72,7 +72,7 @@ $ catalina stop
 $ catalina -h
 ```
 
-For more information on installing Homebrew and Apache Tomcat, see:
+#### Complete installation instructions:
 
 * [[Installing Apache Tomcat using Homebrew on OS X Yosemite]]
 
@@ -83,7 +83,7 @@ I consider this to be the best middle-ground option because:
 * It does not come with all of the overhead as the Bitnami installer.
 * It’s easier to edit core files, unlike the Homebrew option.
 
-Here’s the steps:
+#### Installation instructions:
 
 1. Make sure Java is installed and `JAVA_HOME` environment variable is available.
 1. Visit <http://tomcat.apache.org/>.
