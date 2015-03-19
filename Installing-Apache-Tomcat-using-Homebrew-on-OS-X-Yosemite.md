@@ -1,3 +1,7 @@
+### Update:
+
+I now prefer to use Tomcat from the source.
+
 ### OR, you can skip the below instructions and use …
 
 … [Bitnami Tomcat Installers](https://bitnami.com/stack/tomcat/installer)!
