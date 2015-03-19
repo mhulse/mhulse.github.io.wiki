@@ -1,8 +1,6 @@
 There’s a couple of solutions for local Apache Tomcat development on a Mac.
 
-Though, before installation, do this:
-
-Install and setup Java:
+Though, before installation, install and setup Java:
 
 1. [Go here](https://www.java.com/en/) and install Java.
 1. Add this to your `.bash_profile`:
