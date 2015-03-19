@@ -19,13 +19,15 @@ $ source ~/.bash_profile
 
 One advantage to using the Bitnami Tomcat installer is that it comes with:
 
-- Apache 2.4.10
-- Apache Tomcat 7.0.57
-- MySQL 5.5.40
-- Apache Ant 1.8.1
-- Ant-Contrib 1.0b3
-- PHP 5.4.34
-- PHPMyAdmin 4.2.9.1
+* Apache 2.4.10
+* Apache Tomcat 7.0.57
+* MySQL 5.5.40
+* Apache Ant 1.8.1
+* Ant-Contrib 1.0b3
+* PHP 5.4.34
+* PHPMyAdmin 4.2.9.1
+
+#### Installation instructions:
 
 1. [Download and install](https://bitnami.com/stack/tomcat/installer) the Bitnami “Tomcat 8.0.18-0 Dev (64-bit)” OS X installer (or, get the version that matches the version on the live server).
 1. Once installed, symlink your version-controlled JSP app to the `webapps` folder of the Tomcat installation. For example, I keep my repos in `~/github/organization-or-team`:
