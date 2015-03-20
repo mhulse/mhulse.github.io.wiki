@@ -1,3 +1,23 @@
+### How to include `taglib`s (and other globals) without repeating yourself
+
+1. Create a file called `global.jsp` (for example).
+1. Add your `taglib` calls and other important code:
+
+ ```jsp
+<%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
+<%@ taglib prefix="fn" uri="http://java.sun.com/jsp/jstl/functions" %>
+
+<c:set var="page" scope="session" value="${fn:split(fn:split(pageContext.request.servletPath, '.')[0], '/')[0]}" />
+```
+
+1. Put this at the top of every include file you need the `taglib`s and/or variables:
+
+ ```jsp
+<%@ include file="/includes/global.jsp" %>
+```
+
+Now you can use EL (Expression Language) and/or `<c:xxx>` tags on your templates. 
+
 ### Comments
 
 ```jsp
@@ -37,6 +57,14 @@ Dynamic includes (execution time):
 	--%>
 	${header.referer}, ${header['referer']}, ${param.from}, ${param['from']}
 	<c:if test="${param.from == 'support-team'}">
+		<a href="#" class="close-ish" onclick="history.go(-1);return false;">Close</a>
+	</c:if>
+
+
+
+
+	${header.referer}
+	<c:if test="${fn:contains(header.referer, 'support-team.jsp')}">
 		<a href="#" class="close-ish" onclick="history.go(-1);return false;">Close</a>
 	</c:if>
 ```
