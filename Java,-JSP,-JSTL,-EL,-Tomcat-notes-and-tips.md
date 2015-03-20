@@ -36,7 +36,7 @@ Static includes (compile time):
 
 ### Links
 
-* [Stack Overflow: EL Wiki Page]
+* [Stack Overflow: EL Wiki Page](http://stackoverflow.com/tags/el/info)
 
 Dynamic includes (execution time):
 
