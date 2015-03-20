@@ -34,16 +34,16 @@ Static includes (compile time):
 <% @include file="path/to/file.jsp" %>
 ```
 
-### Links
-
-* [Stack Overflow: EL Wiki Page](http://stackoverflow.com/tags/el/info)
-
 Dynamic includes (execution time):
 
 ```jsp
 <jsp:include page="path/to/file.jsp" />
 <c:import url="http://www.example.com/foo/bar.html" />
 ```
+
+### Links
+
+* [Stack Overflow: EL Wiki Page](http://stackoverflow.com/tags/el/info)
 
 ### To be sorted
 
