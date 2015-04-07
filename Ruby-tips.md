@@ -10,7 +10,7 @@ Assuming everything Ruby is installed:
 # Update rvm:
 $ rvm get stable
 # Update rvm Ruby:
-$ rvm install current && rvm use current
+$ rvm install ruby --latest && rvm use current
 # Update rvm gems:
 $ gem update
 ```
