@@ -11,6 +11,8 @@ Assuming everything Ruby is installed:
 $ rvm get stable
 # Update rvm Ruby:
 $ rvm install ruby --latest && rvm use current
+# Upgrade RubyGems:
+$ gem update --system
 # Update rvm gems:
 $ gem update
 ```
