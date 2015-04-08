@@ -1,5 +1,7 @@
 There’s a couple of solutions for local Apache Tomcat development on a Mac.
 
+### Do this first!
+
 Though, before installation, install and setup Java:
 
 1. [Go here](https://www.java.com/en/) and install Java.
@@ -14,6 +16,8 @@ export JAVA_HOME='/Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Ho
  ```bash
 $ source ~/.bash_profile
 ```
+
+The above steps apply to all options listed below.
 
 ### Option #1: [Bitnami](https://bitnami.com/)’s Tomcat
 
@@ -144,7 +148,7 @@ alias tomcat=catalina
 1. Symlink your JSP app:
 
  ```bash
-$ ln -s ~/github/organization-or-team/repo/ /Applications/tomcat/apache-tomcat/webapps/
+$ ln -s ~/github/organization-or-team/repo/ /Applications/tomcat/webapps/
 ```
 
 1. Start or stop Tomcat:
