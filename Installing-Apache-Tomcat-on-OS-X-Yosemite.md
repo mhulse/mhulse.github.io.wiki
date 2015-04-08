@@ -148,7 +148,7 @@ alias tomcat=catalina
 1. Symlink your JSP app:
 
  ```bash
-$ ln -s ~/github/organization-or-team/repo/ /Applications/tomcat/webapps/
+$ ln -s ~/github/organization-or-team/repo-name/ /Applications/tomcat/webapps/repo-name/
 ```
 
 1. Start or stop Tomcat:
