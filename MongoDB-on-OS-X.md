@@ -1,3 +1,4 @@
+```bash
 $ brew install mongodb
 ==> Downloading https://homebrew.bintray.com/bottles/mongodb-3.0.1.yosemite.bottle.tar.gz
 ######################################################################## 100.0%
@@ -11,3 +12,6 @@ Or, if you don't want/need launchctl, you can just run:
     mongod --config /usr/local/etc/mongod.conf
 ==> Summary
 🍺  /usr/local/Cellar/mongodb/3.0.1: 17 files, 153M
+```
+
+More info to come …
