@@ -1,6 +1,7 @@
 ## Create/setup the key on your server:
 
 1. Login to server using SSH/terminal.
+1. Depending on your setup, you may need to `$ su -` and enter the root user’s password (this will create files in that user’s home directory with root permissions).
 1. List the contents of `.ssh` directory: `$ ls -a ~/.ssh` and check for an existing `id_rsa.pub`; use that default identity in BitBucket (skip to next heading) or …
 1. At the command prompt, type: `$ ssh-keygen`.
 1. Follow the on-screen instructions (on a production machine, a password should be entered for security purposes).
