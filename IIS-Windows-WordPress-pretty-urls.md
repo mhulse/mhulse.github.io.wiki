@@ -1,7 +1,7 @@
 ## Setup
 
 1. On Windows, open application “Server Manager”.
-1. Open Web Platform Installer and searched URL ReWrite 2.0, make sure
+1. Open Web Platform Installer and searched `URL ReWrite 2.0`, make sure
 it’s installed.
 1. At the root level of your WordPress installation, next to your `.htaccess`, open or create a file named `Web.config` and add this:
 
