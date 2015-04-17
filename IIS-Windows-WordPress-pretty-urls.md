@@ -1,6 +1,6 @@
 ## Setup
 
-1. **Uuuuuggggh, Windows.
+1. **Uuuuuggggh, Windows.**
 
  ![omg](https://cloud.githubusercontent.com/assets/218624/7205867/39a346f8-e4e1-11e4-86ed-cef541d16598.gif)
 
