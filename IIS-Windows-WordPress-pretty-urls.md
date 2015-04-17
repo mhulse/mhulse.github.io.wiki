@@ -1,5 +1,8 @@
 ## Setup
 
+1. Uuuuuggggh, Windows.
+1. **UUUUUUUGH, WINDOWS!**
+1. …
 1. On Windows, open application “Server Manager”.
 1. Open Web Platform Installer and searched `URL ReWrite 2.0`, make sure
 it’s installed.
