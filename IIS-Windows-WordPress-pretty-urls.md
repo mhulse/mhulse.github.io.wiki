@@ -25,7 +25,7 @@ it’s installed.
 </configuration>
 ```
 
-1. Save `Web.xml` and push to your server.
+1. Save `Web.config` and push to your server.
 
 Done!
 
