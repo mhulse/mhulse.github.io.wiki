@@ -1,8 +1,8 @@
 ## Introduction
 
-<img width="100%" src="https://cloud.githubusercontent.com/assets/218624/7205867/39a346f8-e4e1-11e4-86ed-cef541d16598.gif" alt="Ugh, Windows.">
+### Uuuuuggggh, Windows
 
-**Uuuuuggggh, Windows** :cry:
+<img width="100%" src="https://cloud.githubusercontent.com/assets/218624/7205867/39a346f8-e4e1-11e4-86ed-cef541d16598.gif" alt="Ugh, Windows.">
 
 … Now that **THAT’s** out of the way …
 
