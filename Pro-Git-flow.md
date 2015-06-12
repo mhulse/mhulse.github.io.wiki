@@ -15,7 +15,7 @@ First line should be title of commit … If using issue tracking system, like JI
 
 Additional lines should be what was completed (with `\n\n` separators).
 
-To finish, type `:wq` for "write and quit".
+To finish, type `:wq` for “write and quit”.
 
 Next, get latest commits from origin:
 
