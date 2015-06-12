@@ -1,0 +1,198 @@
+## Adding features to a feature branch
+
+On feature branch (it is assumed that changes have already been made):
+
+```bash
+$ git add .
+$ git commit -a
+# Or, if not needing more than one line:
+#$ git commit -am
+```
+
+In editor, type `i` for insert mode.
+
+First line should be title of commit … If using issue tracking system, like JIRA, put the issue number in parenthesis at the end.
+
+Additional lines should be what was completed (with `\n\n` separators).
+
+To finish, type `:wq` for "write and quit".
+
+Next, get latest commits from origin:
+
+```bash
+$ git checkout master
+```
+
+Check if there's anything new:
+
+```bash
+#$ git remote update && git status
+# Faster to use:
+$ git fetch
+```
+
+If so, run:
+
+```bash
+$ git fetch origin
+$ git pull origin master
+# This would work too:
+#$ git fetch
+#$ git pull
+```
+
+Go back to your feature branch:
+
+```bash
+$ git co feature-branch
+```
+
+And rebase:
+
+```bash
+$ git rebase -i master
+```
+
+When in VIM editor mode, use:
+
+```bash
+# Remove an entire line:
+dd
+# Remove first word and replace with another:
+cw and hit s (squash) or f (fixup) or p (pick) to keep intact or r (reword)
+# Exit insert mode:
+esc
+# Save:
+:wq write quit
+# Force quit, but this may save:
+:q! force quit
+# This will force an error to VIM and it will not save any changes:
+:cq!
+```
+
+Use `git log` (or `git log oneline`) to see the clean/new commit message (previous commits to this feature branch should be gone/squashed into the latest commit at top).
+
+Once that's complete, use:
+
+```bash
+$ git push -f origin feature-branch 
+```
+
+Where the  `-f` means `force`; we’re doing this due to the history change.
+
+**Never do a `--force` on `master`!**
+
+Next visit BitBucket (or GitHub) and use web interface; visit the branches section and switch to your feature-branch.
+
+You should see your updated/squashed code; at this point, let the reviewer know you’ve updated things and they can take another look.
+
+If your commit is approved, and once the code is merged, check out and update your `master` branch:
+
+```bash
+$ git checkout master
+$ git fetch origin
+$ git pull origin master
+$ git status
+```
+
+**DONE!** :+1:
+
+## If `master` branch gets updated whilst working on a feature branch, do this …
+
+If different files were touched, outside of the files you are touching in your feature branch, then you should not need to worry. **BUT**, better safe than sorry:
+
+```bash
+$ git co master 
+Switched to branch 'master'
+Your branch is up-to-date with 'origin/master'.
+$ git fetch
+remote: Counting objects: 1, done.
+remote: Total 1 (delta 0), reused 0 (delta 0)
+Unpacking objects: 100% (1/1), done.
+From bitbucket.org:ieq/parent-net-api
+   bf445e7..100a1ca  master     -> origin/master
+$ git pull
+Updating bf445e7..100a1ca
+Fast-forward
+ client/js/controllers/childDetail.js   | 49 +++++++++++++++++++++++++------------------------
+ client/js/controllers/modalInstance.js | 10 +++++++++-
+ client/views/modal.html                |  1 +
+ 3 files changed, 35 insertions(+), 25 deletions(-)
+$ git co 66-header-
+# Hit tab twice to see available feature branches:
+66-header-css-layout-fix   66-header-fix              
+$ git co 66-header-css-layout-fix 
+Switched to branch '66-header-css-layout-fix'
+$ git rebase master
+First, rewinding head to replay your work on top of it...
+Fast-forwarded 66-header-css-layout-fix to master.
+```
+
+If there were merge conflicts, `rebase` would have made you fix them.
+
+## If upstream feature branch updated, do this …
+
+```
+$ git status
+On branch FEATURE-BRANCH
+Your branch is up-to-date with 'origin/FEATURE-BRANCH'.
+nothing to commit, working directory clean
+$ git fetch
+remote: Counting objects: 5, done.
+remote: Compressing objects: 100% (5/5), done.
+remote: Total 5 (delta 3), reused 0 (delta 0)
+Unpacking objects: 100% (5/5), done.
+From bitbucket.org:ieq/repo
+ + 59e4f8e...8cef25d FEATURE-BRANCH -> origin/FEATURE-BRANCH  (forced update)
+ + 0a9981a...c90c725 FEATURE-BRANCH -> origin/FEATURE-BRANCH  (forced update)
+$ git reset --hard origin/FEATURE-BRANCH 
+HEAD is now at 8cef25d COMMIT MESSAGE
+```
+
+The trick here, is the `forced update` line; this is a signal that you can use `reset --hard`.
+
+## Notes and tips
+
+In a team or open source environment, it’s preferable to have a workflow that involves feature branches, squash commits, and make pull requests.
+
+If using a tracking system, name your branches with the issue number at front, like so:
+
+```text
+99-my-feature-branch
+```
+
+This make it easy to checkout because you probably already know the issue number.
+
+When creating commit messages, append the full issue number to the end of the message’s first line:
+
+```bash
+$ git commit -am 'This is my feature branch that fixes issue XXXXXX (PAR-99).
+```
+
+Depending on the issue tracking software, the issue number should then create a cross-link between the issue and the commit message (i.e. BitBucket and Jira).
+
+---
+
+If you ever get stuck on a feature branch during an update, run:
+
+```bash
+$ git reset --hard origin/feature-branch
+```
+
+If `master ever gets fucked, you can also do this:
+
+```bash
+$ git co master
+$ git reset --hard orgin/master
+```
+
+If all else fails, delete your local repo and re-clone! :smile:
+
+---
+
+```bash
+# Diff between current branch and master:
+$ git diff master
+# Diff between branch A and branch B (even if on branch C):
+$ git diff branch-A branch-B
+```
