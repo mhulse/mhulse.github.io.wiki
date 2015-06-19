@@ -97,6 +97,23 @@ $ git status
 
 **DONE!** :+1:
 
+## If there’s merge conflicts, do this …
+
+If you committed your work, made some more changes, and there are conflicts:
+
+```
+$ git reset --hard origin/feature-branch
+$ git rebase -i master
+$ git status
+$ git add .
+$ git status
+# Continue the rebasing process:
+$ git rebase --continue
+# You should now see only one commit message at top:
+$ git log
+$ git push --force
+```
+
 ## If `master` branch gets updated whilst working on a feature branch, do this …
 
 If different files were touched, outside of the files you are touching in your feature branch, then you should not need to worry. **BUT**, better safe than sorry:
