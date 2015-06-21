@@ -1,1 +1,1 @@
-![colors](https://cloud.githubusercontent.com/assets/218624/8269930/dacb4522-1776-11e5-9a7a-6395db30a231.gif)
+![colors](https://cloud.githubusercontent.com/assets/218624/8269943/969e32fa-1777-11e5-8495-0d6fbe854500.gif)
