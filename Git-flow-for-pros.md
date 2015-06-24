@@ -1,3 +1,11 @@
+## Reset feature branch to what’s on `master`
+
+Just do:
+
+```bash
+$ git reset --hard master
+```
+
 ## Adding features to a feature branch and rebasing
 
 On feature branch (it is assumed that changes have already been made):
