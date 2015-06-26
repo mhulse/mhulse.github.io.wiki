@@ -6,6 +6,7 @@
 $ git checkout -b feature_branch_name
 # ... edit files, add and commit ...
 $ git push -u origin feature_branch_name
+# -u is short for --set-upstream
 ```
 
 > It's also worth noting that if you have an existing tracking branch already set on the branch you're pushing, and push.default is set to upstream, this will not do what you think it will do. It will try to push over the existing tracking branch. Use: `git push -u origin mynewfeature:mynewfeature` or do `git branch --unset-upstream` first.
