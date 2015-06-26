@@ -168,7 +168,11 @@ First, rewinding head to replay your work on top of it...
 Fast-forwarded 66-header-css-layout-fix to master.
 ```
 
-If there were merge conflicts, `rebase` would have made you fix them.
+If there were merge conflicts, `rebase` would have made you fix them and then you would do a force push to your feature branch:
+
+```bash
+$ git push --force
+```
 
 ## If upstream feature branch updated, do this …
 
