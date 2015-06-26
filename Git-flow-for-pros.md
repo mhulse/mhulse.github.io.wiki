@@ -1,3 +1,17 @@
+## Pushing a new feature branch
+
+> In recent Git 1.7.0+ you can do the following:
+
+> ```bash
+$ git checkout -b feature_branch_name
+# ... edit files, add and commit ...
+$ git push -u origin feature_branch_name
+```
+
+> It's also worth noting that if you have an existing tracking branch already set on the branch you're pushing, and push.default is set to upstream, this will not do what you think it will do. It will try to push over the existing tracking branch. Use: `git push -u origin mynewfeature:mynewfeature` or do `git branch --unset-upstream` first.
+
+> – http://stackoverflow.com/a/6232535/922323
+
 ## Reset feature branch to what’s on `master`
 
 Just do:
