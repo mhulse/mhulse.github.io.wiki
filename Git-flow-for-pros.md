@@ -223,7 +223,7 @@ If you ever get stuck on a feature branch during an update, run:
 $ git reset --hard origin/feature-branch
 ```
 
-If `master ever gets fucked, you can also do this:
+If `master` ever gets fucked, you can also do this:
 
 ```bash
 $ git co master
