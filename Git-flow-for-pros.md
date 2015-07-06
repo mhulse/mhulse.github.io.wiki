@@ -14,7 +14,7 @@ Now, via the GitHub interface, click on your repo’s `settings` link and choose
 
 ![default](https://cloud.githubusercontent.com/assets/218624/8528698/8e3b152a-23c9-11e5-8ecf-70db46b7e040.png)
 
-Back in the command line:
+Back in the command line (this step is optional; only do this if you don’t want `master` floating around):
 
 ```bash
 # Delete local master branch:
