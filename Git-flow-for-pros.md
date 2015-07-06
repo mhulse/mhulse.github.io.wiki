@@ -1,3 +1,28 @@
+## Create a `gh-pages`-only repo
+
+Useful for repos hosted on GitHub that want to take advantage of [GitHub pages](https://pages.github.com/):
+
+```bash
+# Create and clone your repo, then …
+# Create the gh-pages branch:
+$ git checkout -b gh-pages
+# … and push:
+$ git push -u origin gh-pages
+```
+
+Now, via the GitHub interface, click on your repo’s `settings` link and choose `gh-pages` as your default branch:
+
+![default](https://cloud.githubusercontent.com/assets/218624/8528605/cebd6324-23c8-11e5-8f4e-abce008ac3f4.png)
+
+Back in the command line:
+
+```bash
+# Delete local master branch:
+$ git branch -D master
+# Delete remote master branch:
+$ git push origin --delete master
+```
+
 ## Pushing a new feature branch
 
 > In recent Git 1.7.0+ you can do the following:
