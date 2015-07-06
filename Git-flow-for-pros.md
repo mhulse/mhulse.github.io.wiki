@@ -12,7 +12,7 @@ $ git push -u origin gh-pages
 
 Now, via the GitHub interface, click on your repo’s `settings` link and choose `gh-pages` as your default branch:
 
-![default](https://cloud.githubusercontent.com/assets/218624/8528605/cebd6324-23c8-11e5-8f4e-abce008ac3f4.png)
+![default](https://cloud.githubusercontent.com/assets/218624/8528698/8e3b152a-23c9-11e5-8ecf-70db46b7e040.png)
 
 Back in the command line:
 
