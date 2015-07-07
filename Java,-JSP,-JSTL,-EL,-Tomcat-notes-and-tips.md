@@ -31,7 +31,7 @@ Now you can use EL (Expression Language) and/or `<c:xxx>` tags on your templates
 Static includes (compile time):
 
 ```jsp
-<% @include file="path/to/file.jsp" %>
+<%@ include file="path/to/file.jsp" %>
 ```
 
 Dynamic includes (execution time):
