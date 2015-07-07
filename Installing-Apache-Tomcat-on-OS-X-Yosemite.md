@@ -2,13 +2,16 @@ There’s a couple of solutions for local Apache Tomcat development on a Mac.
 
 ### Do this first!
 
-Though, before installation, install and setup Java:
+Though, before installation, install and setup Java.
 
-1. [Go here](https://www.java.com/en/) and install Java.
+1. [Go here](https://www.java.com/en/) and install Java. This installs the “Web” plugin. **Alternatively**, download the Java installer from Apple and you will have access to development tools like `javac` (for command line compilation).
 1. Add this to your `.bash_profile`:
 
  ```bash
+# Oracle version (no javac):
 export JAVA_HOME='/Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Home'
+# Apple version (includes javac):
+export JAVA_HOME=$(/usr/libexec/java_home)
 ```
 
 1. Reload your profile (or, restart computer):
