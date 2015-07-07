@@ -68,3 +68,5 @@ Dynamic includes (execution time):
 		<a href="#" class="close-ish" onclick="history.go(-1);return false;">Close</a>
 	</c:if>
 ```
+
+This looks like lots of great tips: http://stackoverflow.com/questions/1296235/jsp-tricks-to-make-templating-easier
