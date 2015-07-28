@@ -1,3 +1,15 @@
+## Local branch goes to shit …
+
+When `git reset --hard` doesn’t seem to work … Delete it and then pull it fresh:
+
+```bash
+$ git branch -D feature-branch
+$ git fetch origin feature-branch
+$ git checkout -b feature-branch origin/feature-branch
+```
+
+* [Replace local branch with remote branch entirely](http://stackoverflow.com/a/9210786/922323)
+
 ## Create a `gh-pages`-only repo
 
 Useful for repos hosted on GitHub that want to take advantage of [GitHub pages](https://pages.github.com/):
