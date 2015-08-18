@@ -264,7 +264,7 @@ If `master` ever gets fucked, you can also do this:
 
 ```bash
 $ git co master
-$ git reset --hard orgin/master
+$ git reset --hard origin/master
 ```
 
 If all else fails, delete your local repo and re-clone! :smile:
