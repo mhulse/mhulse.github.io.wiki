@@ -12,6 +12,6 @@ Right click in outliner window and choose new texture. Make it have a transparen
 
 Once you have the texture created, in the outliner, right click on the BMP and select "pick up image". From there, right click and drop image onto the new texture you created.
 
-### Import models into Unity
+## Import Wings 3d mesh and textures into Unity
 
 ...
