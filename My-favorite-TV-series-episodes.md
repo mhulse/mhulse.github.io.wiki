@@ -1,4 +1,8 @@
 ### Macgyver
 
 * S3:E4 - The Ghost Ship
-* S7:E4 - The Prometheus Syndrome 
+* S7:E4 - The Prometheus Syndrome
+
+### Miami Vice
+
+* S1:E5 - Calderone's Return Part II
