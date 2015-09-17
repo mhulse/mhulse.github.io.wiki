@@ -50,3 +50,7 @@ Data:
 * Badass harmonica (http://youtu.be/lyuwBW9lNa8)
 * ManBearPig: 50% Man, 50% Bear and 50% Pig.
 * kludgy
+
+### Misc.
+
+> Hundreds of thousands of XXX members have enjoyed long, fruitful, rewarding careers working safely in this industry. Tragically, some individuals have had their careers, and in some cases their lives, cut short by an accident resulting from a disregard for safety. Do not let your name be added to this list of unfortunate victims. WORK SAFE, WORK SMART and enjoy a very meaningful career as a proud member of the XXX family!
