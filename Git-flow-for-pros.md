@@ -1,3 +1,20 @@
+## Accidentally changed files on branch that's already been merged and deleted on remote repo
+
+```bash
+# On local feature branch that's been deleted on remote repo:
+$ git push -u origin feature-branch
+# Above creates new branch.
+$ git commit -am 'Message'
+$ git push
+$ git co master && git fetch && git pull
+$ git co feature-branch
+$ git rebase master
+# Force it:
+$ git push -f origin feature-branch
+```
+
+Alternatively, you could create a new branch off of the remotely-deleted `feature-branch`and push, then rebase on `master` and do a force push.
+
 ## Local branch goes to shit …
 
 When `git reset --hard` doesn’t seem to work … Delete it and then pull it fresh:
