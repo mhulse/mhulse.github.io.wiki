@@ -1,3 +1,16 @@
+## Tagging releases
+
+```bash
+$ git co master
+$ git tag -a 'v0.3.0' -m 'Client-approved functionality.'
+# List local tags:
+$ git tag
+v0.1.0
+v0.2.0
+v0.3.0
+$ git push origin --tags
+```
+
 ## Accidentally changed files on branch that's already been merged and deleted on remote repo
 
 ```bash
