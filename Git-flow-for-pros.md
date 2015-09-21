@@ -11,6 +11,12 @@ v0.3.0
 $ git push origin --tags
 ```
 
+Checkout a specific tag:
+
+```bash
+$ git checkout tags/<tag_name>
+```
+
 ## Accidentally changed files on branch that's already been merged and deleted on remote repo
 
 ```bash
