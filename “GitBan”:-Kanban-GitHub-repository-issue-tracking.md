@@ -22,7 +22,7 @@ I created the “GitBan” system for use at [The Register-Guard](http://registe
 
 ## Single-person example
 
-![img_2816](https://cloud.githubusercontent.com/assets/218624/10399165/be587086-6e65-11e5-8f57-c8ddbe244f8d.JPG)
+![single-person](https://cloud.githubusercontent.com/assets/218624/10399200/0db32996-6e66-11e5-9ab5-616161b02edd.jpg)
 
 ## Links
 
