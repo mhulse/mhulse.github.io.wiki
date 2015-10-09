@@ -22,7 +22,11 @@ I created the “GitBan” system for use at [The Register-Guard](http://registe
 
 ## Single-person example
 
+In this example, I use this board along with BitBucket’s Jira:
+
 ![single-person](https://cloud.githubusercontent.com/assets/218624/10399200/0db32996-6e66-11e5-9ab5-616161b02edd.jpg)
+
+I find the above is helpful for issues that span across multiple projects (esp. projects I don’t visit often); for individual projects/sprints, I use the Jira agile/kanban workflow and digital kanban board.
 
 ## Links
 
