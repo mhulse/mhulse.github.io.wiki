@@ -1,4 +1,4 @@
-From my MacBook Pro:
+From my MacBook Pro (I just turned on verbose for Information Text, we’ll see if that provides more helpful information):
 
 ![1](https://cloud.githubusercontent.com/assets/218624/10773706/28b4dda4-7cba-11e5-98d9-69a92c1e8a2a.png)
 
