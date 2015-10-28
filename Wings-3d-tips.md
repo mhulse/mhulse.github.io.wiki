@@ -12,6 +12,30 @@ Right click in outliner window and choose new texture. Make it have a transparen
 
 Once you have the texture created, in the outliner, right click on the BMP and select "pick up image". From there, right click and drop image onto the new texture you created.
 
+## Auto rotate
+
+<kbd>U</kbd> does an automatic camera circle around object.
+
+## Deselect
+
+Probably the most important technique in Wings is the <kbd>SPACE</kbd> to deselect all.
+
+## Grow selection
+
+Select an edge and click <kbd>E</kbd> key.
+
+## Select adjacent edges
+
+Click the <kbd>I</kbd> key.
+
+## Edge loop
+
+That’s the <kbd>L</kbd> key!
+
+## Toggle wireframe view
+
+<kbd>W</kbd>
+
 ## Import Wings 3d mesh and textures into Unity
 
 ...
