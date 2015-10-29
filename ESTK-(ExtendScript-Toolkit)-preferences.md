@@ -2,7 +2,7 @@
 
 ![2](https://cloud.githubusercontent.com/assets/218624/10808481/1f6fb652-7da9-11e5-9d3b-1ea4ba185db0.png)
 
-![3](https://cloud.githubusercontent.com/assets/218624/10808482/1f894720-7da9-11e5-9dd4-cc01f8e656a0.png)
+![3](https://cloud.githubusercontent.com/assets/218624/10808574/436b0eb6-7daa-11e5-9d68-d54644f31df0.png)
 
 ![4](https://cloud.githubusercontent.com/assets/218624/10808478/1f6edb60-7da9-11e5-8267-37b768d76ea5.png)
 
