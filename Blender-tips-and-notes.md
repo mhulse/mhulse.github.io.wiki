@@ -1,5 +1,9 @@
 These tips are geared for users on a Mac laptop using a three mouse button mouse.
 
+## Views
+
+Use <kbd>fn</kbd> + <kbd>1</kbd> through <kbd>10</kbd>
+
 ## Moving around
 
 Click and hold <kbd>MMB</kbd>, and move mouse. Use <kbd>SHIFT</kbd> to pan around.
