@@ -14,8 +14,8 @@ Here’s the code:
 
 ```as3
 var format:TextFormat = new TextFormat();
-var klass:Class = getDefinitionByName(_font) as Class;
-var chars:Font = new klass();
+var klass:Class = getDefinitionByName('DynaFont') as Class;
+var chars:Font = new klass(); // Or, just `new DynaFont()`.
 
 format.color = _color;
 format.size = _size;
