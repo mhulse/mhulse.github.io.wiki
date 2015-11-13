@@ -1,5 +1,9 @@
 These tips are geared for users on a Mac laptop using a three mouse button mouse.
 
+## Export SVG from Illy to Blender
+
+![illy-svg-export-settings](https://cloud.githubusercontent.com/assets/218624/11139038/15235d84-897f-11e5-980c-531622a25a90.png)
+
 ## Views
 
 Use <kbd>fn</kbd> + <kbd>1</kbd> through <kbd>10</kbd>
