@@ -286,7 +286,7 @@ When creating commit messages, append the full issue number to the end of the me
 $ git commit -am 'This is my feature branch that fixes issue XXXXXX (PAR-99).
 ```
 
-Depending on the issue tracking software, the issue number should then create a cross-link between the issue and the commit message (i.e. BitBucket and Jira).
+Depending on the issue tracking software, the issue number should then create a cross-link between the issue and the commit message (e.g. BitBucket and Jira).
 
 ---
 
