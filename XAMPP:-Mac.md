@@ -512,7 +512,7 @@ Done!
 
 ---
 
-### December 2015 update
+## December 2015 update
 
 Here’s my XAMPP 5.6.15 `httpd.conf` file (same changes as above apply):
 
@@ -659,7 +659,8 @@ LogLevel warn
 	ScriptAlias /cgi-bin/ "/Applications/XAMPP/xamppfiles/cgi-bin/"
 </IfModule>
 
-<IfModule cgid_module></IfModule>
+<IfModule cgid_module>
+</IfModule>
 
 <Directory "/Applications/XAMPP/xamppfiles/cgi-bin">
 	AllowOverride None
