@@ -725,6 +725,28 @@ Include "/Users/mhulse/Dropbox/xampp/httpd-vhosts.5.6.15.conf"
 
 ---
 
+### PHPmyAdmin
+
+Hide default databases in PHPmyAdmin.
+
+In `/Applications/XAMPP/xamppfiles/phpmyadmin/config.inc.php`, add this line right above the `End of servers configuration` comment:
+
+```
+$cfg['Servers'][$i]['hide_db']='^(information_schema|performance_schema|mysql|phpmyadmin|test|webauth)$';
+
+/**
+ * End of servers configuration
+ */
+```
+
+Before:
+
+![screenshot 2015-12-14 14 48 10](https://cloud.githubusercontent.com/assets/218624/11796602/d404e050-a271-11e5-953e-5ec666d37856.png)
+
+After:
+
+![screenshot 2015-12-14 14 48 20](https://cloud.githubusercontent.com/assets/218624/11796603/d405a120-a271-11e5-9917-88895f6c5c43.png)
+
 ### Linkages:
 
 * [Configuring VirtualHosts in XAMPP on Mac](http://answers.mak.ac.ug/kb-article/configuring-virtualhosts-xampp-mac)
