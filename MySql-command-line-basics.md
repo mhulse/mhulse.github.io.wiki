@@ -8,7 +8,7 @@ $ mysql -u root -p
 Useful commands (enter into `$ mysql` command prompt):
 
 ```mysql
-# List datases:
+# List databases:
 > SHOW DATABASES;
 
 # List mysql users:
