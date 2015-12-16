@@ -15,3 +15,15 @@ Tail the server error logs:
 ```bash
 $ tail -f /var/log/httpd/error_log
 ```
+
+## Install php
+
+If needed:
+
+```bash
+$ which php
+# If not found, you can use yum to install:
+$ sudo yum install php php-mysql
+# A restart is required:
+$ apachectl restart
+```
