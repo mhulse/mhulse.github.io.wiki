@@ -4,6 +4,11 @@ Just an outline at the moment. More info coming soon.
 
 Coming soon.
 
+In meantime, check out:
+
+* [UV mapping in Wings3d Part 1](https://www.youtube.com/watch?v=wrV_YFnOGzU)
+* [UV mapping in Wings3d Part 2](https://www.youtube.com/watch?v=ToU-2A5mjXk)
+
 ## Make transparent texture
 
 Follow the UV steps above.
