@@ -32,6 +32,8 @@ Click the <kbd>I</kbd> key.
 
 That’s the <kbd>L</kbd> key!
 
+Use <kbd>Alt</kbd> + <kbd>L</kbd> keys to grow the loop.
+
 ## Toggle wireframe view
 
 <kbd>W</kbd>
