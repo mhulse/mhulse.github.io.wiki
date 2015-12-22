@@ -43,11 +43,6 @@ Use <kbd>Alt</kbd> + <kbd>L</kbd> keys to grow the loop.
 
 <kbd>W</kbd>
 
-## UV mapping
-
-* [UV mapping in Wings3d Part 1](https://www.youtube.com/watch?v=wrV_YFnOGzU)
-* [UV mapping in Wings3d Part 1](https://www.youtube.com/watch?v=ToU-2A5mjXk)
-
 ## Import Wings 3d mesh and textures into Unity
 
 ...
