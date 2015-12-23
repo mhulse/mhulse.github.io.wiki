@@ -2,7 +2,9 @@ Just an outline at the moment. More info coming soon.
 
 ## Create a UV mesh
 
-Coming soon.
+Here’s how to [combine multiple maps into one uv map](https://youtu.be/ToU-2A5mjXk?t=7m3s). Long story short, use `combine` and <kbd>LMB</kbd> + `uv map`.
+
+More coming soon.
 
 In meantime, check out:
 
