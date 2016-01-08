@@ -1,3 +1,7 @@
+# Super quick solution:
+
+[Follow the instructions on this WIKI page](https://github.com/sphinx02/FireStarter/wiki/Install-FireStarter-and-Kodi-(only-FireTV-needed)) … Done.
+
 ## Get Kodi
 
 [Download the ANDROID “ARM” APK](https://kodi.tv/download/)
@@ -22,8 +26,6 @@ It’s an app. Install it.
 * Select favorite and open the page in the ESFE browser
 * Go to the `... More` button and choose “Open in browser”
 * Download and install kodi.apk
-
-## 
 
 ---
 
