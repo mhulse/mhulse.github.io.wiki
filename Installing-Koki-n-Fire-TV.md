@@ -2,6 +2,18 @@
 
 [Follow the instructions on this WIKI page](https://github.com/sphinx02/FireStarter/wiki/Install-FireStarter-and-Kodi-(only-FireTV-needed)) … Done.
 
+Next, install **Total Installer**; first, create a forum account here:
+
+<http://www.noobsandnerds.com/forums>
+
+… and then check this out:
+
+[Tutorial How to Install the Community Portal for Kodi](https://seo-michael.co.uk/how-to-manually-install-total-installer-for-xbmc-kodi/)
+
+From there, you can install things like çøüçh †ü|\|ér.
+
+---
+
 ## Get Kodi
 
 [Download the ANDROID “ARM” APK](https://kodi.tv/download/)
