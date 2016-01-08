@@ -10,7 +10,7 @@ Next, install **Total Installer**; first, create a forum account here:
 
 [Tutorial How to Install the Community Portal for Kodi](https://seo-michael.co.uk/how-to-manually-install-total-installer-for-xbmc-kodi/)
 
-From there, you can install things like çøüçh †ü|\|ér.
+From there, you can install things like çøüçh †ü|\\|ér.
 
 ---
 
