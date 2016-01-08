@@ -2,7 +2,9 @@
 
 [Download the ANDROID “ARM” APK](https://kodi.tv/download/)
 
-…  and upload to your server.
+…  and upload to your server. For example:
+
+<http://uploads.foo.com/kodi.apk>
 
 ## Enable Install from Unknown Sources
 
@@ -12,7 +14,19 @@
 
 It’s an app. Install it.
 
+## Get `kodi.apk`
+
+* Open ES File Explorer
+* Add a favorite with URI to `kodi.apk`
+* Save favorite
+* Select favorite and open the page in the ESFE browser
+* Go to the `... More` button and choose “Open in browser”
+* Download and install kodi.apk
+
+## 
+
 ---
 
 * [XBMC – Install Kodi on Amazon Fire TV (FireStarter)](http://www.tweaking4all.com/home-theatre/xbmc/kodi-on-amazon-fire-tv-firestarter/)
 * [How to install Kodi on Fire TV without adb and computer?](http://www.htpcbeginner.com/install-kodi-on-fire-tv-without-adb-fire-computer/)
+* [Install FireStarter on Fire TV without adb and computer](http://www.htpcbeginner.com/install-firestarter-on-fire-tv-without-adb-and-computer/)
