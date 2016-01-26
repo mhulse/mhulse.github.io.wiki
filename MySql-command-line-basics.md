@@ -1,8 +1,8 @@
-Enter into mysql prompt using:
+Enter into mysql prompt using (in this case, `root` is the user):
 
 ```bash
 $ mysql -u root -p
-# Probably no password, just hit return.
+# Probably no password if using root, so just hit return.
 ```
 
 Useful commands (enter into `$ mysql` command prompt):
