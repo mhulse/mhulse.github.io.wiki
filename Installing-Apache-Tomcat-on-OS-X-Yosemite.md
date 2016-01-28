@@ -1,6 +1,6 @@
 There’s a couple of solutions for local Apache Tomcat development on a Mac.
 
-**I prefer, and suggest, option #3 below.**
+**I prefer, and suggest, [option #3](#option-3-just-tomcat) below.**
 
 ---
 
