@@ -12,6 +12,9 @@ Though, before installation, install and setup Java.
 export JAVA_HOME='/Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Home'
 # Apple version (includes javac):
 export JAVA_HOME=$(/usr/libexec/java_home)
+# Pick or or other of the above.
+# Check my .bash_profile for real world example:
+# https://github.com/mhulse/dotfizzles
 ```
 
 1. Reload your profile (or, restart computer):
