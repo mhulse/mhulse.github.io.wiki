@@ -44,6 +44,7 @@ Dynamic includes (execution time):
 ### Links
 
 * [Stack Overflow: EL Wiki Page](http://stackoverflow.com/tags/el/info)
+* [How to avoid Java code in JSP files?](http://stackoverflow.com/questions/3177733/how-to-avoid-java-code-in-jsp-files/3180202#3180202)
 
 ### To be sorted
 
