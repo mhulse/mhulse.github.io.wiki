@@ -31,3 +31,7 @@
 * `let` declares an **immutable** constant
 * `var` declares a **mutable** variable
 * Commas not required at end of lines
+
+## Composite structures
+
+… are made up of atomic data and/or other composite structures.
