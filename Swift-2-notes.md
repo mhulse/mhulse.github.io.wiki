@@ -8,5 +8,9 @@
 ## Data Sequences & Combinations
 
 1. Strings: Characters in sequence
-1. Lists: Mutable sequence of individual elements: `[3, 1, 4, 9, 2]`
+1. Lists: **Mutable** sequence of individual elements: `[3, 1, 4, 9, 2]`, `["Apple", "Banana", "Caramel"]`, `[true, false, true, true]` (values are typically of the same data type)
+1. Enumerations: **Immutable** sets of data values (values are the same data type)
+1. Itemizations: Combination of different data types to form a finite set: `[false, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, true]`
+1. 
+
 
