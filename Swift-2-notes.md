@@ -11,6 +11,23 @@
 1. Lists: **Mutable** sequence of individual elements: `[3, 1, 4, 9, 2]`, `["Apple", "Banana", "Caramel"]`, `[true, false, true, true]` (values are typically of the same data type)
 1. Enumerations: **Immutable** sets of data values (values are the same data type)
 1. Itemizations: Combination of different data types to form a finite set: `[false, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, true]`
-1. 
 
+## Comments
 
+```
+// <- this is a single-line comment
+/*
+ * <- this is a multi-line comment
+ */
+```
+
+## Atomic Data
+
+* Booleans must be lowercase `true, false`
+* Floats need to have `0` and a decimal place: `0.12` (not `.12`)
+
+## Data Definitions
+
+* `let` declares an **immutable** constant
+* `var` declares a **mutable** variable
+* Commas not required at end of lines
