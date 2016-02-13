@@ -1,3 +1,5 @@
+Notes from Swift: [Programming, Master's Handbook](http://amzn.com/B010QCYBIS).
+
 ## Atomic Data Types
 
 1. Booleans: `True` or `False`
@@ -35,3 +37,12 @@
 ## Composite structures
 
 … are made up of atomic data and/or other composite structures.
+
+These can be classes or structs.
+
+> Think of Classes as Blueprints for a house, and Objects as actual houses designed from the Blueprints.
+
+* Classes = more flexible
+* Structs = Quicker to load and access
+
+
