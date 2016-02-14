@@ -34,7 +34,9 @@ Notes from Swift: [Programming, Master's Handbook](http://amzn.com/B010QCYBIS).
 * `var` declares a **mutable** variable
 * Commas not required at end of lines
 
-## Composite structures
+## Compound/Composite Data
+
+### Class and Struct Variables in Swift
 
 … are made up of atomic data and/or other composite structures.
 
@@ -44,5 +46,13 @@ These can be classes or structs.
 
 * Classes = more flexible
 * Structs = Quicker to load and access
+
+## Optional Variables using `?`
+
+… are variables that can be defined but do not require an initial value:
+
+```swift
+let variableName:String?
+```
 
 
