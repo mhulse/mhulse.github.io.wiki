@@ -74,4 +74,17 @@ let fark:String?
 fark = "hello"
 ```
 
+## Functions
+
+Overall, the syntax structure for Swift functions are so:
+
+```swift
+func functionName(<inputName>:<input DataType>)-><output DataType> {
+	
+	// Your function’s actions here …
+	
+	return data // Must match output DataType.
+	
+}
+```
 
