@@ -88,3 +88,7 @@ func functionName(<inputName>:<input DataType>)-><output DataType> {
 }
 ```
 
+If your Swift function has no data outputs, simply set its output type to `Void`.
+
+
+
