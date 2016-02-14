@@ -47,6 +47,8 @@ These can be classes or structs.
 * Classes = more flexible
 * Structs = Quicker to load and access
 
+> The rule of thumb is: if you want something quick and simple, design a Struct. If you want flexibility, design a Class.
+
 ```swift
 // Class:
 class fooClass {
