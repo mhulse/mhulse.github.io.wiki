@@ -47,12 +47,29 @@ These can be classes or structs.
 * Classes = more flexible
 * Structs = Quicker to load and access
 
+```swift
+// Class:
+class fooClass {
+	let baz = 1
+}
+let test1:fooClass = fooClass()
+print(test1.baz)
+// Struct:
+struct fooStruct {
+	let baz = 1
+}
+let test2 = fooStruct()
+print(test2.baz)
+```
+
 ## Optional Variables using `?`
 
 … are variables that can be defined but do not require an initial value:
 
 ```swift
-let variableName:String?
+let fark:String?
+// ... later:
+fark = "hello"
 ```
 
 
