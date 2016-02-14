@@ -16,7 +16,7 @@ Notes from Swift: [Programming, Master's Handbook](http://amzn.com/B010QCYBIS).
 
 ## Comments
 
-```
+```swift
 // <- this is a single-line comment
 /*
  * <- this is a multi-line comment
