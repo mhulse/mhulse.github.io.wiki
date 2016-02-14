@@ -53,13 +53,13 @@ class fooClass {
 	let baz = 1
 }
 let test1:fooClass = fooClass()
-print(test1.baz)
+print(test1.baz) // 1
 // Struct:
 struct fooStruct {
-	let baz = 1
+	let baz = 2
 }
 let test2 = fooStruct()
-print(test2.baz)
+print(test2.baz) // 2
 ```
 
 ## Optional Variables using `?`
