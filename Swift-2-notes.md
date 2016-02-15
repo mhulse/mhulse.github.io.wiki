@@ -74,6 +74,11 @@ let fark:String?
 fark = "hello"
 ```
 
+## Optional Variables using `!`
+
+> In a type declaration the ! is similar to the ?. Both are an optional, but the ! is an “[implicitly unwrapped](https://developer.apple.com/library/ios/documentation/Swift/Conceptual/Swift_Programming_Language/TheBasics.html#//apple_ref/doc/uid/TP40014097-CH5-ID334)” optional, meaning that you do not have to unwrap it to access the value (but it can still be nil).  
+– http://stackoverflow.com/a/24122706/922323
+
 ## Functions
 
 Overall, the syntax structure for Swift functions are so:
