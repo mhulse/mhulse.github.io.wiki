@@ -95,5 +95,14 @@ func functionName(<inputName>:<input DataType>)-><output DataType> {
 
 If your Swift function has no data outputs, simply set its output type to `Void`.
 
+## Generic function
 
+Use `<xxx>` to declare the generic object type being passed in:
 
+```swift
+func typeof<obj>(obj:obj)->String {
+	return Mirror(reflecting:obj).description
+}
+```
+
+You could even pass back the same generic object in the `->obj` return value.
