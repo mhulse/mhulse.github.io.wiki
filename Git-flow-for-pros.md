@@ -1,7 +1,7 @@
 ## Vim essential edit commands:
 
-1. `a`: Append text after the cursor [count] times.
-1. `A`: Append text at the end of the line [count] times.
+1. `a`: **Append text after the cursor** [count] times.
+1. `A`: **Append text at the end of the line** [count] times.
 1. `i`: **Insert text before the cursor** [count] times.
 1. `I`: **Insert text before the first non-blank in the line** [count] times.
 1. `gI`: **Insert text in column 1** [count] times.
