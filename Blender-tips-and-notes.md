@@ -1,8 +1,16 @@
 These tips are geared for users on a Mac laptop using a three mouse button mouse.
 
+## Cleaning up
+
+In Edit mode, go to the <kbd>Mesh</kbd> menu and choose any of the options under <kbd>Clean Up</kbd>.
+
 ## Contextual menus
 
 * In any mode, press <kbd>W</kbd> to access the “Specials” menu; depending on the context, you’ll get some useful options.
+* In Edit mode:
+	* … <kbd>CTRL</kbd> + <kbd>E</kbd> to access the “Edges” contextual menu.
+	* … <kbd>CTRL</kbd> + <kbd>E</kbd> to access the “Faces” contextual menu.
+	* … <kbd>CTRL</kbd> + <kbd>V</kbd> to access the “Vertices” contextual menu.
 
 ## View modes
 
