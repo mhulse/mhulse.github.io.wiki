@@ -1,8 +1,15 @@
 These tips are geared for users on a Mac laptop using a three mouse button mouse.
 
-## Export SVG from Illy to Blender
+## Contextual menus
 
-![illy-svg-export-settings](https://cloud.githubusercontent.com/assets/218624/11139038/15235d84-897f-11e5-980c-531622a25a90.png)
+* In any mode, press <kbd>W</kbd> to access the “Specials” menu; depending on the context, you’ll get some useful options.
+
+## View modes
+
+* Click the <kbd>Z</kbd> key to toggle “wireframe” mode.
+* Limit selection to visible:
+
+ ![limit](https://cloud.githubusercontent.com/assets/218624/13377942/033139e0-dda6-11e5-9801-650a279cee76.gif)
 
 ## Views
 
@@ -14,6 +21,8 @@ Click and hold <kbd>MMB</kbd>, and move mouse. Use <kbd>SHIFT</kbd> to pan aroun
 
 ## Selecting things
 
+**In Object mode:**
+
 Use <kbd>RMB</kbd> for selection. Hold down <kbd>SHIFT</kbd> to select multiple.
 
 Use the <kbd>A</kbd> key to select all!
@@ -22,14 +31,20 @@ Use <kbd>CTRL</kbd> + <kbd>LMB</kbd> (in object mode) to select multiple objects
 
 Use <kbd>B</kbd> to select using a **rectangular marquee**.
 
+**In Edit mode:**
+
+With one or more vertex, face or edge selected, click <kbd>L</kbd> key.
+
+Click <kbd>C</kbd> and paint your selection; use the <kbd>MMB</kbd> to size the brush. Click <kbd>RMB</kbd> to exit.
+
 ## De-selecting things
 
 Use the <kbd>A</kbd> key!
 
-## Deleting things
+## Deleting or hiding things
 
-1. Set the mode to object mode (<kbd>TAB</kbd> key).
-1. Select the object you want to delete and press <kbd>X<kbd> or <kbd>FN</kbd> + <kbd>DELETE</kbd>, then press <kbd>RETURN</kbd> to confirm.
+* In Object mode Select the object you want to delete and press <kbd>X</kbd> or <kbd>FN</kbd> + <kbd>DELETE</kbd>, then press <kbd>RETURN</kbd> to confirm.
+* Press <kbd>H</kbd> to hide an object and <kbd>ALT</kbd> + <kbd>H</kbd> to unhide.
 
 ## Focus selection
 
@@ -62,14 +77,75 @@ Double click to apply the cut(s).
 
 ## Subdivide
 
-Click the <kbd>W</kbd> and choose `Subdivide`. A button can also be found in the `Mesh Tools` panel.
+Click the <kbd>W</kbd> and choose `Subdivide`. A “Subdivide” button can also be found in the `Mesh Tools` panel.
 
 ## Center pivot to newly joined object
 
 * <kbd>SHIFT</kbd> + <kbd>S</kbd> → `Cursor to Selected`.
 * Go back to Object mode and use <kbd>CTRL</kbd> + <kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>C</kbd> → `Origin to 3D Cursor`
 
-## Groups
+## Point of origin
+
+In object mode, with an object selected, put cursor where you want the point of origin and click the `.` or `,` buttons to toggle:
+
+![origin](https://cloud.githubusercontent.com/assets/218624/13377437/50c6449a-dd90-11e5-9994-b00af57f98c2.gif)
+
+## Groups, parents and joins
+
+**Groups:**
 
 * Use <kbd>CTRL</kbd> + <kbd>G</kbd> to create new group of objects.
+* Remove from group using <kbd>CTRL</kbd> + <kbd>ALT</kbd> + <kbd>G</kbd>.
+* Removing from all groups is with <kbd>CTRL</kbd> + <kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>G</kbd>.
+* Additionally, you can add or remove a specific object from a group using the object properties panel.
 * In object mode, with one object selected, use <kbd>SHIFT</kbd> + <kbd>G</kbd> to select all objects in group.
+
+**Parenting:**
+
+* <kbd>CTRL</kbd> + <kbd>P</kbd> creates a parent-child relationship.
+* <kbd>ALT</kbd> + <kbd>P</kbd> removes parent.
+
+**Joining:**
+
+* To join all objects, <kbd>CTRL</kbd> + <kbd>J</kbd>.
+
+## Boolean
+
+* Create two overlapping objects.
+* Apply a “Boolean” modifier to one of them.
+* Use the eye dropper to choose the other object.
+* Change the operation to “Union”.
+* Click apply.
+* Hide the newly-created object using <kbd>CTRL</kbd> + <kbd>H</kbd>.
+* Delete the old object.
+* Unhide the new object using <kbd>ALT</kbd> + <kbd>H</kbd>.
+
+![boolean](https://cloud.githubusercontent.com/assets/218624/13378167/15fda3c4-ddb0-11e5-8ab0-3964c3872021.gif)
+
+## Copy/paste
+
+In Object mode, <kbd>RMB</kbd> click on the object and use <kbd>CMD</kbd> + <kbd>C</kbd> then <kbd>CMD</kbd> + <kbd>V</kbd>. It will paste in place, so move the object into desired position.
+
+## Plugin installation
+
+As an example, install this code:
+
+* [object_drop_to_ground.py](https://gist.github.com/mhulse/571947fbe5ca16b7f2b7)
+
+Put it here:
+
+```text
+/Volumes/storage/Users/mhulse/Library/Application Support/Blender/2.76/scripts/addons/
+```
+
+Or, go to user preferences, Add-ons, and click “install from file”.
+
+Enable the plugin in the prefs by clicking the checkbox next to its name.
+
+Usage:
+
+![drop](https://cloud.githubusercontent.com/assets/218624/13377794/89475368-dd9f-11e5-8021-d159ee723a9a.gif)
+
+## Export SVG from Illy to Blender
+
+![illy-svg-export-settings](https://cloud.githubusercontent.com/assets/218624/11139038/15235d84-897f-11e5-980c-531622a25a90.png)
