@@ -111,7 +111,7 @@ In object mode, with an object selected, put cursor where you want the point of 
 **Parenting:**
 
 * <kbd>CTRL</kbd> + <kbd>P</kbd> creates a parent-child relationship.
-* <kbd>ALT</kbd> + <kbd>P</kbd> removes parent.
+* <kbd>CTRL</kbd> + <kbd>ALT</kbd> + <kbd>P</kbd> removes parent.
 
 **Joining:**
 
