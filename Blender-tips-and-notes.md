@@ -1,5 +1,13 @@
 These tips are geared for users on a Mac laptop using a three mouse button mouse.
 
+## [Bending](https://www.blender.org/manual/modeling/meshes/editing/deforming/bend.html)
+
+In Edit mode, press <kbd>SHIFT</kbd> + <kbd>W</kbd>:
+
+![bend](https://cloud.githubusercontent.com/assets/218624/13418982/82f5470e-df2f-11e5-87fd-ce9a38d8aec4.gif)
+
+This tool rotates a line of selected elements forming an arc between the mouse-cursor and the 3D-cursor.
+
 ## Array modifier
 
 Apply `Array` modifier to object. In Object mode, `Apply` the modifier. Back in Edit mode, hit <kbd>W</kbd> and <kbd>R</kbd> to remove doubles:
