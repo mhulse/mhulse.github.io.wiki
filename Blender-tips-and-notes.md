@@ -1,5 +1,9 @@
 These tips are geared for users on a Mac laptop using a three mouse button mouse.
 
+## Create new objects, quickly
+
+Use <kbd>SHIFT</kbd> + <kbd>A</kbd> and choose an object from the “Mesh” contextual menu.
+
 ## Cleaning up
 
 In Edit mode, go to the <kbd>Mesh</kbd> menu and choose any of the options under <kbd>Clean Up</kbd>.
