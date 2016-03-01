@@ -1,5 +1,11 @@
 These tips are geared for users on a Mac laptop using a three mouse button mouse.
 
+## Array modifier
+
+Apply `Array` modifier to object. In Object mode, `Apply` the modifier. Back in Edit mode, hit <kbd>W</kbd> and <kbd>R</kbd> to remove doubles:
+
+![array](https://cloud.githubusercontent.com/assets/218624/13418656/557a610e-df2c-11e5-8da1-30acdbd22e38.gif)
+
 ## Create new objects, quickly
 
 Use <kbd>SHIFT</kbd> + <kbd>A</kbd> and choose an object from the “Mesh” contextual menu.
