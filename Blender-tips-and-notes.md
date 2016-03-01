@@ -69,11 +69,24 @@ You can also switch modes via the dropdown at bottom-left of window:
 
 ![screenshot 2015-10-24 15 17 47](https://cloud.githubusercontent.com/assets/218624/10713038/6b790caa-7a62-11e5-99a4-4ebe94e4656c.png)
 
-## Extrude, rotate, and scale
+## Extrude, rotate, scale and move
 
-Push <kbd>E</kbd>, <kbd>R</kbd> and <kbd>S</kbd> respectively.
+Push <kbd>E</kbd>, <kbd>R</kbd>, <kbd>S</kbd> and <kbd>G</kbd> respectively.
 
 To constrain to an axis, push one of the above keys and then push <kbd>X</kbd>, <kbd>Y</kbd> or <kbd>Z</kbd>.
+
+For more precise numeric changes, after pressing <kbd>R</kbd>, <kbd>S</kbd> or <kbd>G</kbd>, type a number to indicate the magnitude of the transformation.
+
+To constrain numeric input on an axis:
+
+* Press <kbd>G</kbd>, <kbd>X</kbd>, <kbd>Y</kbd> or <kbd>Z</kbd>, then <kbd>0-9</kbd>, and then <kbd>↵ Enter</kbd>.
+* Pressing <kbd>X</kbd>, <kbd>Y</kbd> or <kbd>Z</kbd> again will constrain movement to the [*Transform* Orientation](http://wiki.blender.org/index.php/Doc:2.4/Manual/3D_interaction/Transform_Control/Transform_Orientations).
+
+## Merge faces
+
+Merge all selected vertices into an unique one, deleting all others:
+
+![merge](https://cloud.githubusercontent.com/assets/218624/13417637/aae78478-df22-11e5-881e-095425f9c321.gif)
 
 ## Loop cut
 
