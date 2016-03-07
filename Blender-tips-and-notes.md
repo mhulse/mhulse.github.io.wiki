@@ -1,5 +1,11 @@
 These tips are geared for users on a Mac laptop using a three mouse button mouse.
 
+## Snap
+
+<kbd>SHIFT</kbd> + <kbd>S</kbd>
+
+![screenshot 2016-03-06 20 11 59](https://cloud.githubusercontent.com/assets/218624/13560736/c3c0e96c-e3d7-11e5-8f54-63b2e13e0359.png)
+
 ## Mesh Select Mode
 
 <kbd>CTRL</kbd> + <kbd>TAB</kbd>
