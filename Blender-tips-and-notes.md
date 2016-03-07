@@ -1,5 +1,11 @@
 These tips are geared for users on a Mac laptop using a three mouse button mouse.
 
+## Mesh Select Mode
+
+<kbd>CTRL</kbd> + <kbd>TAB</kbd>
+
+![screenshot 2016-03-06 18 53 23](https://cloud.githubusercontent.com/assets/218624/13559787/be0c3ec8-e3cc-11e5-92bc-c16361d2f323.png)
+
 ## Delete/dissolve
 
 Hit the <kbd>X</kbd> key.
