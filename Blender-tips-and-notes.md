@@ -6,6 +6,10 @@ These tips are geared for users on a Mac laptop using a three mouse button mouse
 
 ![screenshot 2016-03-06 18 53 23](https://cloud.githubusercontent.com/assets/218624/13559787/be0c3ec8-e3cc-11e5-92bc-c16361d2f323.png)
 
+Same as clicking these buttons:
+
+![screenshot 2016-03-06 18 54 35](https://cloud.githubusercontent.com/assets/218624/13559819/061a1e38-e3cd-11e5-8c61-ee9748b0a6ff.png)
+
 ## Delete/dissolve
 
 Hit the <kbd>X</kbd> key.
