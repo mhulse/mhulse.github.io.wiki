@@ -1,6 +1,6 @@
 These tips are geared for users on a Mac laptop using a three mouse button mouse.
 
-## Delete
+## Delete/dissolve
 
 Hit the <kbd>X</kbd> key.
 
