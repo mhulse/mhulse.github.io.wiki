@@ -102,7 +102,7 @@ To constrain numeric input on an axis:
 
 ## Merge faces
 
-Merge all selected vertices into an unique one, deleting all others:
+Use <kbd>ALT</kbd> + <kbd>M</kbd> to merge all selected vertices into an unique one, deleting all others:
 
 ![merge](https://cloud.githubusercontent.com/assets/218624/13417637/aae78478-df22-11e5-881e-095425f9c321.gif)
 
