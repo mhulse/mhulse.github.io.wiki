@@ -8,10 +8,10 @@ I would like to cancel my Lane County voting status
 
 I, [First Last], wish to have my Lane County voting status canceled.
 
-Date: [MM/DD/YYYY]
-Name: [First Last]
-DOB: [MM/DD/YYYY]
-Address:
-1234 Fake Street
-Eugene, Oregon
+Date: [MM/DD/YYYY]  
+Name: [First Last]  
+DOB: [MM/DD/YYYY]  
+Address:  
+1234 Fake Street  
+Eugene, Oregon  
 97404
