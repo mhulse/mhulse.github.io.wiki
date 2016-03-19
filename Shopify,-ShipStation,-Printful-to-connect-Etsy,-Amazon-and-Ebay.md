@@ -6,7 +6,7 @@ Create accounts at:
 1. Ebay
 1. Etsy
 1. [Shopify](https://www.shopify.com/)
-1. ShipStation](http://www.shipstation.com/)
+1. [ShipStation](http://www.shipstation.com/)
 1. [Printful](https://www.theprintful.com)
 
 ## Shopify setup
