@@ -17,6 +17,8 @@ Visit the [Shopify App Store](https://apps.shopify.com/) and install the [ShipSt
 
 First, [watch this video](https://youtu.be/5Jmqo4N1c5Q) for an overview.
 
+> You connect your store to Shipstation, then connect Shipstation to your Printful account. Shipstation is a platfrom that collects all of your orders and can keep track of then they’re shipped. They integrate with many other platforms to make online sales easier.
+
 ## Printful setup
 
 First, [check out this page](https://www.theprintful.com/landing/overview-print-products-fulfillment) for an overview.
