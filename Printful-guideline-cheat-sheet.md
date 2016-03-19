@@ -8,5 +8,5 @@
 ## [T-shirts](https://www.theprintful.com/product/t-shirts)
 
 Style | Dimensions | For sizes
---- | ---
+--- | --- | ---
 Anvil 990B Youth | 12” x 16” | Medium, Large, X-Large
