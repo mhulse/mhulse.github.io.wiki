@@ -5,8 +5,8 @@
 * RGB color space
 * 150 DPI
 
-## T-shirt templates
+## [T-shirts](https://www.theprintful.com/product/t-shirts)
 
-Style | Dimensions
+Style | Dimensions | For sizes
 --- | ---
-Anvil 990B Youth | 12” x 16”
+Anvil 990B Youth | 12” x 16” | Medium, Large, X-Large
