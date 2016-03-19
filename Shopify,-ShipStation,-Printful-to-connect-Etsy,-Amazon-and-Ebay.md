@@ -23,10 +23,11 @@ First, [watch this video](https://youtu.be/5Jmqo4N1c5Q) for an overview.
 
 Next, login to your account and connect to your desired marketplaces (e.g., Ebay, Amazon, Etsy, etc.) by clicking on the [Store Setup](https://ss5.shipstation.com/#/settings/stores) navigation link. Follow the steps to login/connect to the chosen marketplaces.
 
-
+Now, [generate an API key](https://ss5.shipstation.com/#/settings/api). Take note of the key and the secret.
 
 ## Printful setup
 
 First, [check out this page](https://www.theprintful.com/landing/shipstation-print-products-fulfillment) for an overview of how Printful works with Shopify and ShipStation.
 
+Now connect to your ShipStation account via the [Stores](https://www.theprintful.com/dashboard/store) page.
 
