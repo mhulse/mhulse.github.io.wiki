@@ -7,6 +7,31 @@
 
 ## [T-shirts](https://www.theprintful.com/product/t-shirts)
 
+**Summary:**
+
+```txt
+3600px x 4800px
+3000px x 3600px
+1800px x 2400px
+1800px x 2400px
+1800px x 2400px
+1800px x 2100px
+1800px x 2100px
+1800px x 2100px
+1650px x 2400px
+1650px x 2100px
+1650px x 1950px
+1500px x 900px
+1500px x 1800px
+1500px x 1800px
+1500px x 1800px
+1500px x 1800px
+1500px x 1650px
+1200px x 750px
+1050px x 1200px
+1050px x 1200px
+```
+
 ### Men, Women & Youth T-Shirts
 
 #### 12x16
