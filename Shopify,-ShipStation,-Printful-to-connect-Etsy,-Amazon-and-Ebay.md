@@ -15,5 +15,9 @@ Visit the [Shopify App Store](https://apps.shopify.com/) and install the [ShipSt
 
 ## ShipStation setup
 
-First, [watch this video](https://youtu.be/5Jmqo4N1c5Q).
+First, [watch this video](https://youtu.be/5Jmqo4N1c5Q) for an overview.
+
+## Printful setup
+
+First, [check out this page](https://www.theprintful.com/landing/overview-print-products-fulfillment) for an overview.
 
