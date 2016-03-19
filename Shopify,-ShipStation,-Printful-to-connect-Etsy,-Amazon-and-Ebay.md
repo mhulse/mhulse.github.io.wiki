@@ -12,3 +12,8 @@ Create accounts at:
 ## Shopify setup
 
 Visit the [Shopify App Store](https://apps.shopify.com/) and install the [ShipStation plugin](https://apps.shopify.com/shipstation).
+
+## ShipStation setup
+
+First, [watch this video](https://youtu.be/5Jmqo4N1c5Q).
+
