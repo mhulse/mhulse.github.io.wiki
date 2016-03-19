@@ -34,3 +34,9 @@ Also, read about their [print guidelines](https://www.theprintful.com/product/t-
 Now connect to your ShipStation account via the [Stores](https://www.theprintful.com/dashboard/store) page.
 
 Enter the ShipStation API key and secret and connect to a 
+
+---
+
+## Links
+
+* [Transparency in DTG files: Things you should know about transparent graphics](https://www.theprintful.com/transparency-in-dtg-files)
