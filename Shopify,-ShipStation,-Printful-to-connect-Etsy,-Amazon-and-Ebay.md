@@ -29,5 +29,8 @@ Now, [generate an API key](https://ss5.shipstation.com/#/settings/api). Take not
 
 First, [check out this page](https://www.theprintful.com/landing/shipstation-print-products-fulfillment) for an overview of how Printful works with Shopify and ShipStation.
 
+Also, read about their [print guidelines](https://www.theprintful.com/product/t-shirts).
+
 Now connect to your ShipStation account via the [Stores](https://www.theprintful.com/dashboard/store) page.
 
+Enter the ShipStation API key and secret and connect to a 
