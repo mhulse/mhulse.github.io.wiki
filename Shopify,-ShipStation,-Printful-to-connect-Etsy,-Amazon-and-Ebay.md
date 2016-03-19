@@ -11,15 +11,22 @@ Create accounts at:
 
 ## Shopify setup
 
-Visit the [Shopify App Store](https://apps.shopify.com/) and install the [ShipStation plugin](https://apps.shopify.com/shipstation).
+Setup a [credit card](https://mhulse.myshopify.com/admin/settings/account).
+
+Visit the [Shopify App Store](https://apps.shopify.com/) and install the [ShipStation plugin](https://apps.shopify.com/shipstation). This will connect your Shopify account to ShipStation.
 
 ## ShipStation setup
 
 First, [watch this video](https://youtu.be/5Jmqo4N1c5Q) for an overview.
 
-> You connect your store to Shipstation, then connect Shipstation to your Printful account. Shipstation is a platfrom that collects all of your orders and can keep track of then they’re shipped. They integrate with many other platforms to make online sales easier.
+> You connect your store to Shipstation, then connect Shipstation to your Printful account. Shipstation is a platform that collects all of your orders and can keep track of then they’re shipped. They integrate with many other platforms to make online sales easier.
+
+Next, login to your account and connect to your desired marketplaces (e.g., Ebay, Amazon, Etsy, etc.) by clicking on the [Store Setup](https://ss5.shipstation.com/#/settings/stores) navigation link. Follow the steps to login/connect to the chosen marketplaces.
+
+
 
 ## Printful setup
 
-First, [check out this page](https://www.theprintful.com/landing/overview-print-products-fulfillment) for an overview.
+First, [check out this page](https://www.theprintful.com/landing/shipstation-print-products-fulfillment) for an overview of how Printful works with Shopify and ShipStation.
+
 
