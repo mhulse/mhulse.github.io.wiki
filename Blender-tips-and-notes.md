@@ -1,5 +1,9 @@
 These tips are geared for users on a Mac laptop using a three mouse button mouse.
 
+## 3D cursor
+
+Reset cursor to center use <kbd>SHIFT</kbd> + <kbd>C</kbd>.
+
 ## Snap
 
 <kbd>SHIFT</kbd> + <kbd>S</kbd>
