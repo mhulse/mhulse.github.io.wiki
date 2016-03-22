@@ -4,8 +4,7 @@ These tips are geared for users on a Mac laptop using a three mouse button mouse
 
 ```bash
 $ cd Dropbox
-$ mkdir blender && cd blender
-$ ln -s /Volumes/storage/Users/mhulse/Library/Application\ Support/Blender/
+$ ln -s /Volumes/storage/Users/mhulse/Library/Application\ Support/Blender/ blender
 ```
 
 This will put a symlink in your dropbox to Blender’s pref files; Dropbox will follow the symlinks and back up your prefs.
