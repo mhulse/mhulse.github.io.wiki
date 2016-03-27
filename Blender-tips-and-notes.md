@@ -1,5 +1,25 @@
 These tips are geared for users on a Mac laptop using a three mouse button mouse.
 
+## Screen capture
+
+Install “[Screencast Key Status Tool](https://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/3D_interaction/Screencast_Key_Status_Tool)”.
+
+Restart Blender and enable the above addon.
+
+Configure addon via the 3D view properties panel (<kbd>N</kbd> key) (see below).
+
+Also, click the render button and modify the output options:
+
+![render](https://cloud.githubusercontent.com/assets/218624/14068203/f7bc0a9e-f430-11e5-8824-e219fc92452f.png)
+
+Click <kbd>ALT</kbd> + <kbd>F3</kbd> to start recording.
+
+Click the red `X` to stop recording.
+
+## Properties
+
+Click <kbd>N</kbd> key.
+
 ## Backup prefs
 
 ```bash
@@ -8,6 +28,8 @@ $ ln -s /Volumes/storage/Users/mhulse/Library/Application\ Support/Blender/ blen
 ```
 
 This will put a symlink in your dropbox to Blender’s pref files; Dropbox will follow the symlinks and back up your prefs.
+
+**Tip:** Lock the `startup.blend` file to avoid accidentally overwriting it.
 
 ## 3D cursor
 
@@ -124,9 +146,9 @@ You can also switch modes via the dropdown at bottom-left of window:
 
 ![screenshot 2015-10-24 15 17 47](https://cloud.githubusercontent.com/assets/218624/10713038/6b790caa-7a62-11e5-99a4-4ebe94e4656c.png)
 
-## Extrude, rotate, scale and move
+## Extrude, inset, rotate, scale and move
 
-Push <kbd>E</kbd>, <kbd>R</kbd>, <kbd>S</kbd> and <kbd>G</kbd> respectively.
+Push <kbd>E</kbd>, <kbd>I</kbd>, <kbd>R</kbd>, <kbd>S</kbd> and <kbd>G</kbd> respectively.
 
 To constrain to an axis, push one of the above keys and then push <kbd>X</kbd>, <kbd>Y</kbd> or <kbd>Z</kbd>.
 
