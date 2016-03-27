@@ -137,6 +137,8 @@ To constrain numeric input on an axis:
 * Press <kbd>G</kbd>, <kbd>X</kbd>, <kbd>Y</kbd> or <kbd>Z</kbd>, then <kbd>0-9</kbd>, and then <kbd>↵ Enter</kbd>.
 * Pressing <kbd>X</kbd>, <kbd>Y</kbd> or <kbd>Z</kbd> again will constrain movement to the [*Transform* Orientation](http://wiki.blender.org/index.php/Doc:2.4/Manual/3D_interaction/Transform_Control/Transform_Orientations).
 
+To scale on only two axii, click  <kbd>S</kbd> for scale, and <kbd>SHIFT</kbd> + <kbd>Z</kbd> (where <kbd>Z</kbd> is the axis you don’t want to include in the transformation).
+
 ## Merge faces
 
 Use <kbd>ALT</kbd> + <kbd>M</kbd> to merge all selected vertices into an unique one, deleting all others:
