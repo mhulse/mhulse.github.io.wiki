@@ -1,5 +1,9 @@
 These tips are geared for users on a Mac laptop using a three mouse button mouse.
 
+## Individual origins as center
+
+Use <kbd>CTRL</kbd> + <kbd>.</kbd> and <kbd>OPTION</kbd> + <kbd>.</kbd> to toggle.
+
 ## Grow selection
 
 <kbd>CTRL</kbd> + <kbd>+</kbd> to grow and <kbd>CTRL</kbd> + <kbd>-</kbd> to shrink.
