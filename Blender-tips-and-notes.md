@@ -148,6 +148,8 @@ You can also switch modes via the dropdown at bottom-left of window:
 
 ## Extrude, inset, rotate, scale and move
 
+In edit mode:
+
 Push <kbd>E</kbd>, <kbd>I</kbd>, <kbd>R</kbd>, <kbd>S</kbd> and <kbd>G</kbd> respectively.
 
 To constrain to an axis, push one of the above keys and then push <kbd>X</kbd>, <kbd>Y</kbd> or <kbd>Z</kbd>.
