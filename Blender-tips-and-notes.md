@@ -1,5 +1,9 @@
 These tips are geared for users on a Mac laptop using a three mouse button mouse.
 
+## Bevel
+
+<kbd>CTRL</kbd> + <kbd>B</kbd>
+
 ## Screen capture
 
 Install “[Screencast Key Status Tool](https://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/3D_interaction/Screencast_Key_Status_Tool)”.
