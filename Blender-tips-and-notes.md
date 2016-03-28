@@ -1,5 +1,11 @@
 These tips are geared for users on a Mac laptop using a three mouse button mouse.
 
+## Grow selection
+
+<kbd>CTRL</kbd> + <kbd>+</kbd> to grow and <kbd>CTRL</kbd> + <kbd>-</kbd> to shrink.
+
+**Note:** If on a laptop, it’s best to turn on “emulate numpad” via the user prefs.
+
 ## [Edge and face loop select](https://www.blender.org/manual/modeling/meshes/selecting/index.html)
 
 **For edge and face loops**, <kbd>ALT</kbd> + <kbd>RMB</kbd>, <kbd>SHIFT</kbd> + <kbd>ALT</kbd> + <kbd>RMB</kbd> for modifying an existing selection.
