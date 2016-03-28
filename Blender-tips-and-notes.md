@@ -8,9 +8,9 @@ These tips are geared for users on a Mac laptop using a three mouse button mouse
 
 ## [Edge and face loop select](https://www.blender.org/manual/modeling/meshes/selecting/index.html)
 
-**For edge and face loops**, <kbd>ALT</kbd> + <kbd>RMB</kbd>, <kbd>SHIFT</kbd> + <kbd>ALT</kbd> + <kbd>RMB</kbd> for modifying an existing selection.
+**For edge and face loops**, <kbd>ALT</kbd> + <kbd>RMB</kbd> or <kbd>SHIFT</kbd> + <kbd>ALT</kbd> + <kbd>RMB</kbd> for modifying an existing selection.
 
-**For edge rings**, <kbd>ALT</kbd> + <kbd>CTRL</kbd> + <kbd>RMB</kbd> - or <kbd>SHIFT</kbd> + <kbd>ALT</kbd> + <kbd>CTRL</kbd> + <kbd>RMB</kbd> for modifying existing selection.
+**For edge rings**, <kbd>ALT</kbd> + <kbd>CTRL</kbd> + <kbd>RMB</kbd> or <kbd>SHIFT</kbd> + <kbd>ALT</kbd> + <kbd>CTRL</kbd> + <kbd>RMB</kbd> for modifying existing selection.
 
 ## Bevel
 
