@@ -1,5 +1,15 @@
 These tips are geared for users on a Mac laptop using a three mouse button mouse.
 
+## Cut or Join
+
+<kbd>k</kbd> for cut tool; <kbd>ENTER</kbd> to apply:
+
+![o84fv](https://cloud.githubusercontent.com/assets/218624/14129929/864e7fcc-f5e3-11e5-8e40-91ef01fb86c3.gif)
+
+After selecting two vertices you want to connect with an edge and press <kbd>J</kbd>:
+
+![dnevq](https://cloud.githubusercontent.com/assets/218624/14129943/b6f02ed2-f5e3-11e5-9e17-6225476c268a.gif)
+
 ## Individual origins as center
 
 Use <kbd>CTRL</kbd> + <kbd>.</kbd> and <kbd>OPTION</kbd> + <kbd>.</kbd> to toggle.
