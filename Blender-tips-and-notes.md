@@ -1,5 +1,9 @@
 These tips are geared for users on a Mac laptop using a three mouse button mouse.
 
+## [Vert](https://www.blender.org/manual/modeling/meshes/editing/vertices.html?highlight=vertex%20slide) slide along edge
+
+> Select the point and press <kbd>ShiftV</kbd> or <kbd>GG</kbd>. Alternatively you can go through the menus by selecting Mesh -> Vertices -> Slide. Then move it to the desired point on the line with the mouse and click to set it. Hold <kbd>Alt</kbd> to slide it past the end of the edge.
+
 ## Cut or Join
 
 <kbd>k</kbd> for cut tool; <kbd>SHIFT</kbd> + <kbd>K</kbd> to apply to selection; <kbd>ENTER</kbd> to apply:
