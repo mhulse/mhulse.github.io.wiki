@@ -2,7 +2,7 @@ These tips are geared for users on a Mac laptop using a three mouse button mouse
 
 ## Cut or Join
 
-<kbd>k</kbd> for cut tool; <kbd>ENTER</kbd> to apply:
+<kbd>k</kbd> for cut tool; <kbd>SHIFT</kbd> + <kbd>K</kbd> to apply to selection; <kbd>ENTER</kbd> to apply:
 
 ![o84fv](https://cloud.githubusercontent.com/assets/218624/14129929/864e7fcc-f5e3-11e5-8e40-91ef01fb86c3.gif)
 
