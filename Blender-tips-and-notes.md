@@ -6,7 +6,7 @@ In edit mode, click <kbd>O</kbd> key. Select a “falloff” mode from the toolb
 
 ## Subdivide
 
-Click the <kbd>W</kbd> and choose `Subdivide` (keypad <kbd>1</kbd> or <kbd>2</kbd> for “Subdivide” or “Subdivide Smooth”, respectively). A “Subdivide” button can also be found in the `Mesh Tools` panel.
+Click the <kbd>W</kbd> and choose “Subdivide” (keypad <kbd>1</kbd> or <kbd>2</kbd> for “Subdivide” or “Subdivide Smooth”, respectively). A “Subdivide” button can also be found in the `Mesh Tools` panel.
 
 ## Triangulate
 
