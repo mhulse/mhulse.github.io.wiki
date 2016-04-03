@@ -6,7 +6,7 @@ In edit mode, click <kbd>O</kbd> key. Select a “falloff” mode from the toolb
 
 ## Triangulate
 
-<kbd>CMD</kbd> + <kbd>T</kbd>
+<kbd>CTRL</kbd> + <kbd>T</kbd>
 
 ## [Vert](https://www.blender.org/manual/modeling/meshes/editing/vertices.html?highlight=vertex%20slide) slide along edge
 
