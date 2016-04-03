@@ -2,7 +2,7 @@ These tips are geared for users on a Mac laptop using a three mouse button mouse
 
 ## [Proportional Editing](http://cgi.tutsplus.com/tutorials/secrets-to-creating-low-poly-illustrations-in-blender--cg-31770)
 
-In edit mode, click <kbd>O</kbd> key. Select a “falloff” mode from the toolbar above the animation window.
+In edit mode, click <kbd>O</kbd> key. Select a “falloff” mode from the toolbar above the animation window. Click <kbd>G</kbd> to enable Proportional Editing mode; use the <kbd>MMB</kbd> scroll to scale the brush size.
 
 ## Subdivide
 
