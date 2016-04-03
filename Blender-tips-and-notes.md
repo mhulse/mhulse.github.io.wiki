@@ -164,6 +164,8 @@ Use <kbd>CTRL</kbd> + <kbd>LMB</kbd> (in object mode) to select multiple objects
 
 Use <kbd>B</kbd> to select using a **rectangular marquee**.
 
+Press [<kbd>CTRL</kbd> + <kbd>TAB</kbd>](https://www.blender.org/manual/modeling/meshes/selecting/introduction.html#select-mode-pop-up) and select Face in the Mesh Select mode menu.
+
 **In Edit mode:**
 
 With one or more vertex, face or edge selected, click <kbd>L</kbd> key.
