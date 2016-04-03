@@ -204,7 +204,7 @@ Push <kbd>E</kbd>, <kbd>I</kbd>, <kbd>R</kbd>, <kbd>S</kbd> and <kbd>G</kbd> res
 
 **Hit keys twice to apply to each selection!**
 
-**Use <kbd>ALT</kbd> key to apply transformation along normal.
+**Use <kbd>ALT</kbd> key to apply transformation along normal.**
 
 To constrain to an axis, push one of the above keys and then push <kbd>X</kbd>, <kbd>Y</kbd> or <kbd>Z</kbd>.
 
