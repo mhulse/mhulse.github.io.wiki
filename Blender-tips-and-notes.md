@@ -4,9 +4,13 @@ These tips are geared for users on a Mac laptop using a three mouse button mouse
 
 In edit mode, click <kbd>O</kbd> key. Select a “falloff” mode from the toolbar above the animation window.
 
+## Subdivide
+
+Click the <kbd>W</kbd> and choose `Subdivide` (keypad <kbd>1</kbd> or <kbd>2</kbd> for “Subdivide” or “Subdivide Smooth”, respectively). A “Subdivide” button can also be found in the `Mesh Tools` panel.
+
 ## Triangulate
 
-<kbd>CTRL</kbd> + <kbd>T</kbd>
+<kbd>CTRL</kbd> + <kbd>T</kbd> and <kbd>ALT</kbd> + <kbd>J</kbd> to un-triangulate.
 
 ## [Vert](https://www.blender.org/manual/modeling/meshes/editing/vertices.html?highlight=vertex%20slide) slide along edge
 
@@ -224,10 +228,6 @@ Use <kbd>ALT</kbd> + <kbd>M</kbd> to merge all selected vertices into an unique 
 Click <kbd>CTRL</kbd> + <kbd>R</kbd> and use <kbd>MMB</kbd> to add/remove additional loop cuts.
 
 Double click to apply the cut(s).
-
-## Subdivide
-
-Click the <kbd>W</kbd> and choose `Subdivide`. A “Subdivide” button can also be found in the `Mesh Tools` panel.
 
 ## Center pivot to newly joined object
 
