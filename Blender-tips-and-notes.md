@@ -1,5 +1,15 @@
 These tips are geared for users on a Mac laptop using a three mouse button mouse.
 
+## Using Karabiner to make <kbd>FN</kbd> and number keys work
+
+If on Mac laptop, install [Karabiner](https://pqrs.org/osx/karabiner/) and enable this setting:
+
+![screenshot 2016-04-03 16 06 57](https://cloud.githubusercontent.com/assets/218624/14235540/3ae5f41c-f9b6-11e5-89f4-d5af32a95795.png)
+
+Next, in Blender prefs, turn off “Emulate Numpad”.
+
+Now you can use <kbd>FN</kbd> + <kbd>pad1</kbd> - <kbd>pad9</kbd>, or <kbd>CTRL</kbd> </kbd>numpad2</kbd> (subdiv); this is a workaround for not having a full keyboard.
+
 ## [Proportional Editing](http://cgi.tutsplus.com/tutorials/secrets-to-creating-low-poly-illustrations-in-blender--cg-31770)
 
 In edit mode, click <kbd>O</kbd> key. Select a “falloff” mode from the toolbar above the animation window. Click <kbd>G</kbd> to enable Proportional Editing mode; use the <kbd>MMB</kbd> scroll to scale the brush size.
