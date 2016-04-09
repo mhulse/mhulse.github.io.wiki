@@ -20,7 +20,17 @@ Now you can use <kbd>FN</kbd> + <kbd>pad1</kbd> - <kbd>pad9</kbd>, or <kbd>CTRL<
 
 ## [Proportional Editing](http://cgi.tutsplus.com/tutorials/secrets-to-creating-low-poly-illustrations-in-blender--cg-31770)
 
-In edit mode, click <kbd>O</kbd> key. Select a “falloff” mode from the toolbar above the animation window. Click <kbd>G</kbd> to enable Proportional Editing mode; use the <kbd>MMB</kbd> scroll to scale the brush size.
+In edit mode, click <kbd>O</kbd> key to enable Proportional Editing mode.
+
+Select a “falloff” mode from the toolbar above the animation window:
+
+![screenshot 2016-04-09 13 54 40](https://cloud.githubusercontent.com/assets/218624/14406375/b7ef3038-fe5a-11e5-85a2-2ce64e66623b.png)
+
+Click <kbd>G</kbd> to begin editing; use the <kbd>MMB</kbd> scroll to scale the brush size.
+
+**When in editing mode, most of the tools will be affected by the Proportional Editing brush size.**
+
+Click <kbd>O</kbd> again to exit Proportional Editing mode.
 
 ## Subdivide
 
