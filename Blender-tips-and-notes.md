@@ -1,5 +1,13 @@
 These tips are geared for users on a Mac laptop using a three mouse button mouse.
 
+## [Layers](https://www.blender.org/manual/editors/3dview/layers.html)
+
+Select object and press <kbd>M</kbd> to move it to a layer; click layer you want to move it to:
+
+![screenshot 2016-04-09 13 40 35](https://cloud.githubusercontent.com/assets/218624/14406293/c84d18a2-fe58-11e5-9050-ffc286ed5b26.png)
+
+Use <kbd>SHIFT</kbd> + <kbd>numpad1-9</kbd> to select/view multiple layers at once.
+
 ## Using Karabiner to make <kbd>FN</kbd> and number keys work
 
 If on Mac laptop, install [Karabiner](https://pqrs.org/osx/karabiner/) and enable this setting:
