@@ -1,5 +1,11 @@
 These tips are geared for users on a Mac laptop using a three mouse button mouse.
 
+## Quarter loop thingy
+
+Not sure wtf this is, but selecting faces and clicking <kbd>OPTION</kbd> + <kbd>R</kbd> makes this:
+
+![screenshot 2016-04-09 14 05 08](https://cloud.githubusercontent.com/assets/218624/14406430/1f02bec4-fe5c-11e5-83c8-96719a602015.png)
+
 ## [Layers](https://www.blender.org/manual/editors/3dview/layers.html)
 
 Select object and press <kbd>M</kbd> to move it to a layer; click layer you want to move it to:
