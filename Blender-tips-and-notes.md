@@ -52,6 +52,8 @@ Click <kbd>G</kbd> to begin editing; use the <kbd>MMB</kbd> scroll to scale the 
 
 ![recording-8-encoded](https://cloud.githubusercontent.com/assets/218624/14406735/a5a31e7a-fe65-11e5-9fd9-89d3b146cdc3.gif)
 
+![proportional-editing](https://cloud.githubusercontent.com/assets/218624/14412089/1739d174-ff0f-11e5-809e-96d06882a7ac.gif)
+
 **When in editing mode, most of the tools will be affected by the Proportional Editing brush size.**
 
 Click <kbd>O</kbd> again to exit Proportional Editing mode.
