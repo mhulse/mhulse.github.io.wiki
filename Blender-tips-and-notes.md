@@ -98,6 +98,8 @@ Use <kbd>CTRL</kbd> + <kbd>.</kbd> and <kbd>OPTION</kbd> + <kbd>.</kbd> to toggl
 
 <kbd>CTRL</kbd> + <kbd>B</kbd>
 
+**To add more vertices to bevel, use mouse wheel!**
+
 <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>B</kbd> to bevel individual points.
 
 ## Screen capture
