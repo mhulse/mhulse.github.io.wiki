@@ -50,7 +50,7 @@ Select a “falloff” mode from the toolbar above the animation window:
 
 Click <kbd>G</kbd> to begin editing; use the <kbd>MMB</kbd> scroll to scale the brush size.
 
-![proportional-editing](https://cloud.githubusercontent.com/assets/218624/14412089/1739d174-ff0f-11e5-809e-96d06882a7ac.gif)
+![wtf-fix](https://cloud.githubusercontent.com/assets/218624/14412150/c6b2fada-ff10-11e5-81ed-73159d4e6b5c.gif)
 
 **When in editing mode, most of the tools will be affected by the Proportional Editing brush size.**
 
