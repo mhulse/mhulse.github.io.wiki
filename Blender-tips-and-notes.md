@@ -1,5 +1,11 @@
 These tips are geared for users on a Mac laptop using a three mouse button mouse.
 
+## Make face circular
+
+An user add-ons, via user preferences, search for and enable looptools; from the <kbd>W</kbd> menu, in the looptools submenu, use circle to turn any amount of vertices into a circle:
+
+![recording-10](https://cloud.githubusercontent.com/assets/218624/14408225/4f004026-fea0-11e5-8f12-cb06884430ba.gif)
+
 ## Quarter loop thingy
 
 Not sure wtf this is, but selecting faces and clicking <kbd>OPTION</kbd> + <kbd>R</kbd> makes this:
