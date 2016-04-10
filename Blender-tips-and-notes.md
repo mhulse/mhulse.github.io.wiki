@@ -1,5 +1,15 @@
 These tips are geared for users on a Mac laptop using a three mouse button mouse.
 
+## Separate the selection into a new object
+
+Press <kbd>P</kbd> + <kbd>Selection</kbd> to [separate the selection into a new object](http://blender.stackexchange.com/a/6185/15846). Fill the leftover hole using [fill a hole](#fill-a-hole).
+
+## Fill a hole
+
+<kbd>ALT</kbd> click to select an edge loop around the hole and click <kbd>F</kbd> to fill it with a face.
+
+Also, check out [how to use LoopTools](https://www.youtube.com/watch?v=Jnuj7BfTnVc). 
+
 ## Make face circular
 
 An user add-ons, via user preferences, search for and enable looptools; from the <kbd>W</kbd> menu, in the looptools submenu, use circle to turn any amount of vertices into a circle:
