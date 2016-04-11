@@ -1,5 +1,11 @@
 These tips are geared for users on a Mac laptop using a three mouse button mouse.
 
+## Edge slide
+
+<kbd>SHIFT</kbd> + <kbd>CTRL</kbd> + <kbd>R</kbd>:
+
+![](https://cloud.githubusercontent.com/assets/218624/14415944/63f8919a-ff59-11e5-95e0-a1e3dda85d2f.gif)
+
 ## Selection mode
 
 In edit mode, use <kbd>CTRL</kbd> + <kbd>TAB</kbd>, then select a mode using mouse or <kbd>numpad1</kbd> - <kbd>numpad3</kbd>.
