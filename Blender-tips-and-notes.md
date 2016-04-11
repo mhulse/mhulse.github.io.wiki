@@ -1,5 +1,9 @@
 These tips are geared for users on a Mac laptop using a three mouse button mouse.
 
+## Toggle the left sidebar
+
+<kbd>T</kbd>
+
 ## Separate the selection into a new object
 
 Press <kbd>P</kbd> + <kbd>Selection</kbd> to [separate the selection into a new object](http://blender.stackexchange.com/a/6185/15846). Fill the leftover hole using [fill a hole](#fill-a-hole).
