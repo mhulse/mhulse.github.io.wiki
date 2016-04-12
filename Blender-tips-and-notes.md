@@ -1,5 +1,11 @@
 These tips are geared for users on a Mac laptop using a three mouse button mouse.
 
+## [Camera clip](http://blender.stackexchange.com/a/4947/15846)
+
+![clip](https://cloud.githubusercontent.com/assets/218624/14449703/31d09f96-002b-11e6-9aa6-90233ced7387.gif)
+
+It's in the 3D View area’s Properties <kbd>N</kbd> menu > View group; set it to `0.001`.
+
 ## Edge slide
 
 <kbd>SHIFT</kbd> + <kbd>CTRL</kbd> + <kbd>R</kbd>:
