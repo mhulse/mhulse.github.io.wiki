@@ -4,7 +4,7 @@ These tips are geared for users on a Mac laptop using a three mouse button mouse
 
 ![clip](https://cloud.githubusercontent.com/assets/218624/14449703/31d09f96-002b-11e6-9aa6-90233ced7387.gif)
 
-It's in the 3D View area’s Properties <kbd>N</kbd> menu > View group; set it to `0.01`.
+It's in the 3D View area’s Properties <kbd>N</kbd> menu > View group; set it to `0.010`.
 
 ## Edge slide
 
