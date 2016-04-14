@@ -144,20 +144,24 @@ Click <kbd>N</kbd> key.
 
 ## Backup prefs
 
-```bash
-$ cd Dropbox
-$ ln -s ~/Library/Application\ Support/Blender/ blender
-```
-
-This will put a symlink in your dropbox to Blender’s pref files; Dropbox will follow the symlinks and back up your prefs as if it were regular files.
-
-I recommend only symlinking your main computer’s Blender prefs to Dropbox. Unfortunately, Blender does not follow symlinks, so you can’t symlink you Blender preferences folder inside of `Application Support`. 👎
-
-On secondary machines, copy your prefs using:
+First, quit Blender and copy your existing prefs to your Dropbox folder:
 
 ```bash
-cp -R ~/Dropbox\ \(Personal\)/Blender Blender/
+$ cp -R ~/Library/Application\ Support/Blender ~/Dropbox/blender
 ```
+
+Next, replace your prefs with the copy:
+
+```bash
+$ rm -rf ~/Library/Application\ Support/Blender
+$ ln -s ~/Dropbox/blender ~/Library/Application\ Support/Blender
+```
+
+Next time you open Blender it’ll use the prefs located in your Dropbox.
+
+When a new version of blender comes around, just duplicate the previous version’s pref folder and re-name the copy to match the new version of blender:
+
+![screenshot 2016-04-13 21 20 20](https://cloud.githubusercontent.com/assets/218624/14516997/a3e32ff2-01bd-11e6-9aa1-e085a8cd43e8.png)
 
 **Tip:** Lock the `startup.blend` file to avoid accidentally overwriting it.
 
