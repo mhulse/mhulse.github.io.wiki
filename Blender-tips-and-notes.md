@@ -161,7 +161,7 @@ Next time you open Blender it’ll use the prefs located in your Dropbox.
 
 When a new version of blender comes around, just duplicate the previous version’s pref folder and re-name the copy to match the new version of blender:
 
-![screenshot 2016-04-13 21 20 20](https://cloud.githubusercontent.com/assets/218624/14516997/a3e32ff2-01bd-11e6-9aa1-e085a8cd43e8.png)
+![screenshot 2016-04-13 21 20 20](https://cloud.githubusercontent.com/assets/218624/14517031/05e93a34-01be-11e6-8b7a-57091b2231c9.png)
 
 **Tip:** Lock the `startup.blend` file to avoid accidentally overwriting it.
 
