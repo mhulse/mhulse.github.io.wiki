@@ -146,10 +146,18 @@ Click <kbd>N</kbd> key.
 
 ```bash
 $ cd Dropbox
-$ ln -s /Volumes/storage/Users/mhulse/Library/Application\ Support/Blender/ blender
+$ ln -s ~/Library/Application\ Support/Blender/ blender
 ```
 
-This will put a symlink in your dropbox to Blender’s pref files; Dropbox will follow the symlinks and back up your prefs.
+This will put a symlink in your dropbox to Blender’s pref files; Dropbox will follow the symlinks and back up your prefs as if it were regular files.
+
+I recommend only symlinking your main computer’s Blender prefs to Dropbox. Unfortunately, Blender does not follow symlinks, so you can’t symlink you Blender preferences folder inside of `Application Support`. 👎
+
+On secondary machines, copy your prefs using:
+
+```bash
+cp -R ~/Dropbox\ \(Personal\)/Blender Blender/
+```
 
 **Tip:** Lock the `startup.blend` file to avoid accidentally overwriting it.
 
