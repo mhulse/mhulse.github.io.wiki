@@ -384,6 +384,8 @@ Usage:
 
 ![drop](https://cloud.githubusercontent.com/assets/218624/13377794/89475368-dd9f-11e5-8021-d159ee723a9a.gif)
 
+Do <kbd>CTRL</kbd> + <kbd>A</kbd> > “Apply Rotation” before using the script.
+
 ## Export SVG from Illy to Blender
 
 ![illy-svg-export-settings](https://cloud.githubusercontent.com/assets/218624/11139038/15235d84-897f-11e5-980c-531622a25a90.png)
