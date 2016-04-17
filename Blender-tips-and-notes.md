@@ -26,9 +26,9 @@ It's in the 3D View area’s Properties <kbd>N</kbd> menu > View group; set it t
 
 In edit mode, use <kbd>CTRL</kbd> + <kbd>TAB</kbd>, then select a mode using mouse or <kbd>numpad1</kbd> - <kbd>numpad3</kbd>.
 
-## Toggle the left sidebar
+## Toggle left and right sidebars
 
-<kbd>T</kbd>
+<kbd>T</kbd> and <kbd>N</kbd> respectively.
 
 ## Separate the selection into a new object
 
