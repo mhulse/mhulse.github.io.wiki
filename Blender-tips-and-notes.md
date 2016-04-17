@@ -297,7 +297,7 @@ In edit mode:
 
 Push <kbd>E</kbd>, <kbd>I</kbd>, <kbd>R</kbd>, <kbd>S</kbd> and <kbd>G</kbd> respectively.
 
-**Hit keys twice to apply to each selection!**
+**Hit keys twice to apply to each selection!** For extrude, use <kbd>ALT</kbd> + <kbd>E</kbd> to apply to each face.
 
 **Use <kbd>ALT</kbd> key to apply transformation along normal.**
 
