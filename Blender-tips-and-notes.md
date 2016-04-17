@@ -1,12 +1,11 @@
 These tips are geared for users on a Mac laptop using a three mouse button mouse.
 
-## Common tools/shortcuts
+## Grease pencil
 
-Anywhere in the 3D view:
-
-* <kbd>N</kbd> for sculpt tool
 * <kbd>D</kbd> for draw
-* <kbd>G</kbd> for Grab
+
+## Sculpting
+
 * <kbd>S</kbd> for smooth
 * <kbd>F</kbd> for brush size
 
