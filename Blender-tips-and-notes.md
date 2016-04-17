@@ -1,5 +1,15 @@
 These tips are geared for users on a Mac laptop using a three mouse button mouse.
 
+## Common tools/shortcuts
+
+Anywhere in the 3D view:
+
+* <kbd>N</kbd> for sculpt tool
+* <kbd>D</kbd> for draw
+* <kbd>G</kbd> for Grab
+* <kbd>S</kbd> for smooth
+* <kbd>F</kbd> for brush size
+
 ## [Camera clip](http://blender.stackexchange.com/a/4947/15846)
 
 ![clip](https://cloud.githubusercontent.com/assets/218624/14449703/31d09f96-002b-11e6-9aa6-90233ced7387.gif)
