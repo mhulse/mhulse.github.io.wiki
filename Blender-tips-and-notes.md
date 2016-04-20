@@ -1,5 +1,13 @@
 These tips are geared for users on a Mac laptop using a three mouse button mouse.
 
+## Auto merge verts
+
+> <kbd>ALT</kbd> + <kbd>M</kbd> merges selected vertices. <kbd>W</kbd> + <kbd>/</kbd> remove doubles merges selected vertices within the set merge distance.
+
+> In edit mode under Mesh menu you can enable 'Auto Merge' that merges vertices whenever they are in the same position. Useful in combination with the vertex snapping option.
+
+![](https://cloud.githubusercontent.com/assets/218624/14664365/1923768a-067f-11e6-9568-32c04cb6efc4.png)
+
 ## Grease pencil
 
 * <kbd>D</kbd> for draw
