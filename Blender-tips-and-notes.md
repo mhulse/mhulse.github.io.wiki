@@ -4,7 +4,7 @@ These tips are geared for users on a Mac laptop using a three mouse button mouse
 
 ![recording-8-encoded](https://cloud.githubusercontent.com/assets/218624/14764311/2c81ef7c-0968-11e6-8d14-70ca1efd3b30.gif)
 
-<kbd>ALT</kbd> + <kbd>P</kbd>; or, use the Dynamic Spacebar Menu and search for “Poke Faces”. Once your face(s) has been poked, you can optionally open the Operator Panel <kbd>F6</kbd> and adjust the poked settings.
+<kbd>ALT</kbd> + <kbd>P</kbd>; or, use the “Dynamic Spacebar Menu” and search for “Poke Faces”. Once your face(s) has been poked, you can optionally open the “Operator Panel” by pressing <kbd>F6</kbd> and adjust the poked settings.
 
 ## Auto merge verts
 
