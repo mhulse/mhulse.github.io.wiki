@@ -1,5 +1,9 @@
 These tips are geared for users on a Mac laptop using a three mouse button mouse.
 
+## Apply transformation
+
+<kbd>CTRL</kbd> + <kbd>A</kbd> and choose what you want to apply.
+
 ## Flatten edges
 
 ![recording-19-encoded](https://cloud.githubusercontent.com/assets/218624/14765298/46edab20-0991-11e6-836a-ff10649c0bea.gif)
