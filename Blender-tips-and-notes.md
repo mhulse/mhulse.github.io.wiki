@@ -1,5 +1,9 @@
 These tips are geared for users on a Mac laptop using a three mouse button mouse.
 
+## Duplicate
+
+In object mode, select an object and press <kbd>SHIFT</kbd> + <kbd>D</kbd>.
+
 ## Select similar
 
 ![recording-17-encoded](https://cloud.githubusercontent.com/assets/218624/14764741/89b9df5a-0978-11e6-8696-35a35902d5be.gif)
@@ -22,7 +26,7 @@ These tips are geared for users on a Mac laptop using a three mouse button mouse
 
 ## Grease pencil
 
-* <kbd>D</kbd> for draw
+* Hold down <kbd>D</kbd> and click/drag with <kbd>LMB</kbd>. Use <kbd>RMB</kbd> to erase. Use the <kbd>MMB</kbd> to control the size of the brush.
 
 ## Sculpting
 
