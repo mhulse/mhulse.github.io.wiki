@@ -55,9 +55,9 @@ It's in the 3D View area’s Properties <kbd>N</kbd> menu > View group; set it t
 
 In edit mode, use <kbd>CTRL</kbd> + <kbd>TAB</kbd>, then select a mode using mouse or <kbd>numpad1</kbd> - <kbd>numpad3</kbd>.
 
-## Toggle left and right sidebars
+## Toggle sidebars
 
-<kbd>T</kbd> and <kbd>N</kbd> respectively.
+<kbd>T</kbd> for left, <kbd>N</kbd> and <kbd>SHIFT</kbd> + <kbd>SPACE</kbd> for right.
 
 ## Separate the selection into a new object
 
