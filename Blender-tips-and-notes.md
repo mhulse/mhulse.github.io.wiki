@@ -1,5 +1,11 @@
 These tips are geared for users on a Mac laptop using a three mouse button mouse.
 
+## Select similar
+
+![recording-17-encoded](https://cloud.githubusercontent.com/assets/218624/14764741/89b9df5a-0978-11e6-8696-35a35902d5be.gif)
+
+<kbd>SHIFT</kbd> + <kbd>G</kbd>
+
 ## Poke faces
 
 ![recording-8-encoded](https://cloud.githubusercontent.com/assets/218624/14764311/2c81ef7c-0968-11e6-8d14-70ca1efd3b30.gif)
