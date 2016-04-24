@@ -1,5 +1,11 @@
 These tips are geared for users on a Mac laptop using a three mouse button mouse.
 
+## [Weighted edge creases](https://www.blender.org/manual/modeling/modifiers/generate/subsurf.html#weighted-edge-creases)
+
+![recording-18-encoded](https://cloud.githubusercontent.com/assets/218624/14765034/087ea914-0984-11e6-9e37-435ec356ca28.gif)
+
+On a subdiv surface, select an edge loop and use <kbd>SHIFT</kbd> + <kbd>E</kbd> to apply a weighted edge crease. Use <kbd>F6</kbd>, after application, for numeric control. 
+
 ## Duplicate
 
 In object mode, select an object and press <kbd>SHIFT</kbd> + <kbd>D</kbd>.
