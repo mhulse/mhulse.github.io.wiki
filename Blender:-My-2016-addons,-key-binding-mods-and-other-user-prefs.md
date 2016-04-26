@@ -1,20 +1,20 @@
-### Add-ons
+## Add-ons
 
-#### Free
+### Free
 
 * [Screencast Key Status Tool](https://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/3D_interaction/Screencast_Key_Status_Tool)
 
-#### Paid
+### Paid
 
 * [Zero Brush](https://blendersensei.com/zero-brush-1-5-cycles-bake-painting-is-here/)
 
-### Keyboard mods
+## Keyboard mods
 
 First, make a new “Keyconfig Preset”:
 
 ![](https://cloud.githubusercontent.com/assets/218624/14808500/72cef3c0-0b3a-11e6-9492-b1838897c9bc.png)
 
-#### 3D View / 3D View Global
+### 3D View / 3D View Global
 
 ![](https://cloud.githubusercontent.com/assets/218624/14808498/72cdad6c-0b3a-11e6-9bb3-ff6e3548e8aa.png)
 
@@ -22,7 +22,7 @@ First, make a new “Keyconfig Preset”:
 
 Don’t forget to “Save User Settings”!
 
-### Preferences
+## Preferences
 
 ![](https://cloud.githubusercontent.com/assets/218624/14808007/8a950160-0b36-11e6-98b9-108ac7852312.png)
 
@@ -38,6 +38,6 @@ Finally, enable “GPU Compute” for “Device”:
 
 ![](https://cloud.githubusercontent.com/assets/218624/14808545/f3a1563c-0b3a-11e6-9b2a-07578ae43f62.png)
 
-### Links
+## Links
 
 * Some good tips here: [Blender Default Settings – 2014](http://blairwillems.com/2014/02/blender-defaults-2014/)
