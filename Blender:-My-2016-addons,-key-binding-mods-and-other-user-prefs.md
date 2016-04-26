@@ -1,7 +1,12 @@
 ### Add-ons
 
+#### Free
+
 * [Screencast Key Status Tool](https://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/3D_interaction/Screencast_Key_Status_Tool)
 
+#### Paid
+
+* [Zero Brush](https://blendersensei.com/zero-brush-1-5-cycles-bake-painting-is-here/)
 ### Keyboard mods
 
 First, make a new “Keyconfig Preset”:
