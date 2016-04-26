@@ -1,6 +1,6 @@
-Going to put my personal list of Blender add-ons here … Tested and approved to work with my setup.
+### Add-ons
 
-* Some good tips here: [Blender Default Settings – 2014](http://blairwillems.com/2014/02/blender-defaults-2014/)
+* [Screencast Key Status Tool](https://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/3D_interaction/Screencast_Key_Status_Tool)
 
 ### Keyboard mods
 
@@ -31,3 +31,7 @@ Don’t forget to “Save User Settings”!
 Finally, enable “GPU Compute” for “Device”:
 
 ![](https://cloud.githubusercontent.com/assets/218624/14808545/f3a1563c-0b3a-11e6-9b2a-07578ae43f62.png)
+
+### Links
+
+* Some good tips here: [Blender Default Settings – 2014](http://blairwillems.com/2014/02/blender-defaults-2014/)
