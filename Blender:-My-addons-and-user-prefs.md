@@ -27,3 +27,7 @@ Don’t forget to “Save User Settings”!
 ![](https://cloud.githubusercontent.com/assets/218624/14808006/8a94c9fc-0b36-11e6-936f-838a683652d9.png)
 
 ![](https://cloud.githubusercontent.com/assets/218624/14808004/8a8656f6-0b36-11e6-9615-eef450b6587c.png)
+
+Finally, enable “GPU Compute” for “Device”:
+
+![](https://cloud.githubusercontent.com/assets/218624/14808545/f3a1563c-0b3a-11e6-9b2a-07578ae43f62.png)
