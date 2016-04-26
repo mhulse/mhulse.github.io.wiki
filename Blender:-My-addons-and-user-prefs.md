@@ -14,6 +14,8 @@ First, make a new “Keyconfig Preset”:
 
 ![](https://cloud.githubusercontent.com/assets/218624/14808499/72ce9ea2-0b3a-11e6-8df2-57701f074138.png)
 
+Don’t forget to “Save User Settings”!
+
 ### Preferences
 
 ![](https://cloud.githubusercontent.com/assets/218624/14808007/8a950160-0b36-11e6-98b9-108ac7852312.png)
