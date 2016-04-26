@@ -2,6 +2,14 @@ Going to put my personal list of Blender add-ons here … Tested and approved to
 
 * Some good tips here: [Blender Default Settings – 2014](http://blairwillems.com/2014/02/blender-defaults-2014/)
 
+### Keyboard mods
+
+![](https://cloud.githubusercontent.com/assets/218624/14808498/72cdad6c-0b3a-11e6-9bb3-ff6e3548e8aa.png)
+
+![](https://cloud.githubusercontent.com/assets/218624/14808499/72ce9ea2-0b3a-11e6-8df2-57701f074138.png)
+
+![](https://cloud.githubusercontent.com/assets/218624/14808500/72cef3c0-0b3a-11e6-9492-b1838897c9bc.png)
+
 ### Preferences
 
 ![](https://cloud.githubusercontent.com/assets/218624/14808007/8a950160-0b36-11e6-98b9-108ac7852312.png)
