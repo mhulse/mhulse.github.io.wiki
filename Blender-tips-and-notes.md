@@ -234,6 +234,12 @@ Reset cursor to center use <kbd>SHIFT</kbd> + <kbd>C</kbd>.
 
 Or, when dragging an object (with object selected, click <kbd>G</kbd>) and then hold down <kbd>CTRL</kbd>.
 
+With this option on:
+
+![snap1](https://cloud.githubusercontent.com/assets/218624/14807040/358b2e64-0b2d-11e6-9a41-73464c51e8cd.png)
+
+> Now every time you load Blender, you can hold down <kbd>CTRL</kbd> when performing a transformation to snap your selection to the nearest vertex. –[Blender Default Settings – 2014](http://blairwillems.com/2014/02/blender-defaults-2014/)
+
 ## Mesh Select Mode
 
 <kbd>CTRL</kbd> + <kbd>TAB</kbd>
