@@ -8,6 +8,7 @@
 * [Bool Tool](https://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/Object/BoolTool)
 * [Mira Tools](http://blenderartists.org/forum/showthread.php?366107-MiraTools) (Installation: [Download zip archive](https://github.com/mifth/mifthtools/archive/master.zip). Unzip. Copy “mira_tools” folder into your addons).
 * [@ucupumar / Bevel Curve Tools](https://github.com/ucupumar/bevel-curve-tools)
+* [System Menu Toolkit Blender 2.49](https://wiki.blender.org/index.php/Extensions:2.4/Py/Scripts/Toolkits/System_Menu)
 
 ### Paid
 
