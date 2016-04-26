@@ -5,6 +5,7 @@
 * [Screencast Key Status Tool](https://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/3D_interaction/Screencast_Key_Status_Tool)
 * [@IIK3D / Sculpt_Brushes](https://github.com/IIK3D/Sculpt_Brushes) ([YouTube demo](https://www.youtube.com/watch?v=sZlD1rK-biI))
 * [Loop Tools](https://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/Modeling/LoopTools)
+* [Bool Tool](https://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/Object/BoolTool)
 
 ### Paid
 
@@ -43,3 +44,5 @@ Finally, enable “GPU Compute” for “Device”:
 ## Links
 
 * Some good tips here: [Blender Default Settings – 2014](http://blairwillems.com/2014/02/blender-defaults-2014/)
+* [Thread: Official Repository's for Scripts & Plugins](http://blenderartists.org/forum/showthread.php?154488-Official-Repository-s-for-Scripts-amp-Plugins)
+* [Wiki Scripts Toolkits Blender 2.49](https://wiki.blender.org/index.php/Extensions:2.4/Py/Scripts/Toolkits)
