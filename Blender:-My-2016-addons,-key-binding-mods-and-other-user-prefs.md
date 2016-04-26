@@ -4,11 +4,12 @@
 
 * [Screencast Key Status Tool](https://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/3D_interaction/Screencast_Key_Status_Tool)
 * [@IIK3D / Sculpt_Brushes](https://github.com/IIK3D/Sculpt_Brushes) ([YouTube demo](https://www.youtube.com/watch?v=sZlD1rK-biI))
-* [Loop Tools](https://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/Modeling/LoopTools)
+* [Loop Tools](https://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/Modeling/LoopTools) (built-in)
 * [Bool Tool](https://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/Object/BoolTool)
 * [Mira Tools](http://blenderartists.org/forum/showthread.php?366107-MiraTools) (Installation: [Download zip archive](https://github.com/mifth/mifthtools/archive/master.zip). Unzip. Copy “mira_tools” folder into your addons).
 * [@ucupumar / Bevel Curve Tools](https://github.com/ucupumar/bevel-curve-tools)
 * [System Menu Toolkit Blender 2.49](https://wiki.blender.org/index.php/Extensions:2.4/Py/Scripts/Toolkits/System_Menu)
+* [3D View: Dynamic Spacebar Menu](https://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/3D_interaction/Dynamic_Spacebar_Menu) (built-in)
 
 ### Paid
 
