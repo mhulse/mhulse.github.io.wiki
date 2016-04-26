@@ -1,5 +1,13 @@
 These tips are geared for users on a Mac laptop using a three mouse button mouse.
 
+## Start Blender app from command line
+
+```bash
+$ /Applications/blender.app/Contents/MacOS/blender
+```
+
+This is a good way to debug issues with duplicate addons; the command line will give you info on what exactly the problem is and what files are involved.
+
 ## Apply transformation
 
 <kbd>CTRL</kbd> + <kbd>A</kbd> and choose what you want to apply.
