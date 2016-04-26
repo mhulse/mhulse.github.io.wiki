@@ -10,6 +10,6 @@ Going to put my personal list of Blender add-ons here … Tested and approved to
 
 ![](https://cloud.githubusercontent.com/assets/218624/14808003/8a745212-0b36-11e6-8efd-45ecf7b34413.png)
 
-![](https://cloud.githubusercontent.com/assets/218624/14808004/8a8656f6-0b36-11e6-9615-eef450b6587c.png)
-
 ![](https://cloud.githubusercontent.com/assets/218624/14808006/8a94c9fc-0b36-11e6-936f-838a683652d9.png)
+
+![](https://cloud.githubusercontent.com/assets/218624/14808004/8a8656f6-0b36-11e6-9615-eef450b6587c.png)
