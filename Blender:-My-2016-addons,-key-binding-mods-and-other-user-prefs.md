@@ -6,6 +6,7 @@
 * [@IIK3D / Sculpt_Brushes](https://github.com/IIK3D/Sculpt_Brushes) ([YouTube demo](https://www.youtube.com/watch?v=sZlD1rK-biI))
 * [Loop Tools](https://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/Modeling/LoopTools)
 * [Bool Tool](https://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/Object/BoolTool)
+* [Mira Tools](http://blenderartists.org/forum/showthread.php?366107-MiraTools) (Installation: [Download zip archive](https://github.com/mifth/mifthtools/archive/master.zip). Unzip. Copy “mira_tools” folder into your addons).
 
 ### Paid
 
