@@ -4,11 +4,15 @@ Going to put my personal list of Blender add-ons here … Tested and approved to
 
 ### Keyboard mods
 
+First, make a new “Keyconfig Preset”:
+
+![](https://cloud.githubusercontent.com/assets/218624/14808500/72cef3c0-0b3a-11e6-9492-b1838897c9bc.png)
+
+#### 3D View / 3D View Global
+
 ![](https://cloud.githubusercontent.com/assets/218624/14808498/72cdad6c-0b3a-11e6-9bb3-ff6e3548e8aa.png)
 
 ![](https://cloud.githubusercontent.com/assets/218624/14808499/72ce9ea2-0b3a-11e6-8df2-57701f074138.png)
-
-![](https://cloud.githubusercontent.com/assets/218624/14808500/72cef3c0-0b3a-11e6-9492-b1838897c9bc.png)
 
 ### Preferences
 
