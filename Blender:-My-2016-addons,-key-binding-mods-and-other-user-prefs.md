@@ -23,9 +23,9 @@ First, make a new “Keyconfig Preset”:
 
 ### 3D View / 3D View Global
 
-![](https://cloud.githubusercontent.com/assets/218624/14808498/72cdad6c-0b3a-11e6-9bb3-ff6e3548e8aa.png)
+![](https://cloud.githubusercontent.com/assets/218624/14839682/e2f99c70-0be1-11e6-98d1-92082abfedf0.png)
 
-![](https://cloud.githubusercontent.com/assets/218624/14808499/72ce9ea2-0b3a-11e6-8df2-57701f074138.png)
+![](https://cloud.githubusercontent.com/assets/218624/14839683/e30c1ca6-0be1-11e6-844a-8cc4a00d3c41.png)
 
 Don’t forget to “Save User Settings”!
 
