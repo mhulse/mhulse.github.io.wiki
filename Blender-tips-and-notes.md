@@ -5,6 +5,13 @@ These tips are geared for users on a Mac laptop using a three mouse button mouse
 * <kbd>ALT</kbd> + <kbd>F</kbd> for “Faces” menu
 * …
 
+## Cleaning up your mesh
+
+Quad faces are the best.
+
+* Remove ngons by joining (<kbd>J</kbd> key) two verts across the ngon’s face.
+* Convert triangles into quads by selecting two adjoining tris and clicking <kbd>ALT</kbd> + <kbd>J</kbd>.
+
 ## [Separating](https://www.blender.org/manual/modeling/meshes/editing/vertices.html#separating)
 
 Rip verts using <kbd>ALT</kbd> + <kbd>D</kbd>:
