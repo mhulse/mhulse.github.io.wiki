@@ -9,6 +9,7 @@
 * [Mira Tools](http://blenderartists.org/forum/showthread.php?366107-MiraTools) (Installation: [Download zip archive](https://github.com/mifth/mifthtools/archive/master.zip). Unzip. Copy “mira_tools” folder into your addons).
 * [@ucupumar / Bevel Curve Tools](https://github.com/ucupumar/bevel-curve-tools)
 * [3D View: Dynamic Spacebar Menu](https://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/3D_interaction/Dynamic_Spacebar_Menu) (built-in)
+* [Mesh Lint](https://github.com/rking/meshlint)
 
 ### Paid
 
