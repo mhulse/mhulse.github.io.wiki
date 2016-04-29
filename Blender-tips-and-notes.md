@@ -15,7 +15,7 @@ Quad faces are the best.
 * With auto-weld of verts turned on, if needed, use <kbd>DD</kbd> to slide verts into each other thus reducing the number of verts to a face.
 * If needed, use <kbd>ALT</kbd> + <kbd>D</kbd> to rip a new vert thus adding the number of verts to a face.
 
-For quick conversion to quad faces, apply a subdivision modifier and choose Catmull-Clark SubD
+For quick conversion to quad faces, apply a subdivision modifier and choose Catmull-Clark SubD.
 
 ## [Separating](https://www.blender.org/manual/modeling/meshes/editing/vertices.html#separating)
 
