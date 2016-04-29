@@ -9,7 +9,7 @@ These tips are geared for users on a Mac laptop using a three mouse button mouse
 
 Quad faces are the best.
 
-* In edit mode, press <kbd>A</kbd> to select all of the vertices; next, press <kbd>CTRL</kbd> + <kbd>N</kbd> to recalculate the normals so they all point outward.
+* In edit mode, press <kbd>A</kbd> to select all of the vertices; next, press <kbd>CTRL</kbd> + <kbd>N</kbd>, or <kbd>SHIFT</kbd> + <kbd>CTRL</kbd> + <kbd>N</kbd>, to recalculate the normals so they all point outward.
 * Remove ngons by joining (<kbd>J</kbd> key) two verts across the ngon’s face.
 * Convert triangles into quads by selecting two adjoining tris and clicking <kbd>ALT</kbd> + <kbd>J</kbd>.
 * With auto-weld of verts turned on, if needed, use <kbd>DD</kbd> to slide verts into each other thus reducing the number of verts to a face.
