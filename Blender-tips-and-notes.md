@@ -1,5 +1,15 @@
 These tips are geared for users on a Mac laptop using a three mouse button mouse.
 
+## [Separating](https://www.blender.org/manual/modeling/meshes/editing/vertices.html#separating)
+
+Rip verts using <kbd>ALT</kbd> + <kbd>D</kbd>:
+
+![](https://cloud.githubusercontent.com/assets/218624/14907348/80193a6a-0d7c-11e6-9ff8-b83e48aaff62.gif)
+
+* Rip = <kbd>V</kbd>
+* Rip Fill = <kbd>ALT</kbd> + <kbd>V</kbd>
+* Split = <kbd>Y</kbd> (use <kbd>G</kbd> to make new vert visible)
+
 ## Start Blender app from command line
 
 ```bash
