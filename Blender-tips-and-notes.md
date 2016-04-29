@@ -1,5 +1,9 @@
 These tips are geared for users on a Mac laptop using a three mouse button mouse.
 
+## Commonly used menus/shortcuts
+
+* <kbd>ALT</kbd> + <kbd>F</kbd> for “Faces” menu
+
 ## [Separating](https://www.blender.org/manual/modeling/meshes/editing/vertices.html#separating)
 
 Rip verts using <kbd>ALT</kbd> + <kbd>D</kbd>:
