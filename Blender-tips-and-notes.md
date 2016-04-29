@@ -12,7 +12,7 @@ Quad faces are the best.
 * Remove ngons by joining (<kbd>J</kbd> key) two verts across the ngon’s face.
 * Convert triangles into quads by selecting two adjoining tris and clicking <kbd>ALT</kbd> + <kbd>J</kbd>.
 * With auto-weld of verts turned on, if needed, use <kbd>DD</kbd> to slide verts into each other thus reducing the number of verts to a face.
-* If needed, use <kbd>ALT</kbd> + <kbd> D to rip a new vert thus adding the number of verts to a face.
+* If needed, use <kbd>ALT</kbd> + <kbd>D</kbd> to rip a new vert thus adding the number of verts to a face.
 
 ## [Separating](https://www.blender.org/manual/modeling/meshes/editing/vertices.html#separating)
 
