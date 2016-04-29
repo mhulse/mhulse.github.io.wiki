@@ -17,6 +17,8 @@ Quad faces are the best.
 
 For quick conversion to quad faces, apply a subdivision modifier and choose Catmull-Clark SubD.
 
+* [A Guide to Clean Geometry](https://github.com/travnick/CryBlend/wiki/A-Guide-to-Clean-Geometry)
+
 ## [Separating](https://www.blender.org/manual/modeling/meshes/editing/vertices.html#separating)
 
 Rip verts using <kbd>ALT</kbd> + <kbd>D</kbd>:
