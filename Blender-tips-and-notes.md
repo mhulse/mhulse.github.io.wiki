@@ -10,7 +10,13 @@ These tips are geared for users on a Mac laptop using a three mouse button mouse
 
 Spin tool to create the sort of objects that you would produce on a lathe:
 
-… coming soon …
+Use <kbd>OPTION</kbd> + <kbd>R</kbd>:
+
+![screenshot 2016-04-09 14 05 08](https://cloud.githubusercontent.com/assets/218624/14406430/1f02bec4-fe5c-11e5-83c8-96719a602015.png)
+
+Use <kbd>F6<kbd> to control numeric values:
+
+![recording-28-encoded](https://cloud.githubusercontent.com/assets/218624/14975729/889cd67a-10b9-11e6-928b-6c373cee0da2.gif)
 
 * [doc](https://www.blender.org/manual/modeling/meshes/editing/duplicating/spin.html), [doc](https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro/Spin_Tool_Introduction)
 
@@ -130,12 +136,6 @@ Also, check out [how to use LoopTools](https://www.youtube.com/watch?v=Jnuj7BfTn
 An user add-ons, via user preferences, search for and enable looptools; from the <kbd>W</kbd> menu, in the looptools submenu, use circle to turn any amount of vertices into a circle:
 
 ![recording-10](https://cloud.githubusercontent.com/assets/218624/14408225/4f004026-fea0-11e5-8f12-cb06884430ba.gif)
-
-## Quarter loop thingy
-
-Not sure wtf this is, but selecting faces and clicking <kbd>OPTION</kbd> + <kbd>R</kbd> makes this:
-
-![screenshot 2016-04-09 14 05 08](https://cloud.githubusercontent.com/assets/218624/14406430/1f02bec4-fe5c-11e5-83c8-96719a602015.png)
 
 ## [Layers](https://www.blender.org/manual/editors/3dview/layers.html)
 
