@@ -10,7 +10,7 @@ These tips are geared for users on a Mac laptop using a three mouse button mouse
 
 Spin tool to create the sort of objects that you would produce on a lathe:
 
-...... coming soon.......
+* [doc](https://www.blender.org/manual/modeling/meshes/editing/duplicating/spin.html), [doc](https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro/Spin_Tool_Introduction)
 
 ## Cleaning up your mesh
 
