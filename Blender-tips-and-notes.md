@@ -1,5 +1,7 @@
 These tips are geared for users on a Mac laptop using a three mouse button mouse.
 
+**NOTE:** I’ve [posted some companion vids on Youtube](https://www.youtube.com/channel/UCFoE0SgDe0t82Ra2UAit57Q).
+
 ## Commonly used menus/shortcuts
 
 * <kbd>F6</kbd> for options and numeric control
