@@ -1,3 +1,5 @@
+**See also:** [[Blender tips and notes]]
+
 ## Add-ons
 
 ### Free
