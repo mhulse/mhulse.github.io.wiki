@@ -3,7 +3,7 @@ These tips are geared for users on a Mac laptop using a three mouse button mouse
 ## Commonly used menus/shortcuts
 
 * <kbd>F6</kbd> for options and numeric control
-* <kbd>ALT</kbd> + <kbd>F</kbd> for “Faces” menu
+* <kbd>CTRL</kbd> + <kbd>F</kbd> for “Faces” menu
 * …
 
 ## Spin, sweep or lathe
