@@ -16,7 +16,7 @@ Use <kbd>OPTION</kbd> + <kbd>R</kbd>:
 
 ![screenshot 2016-04-09 14 05 08](https://cloud.githubusercontent.com/assets/218624/14406430/1f02bec4-fe5c-11e5-83c8-96719a602015.png)
 
-Use <kbd>F6<kbd> to control numeric values:
+Use <kbd>F6</kbd> to control numeric values:
 
 ![recording-28-encoded](https://cloud.githubusercontent.com/assets/218624/14975729/889cd67a-10b9-11e6-928b-6c373cee0da2.gif)
 
