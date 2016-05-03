@@ -5,6 +5,12 @@ These tips are geared for users on a Mac laptop using a three mouse button mouse
 * <kbd>ALT</kbd> + <kbd>F</kbd> for “Faces” menu
 * …
 
+## Spin, sweep or lathe
+
+Spin tool to create the sort of objects that you would produce on a lathe:
+
+...... coming soon.......
+
 ## Cleaning up your mesh
 
 Quad faces are the best.
