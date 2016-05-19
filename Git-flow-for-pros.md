@@ -1,3 +1,23 @@
+## Merge conflicts with `master` when on a feature branch
+
+If you see something like:
+
+```bash
+$ git rebase -i master
+error: could not apply 2146ce7... Working on it
+```
+
+First, fix the merge conflicts in your file(s) and then do this:
+
+```bash
+# You must edit all merge conflicts and then mark them as resolved using:
+$ git add --all
+# Continue the rebase:
+$ git rebase --continue
+```
+
+That’s it!
+
 ## Vim essential edit commands:
 
 1. `a`: **Append text after the cursor** [count] times.
