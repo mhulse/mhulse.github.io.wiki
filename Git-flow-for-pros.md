@@ -11,7 +11,7 @@ First, fix the merge conflicts in your file(s) and then do this:
 
 ```bash
 # You must edit all merge conflicts and then mark them as resolved using:
-$ git add --all
+$ git add .
 # Continue the rebase:
 $ git rebase --continue
 ```
