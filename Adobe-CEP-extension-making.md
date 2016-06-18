@@ -26,7 +26,9 @@ Put extensions here:
 ~/Library/Application Support/Adobe/CEP/extensions
 ```
 
-> The `manifest.xml` file is required for every extension
+Start Illustrator and load the extension via the <kbd>Window</kbd> `>` <kbd>Extensions</kbd> menu.
 
-Size is mandatory; max size and min size are optional.
+Once the extension has been successfully loaded, and you have a `.debug` file setup, go here:
+
+* <http://localhost:8010/>
 
