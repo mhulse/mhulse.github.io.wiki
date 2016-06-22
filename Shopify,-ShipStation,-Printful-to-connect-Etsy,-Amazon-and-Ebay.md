@@ -41,6 +41,8 @@ Now, [generate an API key](https://ss5.shipstation.com/#/settings/api). Take not
 
 First, [check out this page](https://www.theprintful.com/landing/shipstation-print-products-fulfillment) for an overview of how Printful works with Shopify and ShipStation.
 
+This video will show you [how Printful works](https://www.youtube.com/watch?v=8MrwMQyGDN8).
+
 Also, read about their [print guidelines](https://www.theprintful.com/product/t-shirts).
 
 Now connect to your ShipStation account via the [Stores](https://www.theprintful.com/dashboard/store) page.
@@ -49,6 +51,7 @@ Enter the ShipStation API key and secret and connect to a …
 
 ## Links
 
+* [Printful Blog](http://blog.theprintful.com/articles/)
 * [Big picture: Shopify, Printful, ShipStation and Etsy, Ebay, Amazon, etc.?](http://ecommerce.shopify.com/c/shopify-discussion/t/big-picture-shopify-printful-shipstation-and-etsy-ebay-amazon-etc-331301)
 * [Random Name Generator](http://gen.mky.io/)
 * [Transparency in DTG files: Things you should know about transparent graphics](https://www.theprintful.com/transparency-in-dtg-files)
