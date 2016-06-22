@@ -3,8 +3,8 @@
 Create accounts at:
 
 1. [Amazon Marketplace Web Service (MWS)](https://services.amazon.com/)
-1. Ebay
-1. Etsy
+1. [Ebay](http://www.ebay.com/)
+1. [Etsy](https://www.etsy.com/)
 1. [Shopify](https://www.shopify.com/)
 1. [ShipStation](http://www.shipstation.com/)
 1. [Printful](https://www.theprintful.com)
