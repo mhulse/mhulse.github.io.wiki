@@ -21,11 +21,19 @@ Visit the [Shopify App Store](https://apps.shopify.com/) and install the [ShipSt
 
 ## ShipStation setup
 
-First, [watch this video](https://youtu.be/5Jmqo4N1c5Q) for an overview.
+### About
 
-> You connect your store to Shipstation, then connect Shipstation to your Printful account. Shipstation is a platform that collects all of your orders and can keep track of then they’re shipped. They integrate with many other platforms to make online sales easier.
+First, [watch this video](https://youtu.be/5Jmqo4N1c5Q) and [this video](https://www.youtube.com/watch?v=KbyMq64tuEU) for an overview (the latter explains how to get things set up with Printful and ShipStation).
 
-Next, login to your account and connect to your desired marketplaces (e.g., Ebay, Amazon, Etsy, etc.) by clicking on the [Store Setup](https://ss5.shipstation.com/#/settings/stores) navigation link. Follow the steps to login/connect to the chosen marketplaces.
+> You connect your store to Shipstation, then connect Shipstation to your Printful account.
+
+> Shipstation is a platform that collects all of your orders and can keep track of when they’re shipped. They integrate with many other platforms to make online sales easier.
+
+> Printful uses ShipStation’s system to connect your selling channels like eBay, Etsy, Amazon, etc - ShipStation imports your newly requested orders from all those channels and brings them into its interface. Then Printful makes a call to ShipStation’s API and grabs all the order info so they can then see it in the Printful system.
+
+### Setup
+
+Login to your account and connect to your desired marketplaces (e.g., Ebay, Amazon, Etsy, etc.) by clicking on the [Store Setup](https://ss5.shipstation.com/#/settings/stores) navigation link. Follow the steps to login/connect to the chosen marketplaces.
 
 Now, [generate an API key](https://ss5.shipstation.com/#/settings/api). Take note of the key and the secret.
 
@@ -41,4 +49,6 @@ Enter the ShipStation API key and secret and connect to a …
 
 ## Links
 
+* [Big picture: Shopify, Printful, ShipStation and Etsy, Ebay, Amazon, etc.?](http://ecommerce.shopify.com/c/shopify-discussion/t/big-picture-shopify-printful-shipstation-and-etsy-ebay-amazon-etc-331301)
+* [Random Name Generator](http://gen.mky.io/)
 * [Transparency in DTG files: Things you should know about transparent graphics](https://www.theprintful.com/transparency-in-dtg-files)
