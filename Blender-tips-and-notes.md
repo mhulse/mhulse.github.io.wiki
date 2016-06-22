@@ -4,6 +4,15 @@ These tips are geared for users on a Mac laptop using a three mouse button mouse
 
 **See also:** [[Blender: My 2016 addons, key binding mods and other user prefs]]
 
+## Walkthrough
+
+![2016-06-21](https://cloud.githubusercontent.com/assets/218624/16253526/138e193e-37ec-11e6-80b7-f52179ace4be.png)
+
+Activate using <kbd>SHIFT</kbd> + <kbd>F</kbd>
+
+> It is kinda convenient. You can view your model/scene while controlling your camera with a flight scheme or a fps type scheme. If you were doing a whole scene in blender, you could use this to walk around it
+it isn’t meant to be bullet proof (you go through walls) but it can give you an idea of what a human might see in the scene.
+
 ## Commonly used menus/shortcuts
 
 * <kbd>F6</kbd> for options and numeric control
