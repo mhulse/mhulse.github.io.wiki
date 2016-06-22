@@ -9,6 +9,10 @@ Create accounts at:
 1. [ShipStation](http://www.shipstation.com/)
 1. [Printful](https://www.theprintful.com)
 
+### Etsy
+
+[Create a unique name](http://gen.mky.io/); if you plan on selling a lot of product then pick names that have keywords related to your store. [Visit this page](https://www.etsy.com/sell) and follow the steps. In order to create new shops, you’ll want to create new user accounts; to make it easier on you, make use of an [e-mail address alias](https://support.google.com/mail/answer/12096?hl=en) (this will allow you to have one e-mail account for all your shops).
+
 ## Shopify setup
 
 Setup a [credit card](https://mhulse.myshopify.com/admin/settings/account).
