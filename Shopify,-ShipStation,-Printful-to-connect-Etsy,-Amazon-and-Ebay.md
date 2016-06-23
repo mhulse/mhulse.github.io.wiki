@@ -55,3 +55,7 @@ Enter the ShipStation API key and secret and connect to a …
 * [Big picture: Shopify, Printful, ShipStation and Etsy, Ebay, Amazon, etc.?](http://ecommerce.shopify.com/c/shopify-discussion/t/big-picture-shopify-printful-shipstation-and-etsy-ebay-amazon-etc-331301)
 * [Random Name Generator](http://gen.mky.io/)
 * [Transparency in DTG files: Things you should know about transparent graphics](https://www.theprintful.com/transparency-in-dtg-files)
+
+### Pros/cons and tips
+
+* [Review: My Love + Hate Relationship with The Printful](http://www.brandbuildsell.com/review-my-love-hate-relationship-with-the-printful/)
