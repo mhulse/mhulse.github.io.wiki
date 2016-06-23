@@ -1,3 +1,9 @@
+OS X Mission Control (full screen) settings:
+
+![screenshot 2016-06-23 14 38 39](https://cloud.githubusercontent.com/assets/218624/16321161/401f7c6c-3950-11e6-9ac4-5e5af1d7ca9c.png)
+
+---
+
 To get to this preferences, click the virtual machine gear icon:
 
 ![screen shot 2014-09-12 at 3 09 05 pm](https://cloud.githubusercontent.com/assets/218624/4257880/81dd35a4-3ac9-11e4-983a-3ffab8ab9636.png)
