@@ -1,4 +1,4 @@
-OS X Mission Control (full screen) settings:
+OS X Mission Control (full screen) settings in macOS System Prefs:
 
 ![screenshot 2016-06-23 14 38 39](https://cloud.githubusercontent.com/assets/218624/16321161/401f7c6c-3950-11e6-9ac4-5e5af1d7ca9c.png)
 
