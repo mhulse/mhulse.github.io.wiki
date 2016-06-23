@@ -1,3 +1,5 @@
+**See also:** [[Printful guideline cheat sheet]]
+
 ## Accounts needed
 
 Create accounts at:
