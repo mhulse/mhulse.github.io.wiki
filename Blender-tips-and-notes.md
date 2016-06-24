@@ -277,7 +277,7 @@ When a new version of blender comes around, just duplicate the previous version�
 
 Reset cursor to center use <kbd>SHIFT</kbd> + <kbd>C</kbd>.
 
-## Snap
+## Snap to grid
 
 Enable:
 
@@ -286,6 +286,8 @@ Enable:
 <kbd>SHIFT</kbd> + <kbd>TAB</kbd> to turn on snapping. Change the “type of element to snap to” to <kbd>Increment</kbd> (<kbd>SHIFT</kbd> + <kbd>CTRL</kbd> + <kbd>TAB</kbd>).
 
 Video: [How to enable and snap to grid in Blender 3D](https://www.youtube.com/watch?v=AyfwXfnZnKk)
+
+## Snap
 
 <kbd>SHIFT</kbd> + <kbd>S</kbd>
 
