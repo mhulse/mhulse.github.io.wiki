@@ -285,6 +285,8 @@ Enable:
 
 <kbd>SHIFT</kbd> + <kbd>TAB</kbd> to turn on snapping. Change the “type of element to snap to” to <kbd>Increment</kbd> (<kbd>SHIFT</kbd> + <kbd>CTRL</kbd> + <kbd>TAB</kbd>).
 
+Video: [How to enable and snap to grid in Blender 3D](https://www.youtube.com/watch?v=AyfwXfnZnKk)
+
 <kbd>SHIFT</kbd> + <kbd>S</kbd>
 
 ![screenshot 2016-03-06 20 11 59](https://cloud.githubusercontent.com/assets/218624/13560736/c3c0e96c-e3d7-11e5-8f54-63b2e13e0359.png)
