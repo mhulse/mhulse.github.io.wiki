@@ -7,7 +7,7 @@
 
 ## Adobe Flash
 
-1. Install: ![Export SVG Sequence from Flash Professional](https://nipunasthana.wordpress.com/2014/11/30/export-svg-sequence/)
+1. Install: [Export SVG Sequence from Flash Professional](https://nipunasthana.wordpress.com/2014/11/30/export-svg-sequence/)
 1. Import SWF to stage.
 1. Export as SVG sequence via Commands >> Export as SVG Sequence
 
