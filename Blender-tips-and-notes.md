@@ -4,6 +4,16 @@ These tips are geared for users on a Mac laptop using a three mouse button mouse
 
 **See also:** [[Blender: My 2016 addons, key binding mods and other user prefs]]
 
+## Blender Quick Start
+
+* Toggle sidebars using <kbd>T</kbd>, <kbd>N</kbd> and <kbd>SHIFT</kbd> + <kbd>SPACE</kbd>
+* <kbd>LMB</kbd> + <kbd>CMD</kbd> to “Rotate View”
+* <kbd>RMB</kbd> + <kbd>CMD</kbd> to “Move View”
+* Scroll the <kbd>MMB</kbd> to “Zoom”
+* <kbd>F6</kbd> for options and numeric control
+* <kbd>CTRL</kbd> + <kbd>F</kbd> for “Faces” menu
+* …
+
 ## Walkthrough
 
 ![2016-06-21](https://cloud.githubusercontent.com/assets/218624/16253526/138e193e-37ec-11e6-80b7-f52179ace4be.png)
@@ -12,12 +22,6 @@ Activate using <kbd>SHIFT</kbd> + <kbd>F</kbd>
 
 > It is kinda convenient. You can view your model/scene while controlling your camera with a flight scheme or a fps type scheme. If you were doing a whole scene in blender, you could use this to walk around it
 it isn’t meant to be bullet proof (you go through walls) but it can give you an idea of what a human might see in the scene.
-
-## Commonly used menus/shortcuts
-
-* <kbd>F6</kbd> for options and numeric control
-* <kbd>CTRL</kbd> + <kbd>F</kbd> for “Faces” menu
-* …
 
 ## Spin, sweep or lathe
 
@@ -194,7 +198,7 @@ Click the <kbd>W</kbd> and choose “Subdivide” (keypad <kbd>1</kbd> or <kbd>2
 
 ## [Vert](https://www.blender.org/manual/modeling/meshes/editing/vertices.html?highlight=vertex%20slide) slide along edge
 
-> Select the point and press <kbd>ShiftV</kbd> or <kbd>GG</kbd>. Alternatively you can go through the menus by selecting Mesh -> Vertices -> Slide. Then move it to the desired point on the line with the mouse and click to set it. Hold <kbd>Alt</kbd> to slide it past the end of the edge.
+> Select the point and press <kbd>Shift</kbd> + <kbd>V</kbd> or <kbd>GG</kbd>. Alternatively you can go through the menus by selecting Mesh -> Vertices -> Slide. Then move it to the desired point on the line with the mouse and click to set it. Hold <kbd>Alt</kbd> to slide it past the end of the edge.
 
 ## Cut or Join
 
