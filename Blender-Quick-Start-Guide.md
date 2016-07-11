@@ -1,0 +1,1 @@
+This is a quick start guide for my personal Blender setup. I’ve modified my Blender setup so there are some things here that may not apply if you use the stock setup.
