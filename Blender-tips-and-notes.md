@@ -14,6 +14,20 @@ These tips are geared for users on a Mac laptop using a three mouse button mouse
 * <kbd>CTRL</kbd> + <kbd>F</kbd> for “Faces” menu
 * …
 
+## Blender and Unity 3D axis
+
+> Blender is Z up, Unity is Y up. This is the nature of the beast for ANY set of 3D programs, some choose Y,
+> some Z, some offer both as "options".
+> I believe it works like this, but I'm open to correction:
+> Max is Z up.
+> Maya is Y up but you can switch it.
+> Blender is Z up.
+> Softimage is Y up.
+> C4D is Y up.
+> Lightwave is Y up.
+> Most CAD software is Z up.
+> – [Z and Y Axis](http://forum.unity3d.com/threads/z-and-y-axis.97119/)
+
 ## Walkthrough
 
 ![2016-06-21](https://cloud.githubusercontent.com/assets/218624/16253526/138e193e-37ec-11e6-80b7-f52179ace4be.png)
