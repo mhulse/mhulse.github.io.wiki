@@ -14,6 +14,14 @@ These tips are geared for users on a Mac laptop using a three mouse button mouse
 * <kbd>CTRL</kbd> + <kbd>F</kbd> for “Faces” menu
 * …
 
+## Select Faces By Sides
+
+This function will select mesh faces by number of sides. Use the Dynamic Spacebar menu to find this option:
+
+![](https://cloud.githubusercontent.com/assets/218624/17045712/d457f698-4f80-11e6-94a0-1da281c13fc2.png)
+
+* See also: [MeshLint: Like Spell-checking for your Meshes](https://github.com/rking/meshlint)
+
 ## Blender and Unity 3D axis
 
 > Blender is Z up, Unity is Y up. This is the nature of the beast for ANY set of 3D programs, some choose Y,
