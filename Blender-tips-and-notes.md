@@ -16,7 +16,7 @@ These tips are geared for users on a Mac laptop using a three mouse button mouse
 
 ## Select Faces By Sides
 
-This function will select mesh faces by number of sides. Use the Dynamic Spacebar menu to find this option:
+This function will select mesh faces by number of sides. Use the Dynamic Spacebar menu and search for “Select Faces By Sides”:
 
 ![](https://cloud.githubusercontent.com/assets/218624/17045712/d457f698-4f80-11e6-94a0-1da281c13fc2.png)
 
