@@ -14,7 +14,7 @@ These tips are geared for users on a Mac laptop using a three mouse button mouse
 * <kbd>CTRL</kbd> + <kbd>F</kbd> for “Faces” menu
 * …
 
-## General 3d concepts
+## General 3d mesh concepts
 
 ### Ngons vs. Tris vs. Quads
 
