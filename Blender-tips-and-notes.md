@@ -14,7 +14,9 @@ These tips are geared for users on a Mac laptop using a three mouse button mouse
 * <kbd>CTRL</kbd> + <kbd>F</kbd> for “Faces” menu
 * …
 
-## Ngons vs. Tris vs. Quads
+## General 3d concepts
+
+### Ngons vs. Tris vs. Quads
 
 ![polygons-800x238](https://cloud.githubusercontent.com/assets/218624/17080898/8aa4007e-50f6-11e6-8079-20d9970706d3.png)
 
@@ -24,13 +26,18 @@ These tips are geared for users on a Mac laptop using a three mouse button mouse
 
 Quads are most optimal and you should aways strive to output quad-based meshes for your final model. Triangles, for example, can be acceptable if they appear on a totally flat surface.
 
-## Planar, non-planar, coplanar, concave and convex faces/polygons
+### Planar, non-planar, coplanar, concave and convex faces/polygons
 
 * **Planar:** A polygon face is planar when all of its vertices lie in a certain plane.
 * **Non-planar:** A polygon face is non-planar when it has more than three vertices, and one or more of those vertices do not lie in the same plane.
 * **Coplanar:** In a 3D model, coincident or coplanar faces are two or more faces or polygons that occupy the same space and represent the same surface.
 * **Concave:** Curved in; the opposite being convex. Means face in which one vert is inside a triangle formed by other vertices of the face.
 * **Convex:** Means not concave face. Opposite of concave face.
+
+At its most basic, the rule of thumb is:
+
+> ![convexpolygon_1000](https://cloud.githubusercontent.com/assets/218624/17081052/c154d82c-50fc-11e6-8469-9c93779f2c46.gif)  
+> Concave = evil, Convex = less evil (because both are not Quads) and Quad = optimal
 
 **Note:** Every polygon is either convex or concave. The difference between convex and concave polygons lies in the measures of their angles. For a polygon to be convex, all of its interior angles must be less than 180 degrees. Otherwise, the polygon is concave.
 
