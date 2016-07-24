@@ -4,6 +4,10 @@ These tips are geared for users on a Mac laptop using a three mouse button mouse
 
 **See also:** [[Blender: My 2016 addons, key binding mods and other user prefs]]
 
+---
+
+[toc]
+
 ## Blender Quick Start
 
 * Toggle sidebars using <kbd>T</kbd>, <kbd>N</kbd> and <kbd>SHIFT</kbd> + <kbd>SPACE</kbd>
@@ -24,7 +28,15 @@ These tips are geared for users on a Mac laptop using a three mouse button mouse
 * **Tri:** Is a triangle face that consists of just 3 sides or edges connected by 3 vertices.
 * **Quad:** Is a face or polygon made up of four sides or edges connected by four vertices.
 
-Quads are most optimal and you should aways strive to output quad-based meshes for your final model. Triangles can be acceptable if they appear on a totally flat surface (for example) or are used sparingly to end complex geometry. See [Summary](#summary) below.
+Quads are most optimal and you should aways strive to output quad-based meshes for your final model.
+
+Tris and ngons can be acceptable if they appear on a totally flat surface (for example) or are used sparingly to end complex geometry (see [Example Mesh](#example-mesh) below).
+
+One area where you might see a lot of ngons and tris is hard-surface modeling:
+
+> Hard surface modeling is anything with hard surfaces, i.e. tables, houses, cars, computers, robots and alike. This type of modeling doesn’t typically involve deformations which means you can hide ngons and tris on the flat surfaces. This might be obvious, but the opposite of hard surface modeling would be organic modeling (like humans, animals, fruits, etc.)
+
+Though, for the final mesh, it is advised that you clean it up using quad (where possible) or tri faces.
 
 #### Example mesh
 
@@ -32,7 +44,7 @@ Quads are most optimal and you should aways strive to output quad-based meshes f
 
 The above is an example of a mesh, **by [@caseydedore](https://github.com/caseydedore)**, that uses both tris and quads to acheive a perfect final mesh with a good balance of detail and simplicity.
 
-The red lines represent areas that could have been turned into quads, but that would have been overkill. Casey states:
+The red lines represent areas that could have been turned into quads, but in this case, doing so would have been overkill. Casey states:
 
 > I only use them when I need to end a certain level of detail and they aren’t used in a place where deformation is extremely important (i.e., the eyes, mouth, etc.)
 
