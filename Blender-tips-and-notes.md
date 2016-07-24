@@ -59,7 +59,6 @@ These tips are geared for users on a Mac laptop using a three mouse button mouse
 - [Bending](#bending)
 - [Array modifier](#array-modifier)
 - [Create new objects, quickly](#create-new-objects-quickly)
-- [Cleaning up](#cleaning-up)
 - [Contextual menus](#contextual-menus)
 - [View modes](#view-modes)
 - [Views](#views)
@@ -163,7 +162,7 @@ At its most basic, the rule of thumb is:
 
 ## Cleaning up your mesh
 
-Quad faces are the best.
+Keep in mind, quad faces are the best.
 
 * In edit mode, press <kbd>A</kbd> to select all of the vertices; next, press <kbd>CTRL</kbd> + <kbd>N</kbd>, or <kbd>SHIFT</kbd> + <kbd>CTRL</kbd> + <kbd>N</kbd>, to recalculate the normals so they all point outward.
 * Remove ngons by joining (<kbd>J</kbd> key) two verts across the ngon’s face.
@@ -172,6 +171,14 @@ Quad faces are the best.
 * If needed, use <kbd>ALT</kbd> + <kbd>D</kbd> to rip a new vert thus adding the number of verts to a face.
 
 For quick conversion to quad faces, apply a subdivision modifier and choose Catmull-Clark SubD.
+
+In Edit mode, go to the <kbd>Mesh</kbd> menu and choose any of the options under <kbd>Clean Up</kbd>.
+
+Make Planar Faces is super useful. Notice that you can control the number of iterations via the input field in the “Current Tool” options panel (in sidebar, open using the <kbd>T</kbd> key):
+
+![](https://cloud.githubusercontent.com/assets/218624/17081613/7c11bef2-5114-11e6-884a-af0169e7bfbe.png)
+
+Also, <kbd>Vertices</kbd> > <kbd>Remove Doubles</kbd>
 
 * [A Guide to Clean Geometry](https://github.com/travnick/CryBlend/wiki/A-Guide-to-Clean-Geometry)
 * [MeshLint: Like Spell-checking for your Meshes](https://github.com/rking/meshlint)
@@ -522,10 +529,6 @@ Apply `Array` modifier to object. In Object mode, `Apply` the modifier. Back in 
 ## Create new objects, quickly
 
 Use <kbd>SHIFT</kbd> + <kbd>A</kbd> and choose an object from the “Mesh” contextual menu.
-
-## Cleaning up
-
-In Edit mode, go to the <kbd>Mesh</kbd> menu and choose any of the options under <kbd>Clean Up</kbd>.
 
 ## Contextual menus
 
