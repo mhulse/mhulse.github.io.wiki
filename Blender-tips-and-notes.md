@@ -37,7 +37,7 @@ Quads are most optimal and you should aways strive to output quad-based meshes f
 At its most basic, the rule of thumb is:
 
 > ![convexpolygon_1000](https://cloud.githubusercontent.com/assets/218624/17081052/c154d82c-50fc-11e6-8469-9c93779f2c46.gif)  
-> Concave = evil, Convex = less evil (because both are not Quads) and Quad = optimal
+> Concave = evil, Convex = less evil and Quad = optimal
 
 **Note:** Every polygon is either convex or concave. The difference between convex and concave polygons lies in the measures of their angles. For a polygon to be convex, all of its interior angles must be less than 180 degrees. Otherwise, the polygon is concave.
 
