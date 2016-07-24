@@ -356,6 +356,11 @@ Click <kbd>G</kbd> to begin editing; use the <kbd>MMB</kbd> scroll to scale the 
 
 **When in editing mode, most of the tools will be affected by the Proportional Editing brush size.**
 
+> The default proportional editing setting is for it to constrain by area, but also by connected vertices first
+ie so a nearby vert that isn't connected easily will not be pulled until you widen the radius. For example:  
+> ![2016-07-23](https://cloud.githubusercontent.com/assets/218624/17081466/56233258-510e-11e6-9fe4-369b9d2d8184.png)  
+> – [@caseydedore](https://github.com/caseydedore)
+
 Click <kbd>O</kbd> again to exit Proportional Editing mode.
 
 ## Subdivide
