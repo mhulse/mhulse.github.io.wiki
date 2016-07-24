@@ -6,8 +6,6 @@ These tips are geared for users on a Mac laptop using a three mouse button mouse
 
 ---
 
-<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
-
 - [Blender Quick Start](#blender-quick-start)
 - [General 3d mesh concepts](#general-3d-mesh-concepts)
 	- [Ngons vs. Tris vs. Quads](#ngons-vs-tris-vs-quads)
@@ -40,7 +38,7 @@ These tips are geared for users on a Mac laptop using a three mouse button mouse
 - [Fill a hole](#fill-a-hole)
 - [Make face circular](#make-face-circular)
 - [Layers](#layers)
-- [Using Karabiner to make <kbd>FN</kbd> and number keys work](#using-karabiner-to-make-kbdfnkbd-and-number-keys-work)
+- [Using Karabiner to make <kbd>FN</kbd> and number keys work](#using-karabiner-to-make-fn-and-number-keys-work)
 - [Proportional Editing](#proportional-editing)
 - [Subdivide](#subdivide)
 - [Triangulate](#triangulate)
@@ -81,8 +79,6 @@ These tips are geared for users on a Mac laptop using a three mouse button mouse
 - [Copy/paste](#copypaste)
 - [Plugin installation](#plugin-installation)
 - [Export SVG from Illy to Blender](#export-svg-from-illy-to-blender)
-
-<!-- /TOC -->
 
 ## Blender Quick Start
 
