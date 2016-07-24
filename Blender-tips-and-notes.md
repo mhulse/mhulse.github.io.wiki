@@ -358,7 +358,7 @@ Click <kbd>G</kbd> to begin editing; use the <kbd>MMB</kbd> scroll to scale the 
 
 > The default proportional editing setting is for it to constrain by area, but also by connected vertices first
 ie so a nearby vert that isn't connected easily will not be pulled until you widen the radius.  
-> ![](https://cloud.githubusercontent.com/assets/218624/17081488/b7c2aec0-510f-11e6-8c5f-d64e7382b13f.png)
+> ![](https://cloud.githubusercontent.com/assets/218624/17081488/b7c2aec0-510f-11e6-8c5f-d64e7382b13f.png)  
 >  For example:  
 > ![](https://cloud.githubusercontent.com/assets/218624/17081466/56233258-510e-11e6-9fe4-369b9d2d8184.png)  
 > – [@caseydedore](https://github.com/caseydedore)
