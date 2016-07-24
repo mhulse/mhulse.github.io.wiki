@@ -34,6 +34,21 @@ Quads are most optimal and you should aways strive to output quad-based meshes f
 
 **Note:** Every polygon is either convex or concave. The difference between convex and concave polygons lies in the measures of their angles. For a polygon to be convex, all of its interior angles must be less than 180 degrees. Otherwise, the polygon is concave.
 
+## Cleaning up your mesh
+
+Quad faces are the best.
+
+* In edit mode, press <kbd>A</kbd> to select all of the vertices; next, press <kbd>CTRL</kbd> + <kbd>N</kbd>, or <kbd>SHIFT</kbd> + <kbd>CTRL</kbd> + <kbd>N</kbd>, to recalculate the normals so they all point outward.
+* Remove ngons by joining (<kbd>J</kbd> key) two verts across the ngon’s face.
+* Convert triangles into quads by selecting two adjoining tris and clicking <kbd>ALT</kbd> + <kbd>J</kbd>.
+* With auto-weld of verts turned on, if needed, use <kbd>DD</kbd> to slide verts into each other thus reducing the number of verts to a face.
+* If needed, use <kbd>ALT</kbd> + <kbd>D</kbd> to rip a new vert thus adding the number of verts to a face.
+
+For quick conversion to quad faces, apply a subdivision modifier and choose Catmull-Clark SubD.
+
+* [A Guide to Clean Geometry](https://github.com/travnick/CryBlend/wiki/A-Guide-to-Clean-Geometry)
+* [MeshLint: Like Spell-checking for your Meshes](https://github.com/rking/meshlint)
+
 ## Select Faces By Sides
 
 This function will select mesh faces by number of sides. Use the Dynamic Spacebar menu and search for “Select Faces By Sides”:
@@ -78,21 +93,6 @@ Use <kbd>F6</kbd> to control numeric values:
 ![recording-28-encoded](https://cloud.githubusercontent.com/assets/218624/14975729/889cd67a-10b9-11e6-928b-6c373cee0da2.gif)
 
 * [doc](https://www.blender.org/manual/modeling/meshes/editing/duplicating/spin.html), [doc](https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro/Spin_Tool_Introduction)
-
-## Cleaning up your mesh
-
-Quad faces are the best.
-
-* In edit mode, press <kbd>A</kbd> to select all of the vertices; next, press <kbd>CTRL</kbd> + <kbd>N</kbd>, or <kbd>SHIFT</kbd> + <kbd>CTRL</kbd> + <kbd>N</kbd>, to recalculate the normals so they all point outward.
-* Remove ngons by joining (<kbd>J</kbd> key) two verts across the ngon’s face.
-* Convert triangles into quads by selecting two adjoining tris and clicking <kbd>ALT</kbd> + <kbd>J</kbd>.
-* With auto-weld of verts turned on, if needed, use <kbd>DD</kbd> to slide verts into each other thus reducing the number of verts to a face.
-* If needed, use <kbd>ALT</kbd> + <kbd>D</kbd> to rip a new vert thus adding the number of verts to a face.
-
-For quick conversion to quad faces, apply a subdivision modifier and choose Catmull-Clark SubD.
-
-* [A Guide to Clean Geometry](https://github.com/travnick/CryBlend/wiki/A-Guide-to-Clean-Geometry)
-* [MeshLint: Like Spell-checking for your Meshes](https://github.com/rking/meshlint)
 
 ## [Separating](https://www.blender.org/manual/modeling/meshes/editing/vertices.html#separating)
 
