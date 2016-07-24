@@ -70,6 +70,7 @@ The red lines represent areas that could have been turned into quads, but that w
 
 At its most basic, the rule of thumb is:
 
+1. Quads = most optimal
 1. Concave = evil.
 1. Convex = good, especially if quad.
 1. Ngon = typically bad.
