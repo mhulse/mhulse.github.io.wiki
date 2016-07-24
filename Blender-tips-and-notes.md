@@ -24,7 +24,7 @@ These tips are geared for users on a Mac laptop using a three mouse button mouse
 * **Tri:** Is a triangle face that consists of just 3 sides or edges connected by 3 vertices.
 * **Quad:** Is a face or polygon made up of four sides or edges connected by four vertices.
 
-Quads are most optimal and you should aways strive to output quad-based meshes for your final model. Triangles can be acceptable if they appear on a totally flat surface (for example) or are used sparingly to end complex geometry. See [Summary](#summary} below.
+Quads are most optimal and you should aways strive to output quad-based meshes for your final model. Triangles can be acceptable if they appear on a totally flat surface (for example) or are used sparingly to end complex geometry. See [Summary](#summary) below.
 
 #### Example mesh
 
