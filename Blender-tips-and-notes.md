@@ -352,22 +352,21 @@ Select a “falloff” mode from the toolbar above the animation window:
 
 Click <kbd>G</kbd> to begin editing; use the <kbd>MMB</kbd> scroll to scale the brush size.
 
-![wtf-fix](https://cloud.githubusercontent.com/assets/218624/14412150/c6b2fada-ff10-11e5-81ed-73159d4e6b5c.gif)
+![](https://cloud.githubusercontent.com/assets/218624/14412150/c6b2fada-ff10-11e5-81ed-73159d4e6b5c.gif)
 
 **When in editing mode, most of the tools will be affected by the Proportional Editing brush size.**
 
-> The default proportional editing setting is for it to constrain by area, but also by connected vertices first
-ie so a nearby vert that isn't connected easily will not be pulled until you widen the radius.
+> The default proportional editing setting (<kbd>Connected</kbd>) is for it to constrain by area, but also by connected vertices first (i.e. so a nearby vert that isn’t connected easily will not be pulled until you widen the radius).
 >
 > ![](https://cloud.githubusercontent.com/assets/218624/17081488/b7c2aec0-510f-11e6-8c5f-d64e7382b13f.png)
->
-> (Note that using “Enable” has the opposite effect.)
 >
 > For example:
 >
 > ![](https://cloud.githubusercontent.com/assets/218624/17081466/56233258-510e-11e6-9fe4-369b9d2d8184.png)
 >
 > H/T [@caseydedore](https://github.com/caseydedore)
+>
+> Note that using “Enable” has the opposite effect of “Connected”.
 
 Click <kbd>O</kbd> again to exit Proportional Editing mode.
 
