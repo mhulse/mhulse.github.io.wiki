@@ -503,6 +503,8 @@ Hit the <kbd>X</kbd> key.
 
 ![screenshot 2016-03-06 16 34 17](https://cloud.githubusercontent.com/assets/218624/13558427/6fbc8c36-e3b9-11e5-874c-a88899ac511a.png)
 
+The options are displayed above. Note that dissolve can combine/merge faces into one face.
+
 ## [Bending](https://www.blender.org/manual/modeling/meshes/editing/deforming/bend.html)
 
 In Edit mode, press <kbd>SHIFT</kbd> + <kbd>W</kbd>:
