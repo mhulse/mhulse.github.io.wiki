@@ -26,20 +26,55 @@ These tips are geared for users on a Mac laptop using a three mouse button mouse
 
 Quads are most optimal and you should aways strive to output quad-based meshes for your final model. Triangles, for example, can be acceptable if they appear on a totally flat surface.
 
-### Planar, non-planar, coplanar, concave and convex faces/polygons
+#### Example mesh
+
+![2016-07-23](https://cloud.githubusercontent.com/assets/218624/17081157/16f7ce24-5102-11e6-9387-45edef779db6.png)
+
+The above is an example of a mesh, **by [@caseydedore](https://github.com/caseydedore)**, that uses both tris and quads to acheive a perfect final mesh with a good balance of detail and simplicity.
+
+The red lines represent areas that could have been turned into quads, but that would have been overkill. Casey states:
+
+> I only use them when I need to end a certain level of detail and they aren’t used in a place where deformation is extremely important (i.e., the eyes, mouth, etc.)
+
+### Planar, non-planar, coplanar faces/polygons
 
 * **Planar:** A polygon face is planar when all of its vertices lie in a certain plane.
 * **Non-planar:** A polygon face is non-planar when it has more than three vertices, and one or more of those vertices do not lie in the same plane.
 * **Coplanar:** In a 3D model, coincident or coplanar faces are two or more faces or polygons that occupy the same space and represent the same surface.
+
+### Concave and convex faces/polygons
+
+![](https://cloud.githubusercontent.com/assets/218624/17081052/c154d82c-50fc-11e6-8469-9c93779f2c46.gif)
+
+![](https://cloud.githubusercontent.com/assets/218624/17081130/27736e80-5101-11e6-9e24-42e62dcad728.gif)  
+
 * **Concave:** Curved in; the opposite being convex. Means face in which one vert is inside a triangle formed by other vertices of the face.
 * **Convex:** Means not concave face. Opposite of concave face.
 
+**Note:** Every polygon is either convex or concave. The difference between convex and concave polygons lies in the measures of their angles. For a polygon to be convex, all of its interior angles must be less than 180 degrees. Otherwise, the polygon is concave.
+
+* [Interactive Polygon Tool](http://www.mathopenref.com/polygonconvex.html)
+
+### Non-manifold geometry
+
+* **Non-manifold geometry** is essentially geometry which **cannot** exist in the real world. Examples include:
+
+ 1. Disconnected vertices and edges
+ 1. Internal faces
+ 1. Areas with no thickness
+ 1. Overlapping edges
+
+* [What is non-manifold geometry?](http://blender.stackexchange.com/questions/7910/what-is-non-manifold-geometry)
+
+### Summary
+
 At its most basic, the rule of thumb is:
 
-> ![convexpolygon_1000](https://cloud.githubusercontent.com/assets/218624/17081052/c154d82c-50fc-11e6-8469-9c93779f2c46.gif)  
-> Concave = evil, Convex = less evil and Quad = optimal
-
-**Note:** Every polygon is either convex or concave. The difference between convex and concave polygons lies in the measures of their angles. For a polygon to be convex, all of its interior angles must be less than 180 degrees. Otherwise, the polygon is concave.
+1. Concave = evil.
+1. Convex = good, especially if quad.
+1. Ngon = typically bad.
+1. Tris are to be used sparingly and carefully, especially in areas that are meant to deform.
+1. **Non-manifold = co-planer and concave = bad!**
 
 ## Cleaning up your mesh
 
