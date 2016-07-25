@@ -508,9 +508,15 @@ Same as clicking these buttons:
 
 Hit the <kbd>X</kbd> key.
 
-![screenshot 2016-03-06 16 34 17](https://cloud.githubusercontent.com/assets/218624/13558427/6fbc8c36-e3b9-11e5-874c-a88899ac511a.png)
+![](https://cloud.githubusercontent.com/assets/218624/13558427/6fbc8c36-e3b9-11e5-874c-a88899ac511a.png)
 
 The options are displayed above. Note that dissolve can combine/merge faces into one face.
+
+### Dissolve unused verts
+
+1. Select one of the vertices that you want to remove.
+1. Hit <kbd>SHIFT</kbd> + <kbd>G</kbd> and choose `Amount of Connecting Edges`.
+1. Deselect any vertices that have been selected but that you don’t want to delete (in this case, the corners) and click the <kbd>X</kbd> key and choose `Dissolve Vertices`
 
 ## [Bending](https://www.blender.org/manual/modeling/meshes/editing/deforming/bend.html)
 
