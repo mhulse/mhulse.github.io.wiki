@@ -167,6 +167,11 @@ alias pip=pip3.4
 
 The above aliases make it easier to run the latest Python (and `pip`) on your system.
 
+```bash
+# Pip, setuptools, and wheel have been installed. To update them:
+$ pip3 install --upgrade pip setuptools wheel
+```
+
 Reload:
 
 ```bash
