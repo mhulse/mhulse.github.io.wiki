@@ -207,4 +207,4 @@ If using GitHub or BitBucket, you will want to setup SSH keys for both:
 
 ## XAMPP
 
-Setup l[XAMPP:-Mac](https://github.com/mhulse/mhulse.github.io/wiki/XAMPP:-Mac).
+Setup [XAMPP:-Mac](https://github.com/mhulse/mhulse.github.io/wiki/XAMPP:-Mac).
