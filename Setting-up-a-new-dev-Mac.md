@@ -16,9 +16,19 @@ $ xcode-select --install
 
 … and follow the on-screen instructions.
 
+## Java
+
+```bash
+$ java --request
+```
+
+… and click “More info…” to visit the Java Developer Kit download website.
+
+On the Oracle site, select the “Accept License Agreement” option and download the latest MacOS installer (e.g., `jdk-8u102-macosx-x64.dmg`). Run the installer.
+
 ## Dot files …
 
-Now's a good time to setup your command line bits. [Here's mine](https://github.com/mhulse/dotfizzles). Installing now …
+Now's a good time to setup your command line bits. [Here's mine](https://….com/mhulse/dotfizzles). Installing now …
 
 ## IDE
 
