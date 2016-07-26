@@ -204,3 +204,7 @@ If using GitHub or BitBucket, you will want to setup SSH keys for both:
 
 * [GitHub: Generating an SSH key](https://help.github.com/articles/generating-an-ssh-key/)
 * [BitBucket: Add an SSH key to an account](https://confluence.atlassian.com/bitbucket/add-an-ssh-key-to-an-account-302811853.html)
+
+## XAMPP
+
+Setup l[XAMPP:-Mac](https://github.com/mhulse/mhulse.github.io/wiki/XAMPP:-Mac).
