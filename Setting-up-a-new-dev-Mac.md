@@ -182,5 +182,3 @@ Now you can [create a `pyvenv`](https://github.com/mhulse/mhulse.github.io/wiki/
 ```bash
 $ brew install git
 ```
-
-![command-line-tools](https://cloud.githubusercontent.com/assets/218624/6072901/1348e3da-ad5c-11e4-9827-f9ad5eddf512.png)
