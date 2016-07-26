@@ -52,6 +52,16 @@ At this point, now that xCode and Homebrew are installed, restart your machines 
 
 Run `$ brew doctor` again.
 
+## Bash completion
+
+```bash
+$ brew install bash-completion
+```
+
+## Upgrade Bash
+
+See: [Upgrade bash on OS X](https://github.com/mhulse/dotfizzles/wiki/Upgrade-bash-on-OS-X)
+
 ## Brew install Node (and npm)
 
 Get [Node](http://nodejs.org/):
@@ -167,12 +177,10 @@ Now you can [create a `pyvenv`](https://github.com/mhulse/mhulse.github.io/wiki/
 
 **See also:** [Django local dev](https://github.com/mhulse/mhulse.github.io/wiki/Django-local-dev)
 
-## GitHub for Mac
+## Git
 
-I like using the GitHub for Mac (or Windows) app to manage my local dev repos:
-
-[GitHub for Mac](https://mac.github.com/)
-
-When first starting the app, follow the on-screen instructions and install the command line tools:
+```bash
+$ brew install git
+```
 
 ![command-line-tools](https://cloud.githubusercontent.com/assets/218624/6072901/1348e3da-ad5c-11e4-9827-f9ad5eddf512.png)
