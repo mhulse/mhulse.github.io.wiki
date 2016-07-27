@@ -747,6 +747,8 @@ After:
 
 ![screenshot 2015-12-14 14 48 20](https://cloud.githubusercontent.com/assets/218624/11796603/d405a120-a271-11e5-9917-88895f6c5c43.png)
 
+Next, don’t forget to setup the PHP timezone and install Hosts.prefpane for Mac (see above).
+
 ### Linkages:
 
 * [Configuring VirtualHosts in XAMPP on Mac](http://answers.mak.ac.ug/kb-article/configuring-virtualhosts-xampp-mac)
