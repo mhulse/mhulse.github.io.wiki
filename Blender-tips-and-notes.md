@@ -294,6 +294,9 @@ In object mode, select an object and press <kbd>SHIFT</kbd> + <kbd>D</kbd>.
 
 * <kbd>S</kbd> for smooth
 * <kbd>F</kbd> for brush size
+* <kbd>CTRL</kbd> to switch between modes (add/subtract)
+
+A full list of sculpt [keyboard shortcuts can be found here](https://www.blender.org/manual/sculpt_paint/sculpting/introduction.html#keyboard-shortcuts).
 
 ## [Camera clip](http://blender.stackexchange.com/a/4947/15846)
 
