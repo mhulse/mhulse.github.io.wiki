@@ -193,6 +193,16 @@ This function will select mesh faces by number of sides. Use the Dynamic Spaceba
 
 * See also: [MeshLint: Like Spell-checking for your Meshes](https://github.com/rking/meshlint)
 
+## Blender grid size
+
+You can set Blender’s grid size to be `.5`, which will match Unity’s default unit size:
+
+![](https://cloud.githubusercontent.com/assets/218624/17273457/edd90ffe-5669-11e6-9730-f29d1d2aef8e.png)
+
+This is set via the properties panel (<kbd>N</kbd> key).
+
+**Tip:** Use <kbd>SHIFT</kbd> when dragging to snap at smaller increments.
+
 ## Quad view
 
 <kbd>CTRL</kbd> + <kbd>ALT</kbd> + <kbd>Q</kbd>
