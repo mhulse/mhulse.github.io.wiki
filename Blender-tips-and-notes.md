@@ -2,7 +2,7 @@ These tips are geared for users on a Mac laptop using a three mouse button mouse
 
 **See also:**
 
-* I’ve [posted some companion vids on Youtube](https://www.youtube.com/channel/UCFoE0SgDe0t82Ra2UAit57Q)
+* I’ve posted some [companion vids on Youtube](https://www.youtube.com/channel/UCFoE0SgDe0t82Ra2UAit57Q)
 * [[Blender: My 2016 addons, key binding mods and other user prefs]]
 * [[Blender and Unity tips and notes]]
 
