@@ -192,6 +192,10 @@ This function will select mesh faces by number of sides. Use the Dynamic Spaceba
 
 * See also: [MeshLint: Like Spell-checking for your Meshes](https://github.com/rking/meshlint)
 
+## Quad view
+
+<kbd>CTRL</kbd> + <kbd>ALT</kbd> + <kbd>Q</kbd>
+
 ## Walkthrough
 
 ![2016-06-21](https://cloud.githubusercontent.com/assets/218624/16253526/138e193e-37ec-11e6-80b7-f52179ace4be.png)
