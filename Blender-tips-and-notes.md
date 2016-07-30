@@ -342,6 +342,8 @@ Select object and press <kbd>M</kbd> to move it to a layer; click layer you want
 
 Use <kbd>SHIFT</kbd> + <kbd>numpad1-9</kbd> to select/view multiple layers at once.
 
+Hold <kbd>OPTION</kbd> + <kbd>numpad1-9</kbd> to position on second-level layers.
+
 ## Using Karabiner to make <kbd>FN</kbd> and number keys work
 
 If on Mac laptop, install [Karabiner](https://pqrs.org/osx/karabiner/) and enable this setting:
