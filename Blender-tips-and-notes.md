@@ -2,7 +2,10 @@ These tips are geared for users on a Mac laptop using a three mouse button mouse
 
 **NOTE:** I’ve [posted some companion vids on Youtube](https://www.youtube.com/channel/UCFoE0SgDe0t82Ra2UAit57Q).
 
-**See also:** [[Blender: My 2016 addons, key binding mods and other user prefs]]
+**See also:**
+
+* [[Blender: My 2016 addons, key binding mods and other user prefs]]
+* [[Blender and Unity tips and notes]]
 
 ---
 
@@ -16,7 +19,6 @@ These tips are geared for users on a Mac laptop using a three mouse button mouse
 	- [Summary](#summary)
 - [Cleaning up your mesh](#cleaning-up-your-mesh)
 - [Select Faces By Sides](#select-faces-by-sides)
-- [Blender and Unity 3D axis](#blender-and-unity-3d-axis)
 - [Walkthrough](#walkthrough)
 - [Spin, sweep or lathe](#spin-sweep-or-lathe)
 - [Separating](#separating)
@@ -190,20 +192,6 @@ This function will select mesh faces by number of sides. Use the Dynamic Spaceba
 ![](https://cloud.githubusercontent.com/assets/218624/17045712/d457f698-4f80-11e6-94a0-1da281c13fc2.png)
 
 * See also: [MeshLint: Like Spell-checking for your Meshes](https://github.com/rking/meshlint)
-
-## Blender and Unity 3D axis
-
-> Blender is Z up, Unity is Y up. This is the nature of the beast for ANY set of 3D programs, some choose Y,
-> some Z, some offer both as "options".
-> I believe it works like this, but I'm open to correction:  
-> Max is Z up.
-> Maya is Y up but you can switch it.
-> Blender is Z up.
-> Softimage is Y up.
-> C4D is Y up.
-> Lightwave is Y up.
-> Most CAD software is Z up.  
-> – [Z and Y Axis](http://forum.unity3d.com/threads/z-and-y-axis.97119/)
 
 ## Walkthrough
 
