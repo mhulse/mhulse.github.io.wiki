@@ -18,6 +18,7 @@ These tips are geared for users on a Mac laptop using a three mouse button mouse
 	- [Summary](#summary)
 - [Cleaning up your mesh](#cleaning-up-your-mesh)
 - [Select Faces By Sides](#select-faces-by-sides)
+- [Quad view](#quad-view)
 - [Walkthrough](#walkthrough)
 - [Spin, sweep or lathe](#spin-sweep-or-lathe)
 - [Separating](#separating)
