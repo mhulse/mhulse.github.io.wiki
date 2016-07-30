@@ -12,3 +12,10 @@
 > Most CAD software is Z up.
 
 > – [Z and Y Axis](http://forum.unity3d.com/threads/z-and-y-axis.97119/)
+
+## Blender vs Unity scale
+
+Blender’s default cube is 2x larger than Unity:
+
+![](https://cloud.githubusercontent.com/assets/218624/17272543/119f55cc-564e-11e6-9136-36cda7f1b9d0.png)
+
