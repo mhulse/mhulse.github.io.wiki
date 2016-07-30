@@ -10,6 +10,16 @@ Blender’s default cube is 2x larger than Unity:
 
 **Possible solutions:** Scale down the blender cube by `.5`. Or, change dimensions of the Blender cube to `1x1x1`.
 
+### Blender grid size
+
+You can set Blender’s grid size to be `.5`, which will match Unity’s default unit size:
+
+![](https://cloud.githubusercontent.com/assets/218624/17273457/edd90ffe-5669-11e6-9730-f29d1d2aef8e.png)
+
+This is set via the properties panel (<kbd>N</kbd> key).
+
+**Tip:** Use <kbd>SHIFT</kbd> when dragging to snap at smaller increments.
+
 ## Blender and Unity 3D axis
 
 > Blender is Z up, Unity is Y up. This is the nature of the beast for ANY set of 3D programs, some choose Y,
@@ -43,4 +53,6 @@ Knowing about this scale will help you to understand scale in Blender for things
 * **Window height:** `3` units
 * **Height from floor to roof:** `5` units
 * **Wall width:** `1` unit (should be as wide as character)
+
+It’s a good idea to work with whole numbers when dealing with the Blender to Unity conversion. For example, the distance the window sill is from floor is `1` unit; this make it easy to calculate the overall height of the window as it relates to the overall height of the building (from floor to ceiling).
 
