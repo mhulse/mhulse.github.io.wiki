@@ -21,7 +21,7 @@ These tips are geared for users on a Mac laptop using a three mouse button mouse
 - [Cleaning up your mesh](#cleaning-up-your-mesh)
 - [Blender grid size](#blender-grid-size)
 - [Quad view](#quad-view)
-- [Walkthrough](#walkthrough)
+- [#walkthrough/flythrough](##walkthroughflythrough)
 - [Spin, sweep or lathe](#spin-sweep-or-lathe)
 - [Separating](#separating)
 - [Start Blender app from command line](#start-blender-app-from-command-line)
