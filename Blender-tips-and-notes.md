@@ -207,7 +207,7 @@ This is set via the properties panel (<kbd>N</kbd> key).
 
 <kbd>CTRL</kbd> + <kbd>ALT</kbd> + <kbd>Q</kbd>
 
-## Walkthrough
+## Walkthrough/flythrough
 
 ![](https://cloud.githubusercontent.com/assets/218624/16253526/138e193e-37ec-11e6-80b7-f52179ace4be.png)
 
@@ -215,6 +215,8 @@ Activate using <kbd>SHIFT</kbd> + <kbd>F</kbd>
 
 > It is kinda convenient. You can view your model/scene while controlling your camera with a flight scheme or a fps type scheme. If you were doing a whole scene in blender, you could use this to walk around it
 it isn’t meant to be bullet proof (you go through walls) but it can give you an idea of what a human might see in the scene.
+
+Use <kbd>WSADQE</kbd> (or arrow keys) to navigate. Use <kbd>SHIFT</kbd> to speed up your movement.
 
 ## Spin, sweep or lathe
 
