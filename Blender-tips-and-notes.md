@@ -580,6 +580,10 @@ Click <kbd>C</kbd> and paint your selection; use the <kbd>MMB</kbd> to size the 
 
 Use <kbd>B</kbd> to select using a **rectangular marquee**.
 
+Use <kbd>CTRL</kbd> + <kbd>RMB</kbd> to select “Shortest Path”:
+
+![](https://cloud.githubusercontent.com/assets/218624/17279991/1ba4a70c-5739-11e6-9c99-8e714b797206.gif)
+
 ## De-selecting things
 
 Use the <kbd>A</kbd> key!
