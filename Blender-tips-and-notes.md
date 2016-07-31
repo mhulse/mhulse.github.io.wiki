@@ -467,11 +467,21 @@ Reset cursor to center use <kbd>SHIFT</kbd> + <kbd>C</kbd>.
 
 Enable:
 
-<img width="311" alt="screenshot 2016-06-23 19 53 52" src="https://cloud.githubusercontent.com/assets/218624/16326676/96b256bc-397d-11e6-8da7-0f1f5162242e.png">
+![](https://cloud.githubusercontent.com/assets/218624/16326676/96b256bc-397d-11e6-8da7-0f1f5162242e.png)
 
 <kbd>SHIFT</kbd> + <kbd>TAB</kbd> to turn on snapping. Change the “type of element to snap to” to <kbd>Increment</kbd> (<kbd>SHIFT</kbd> + <kbd>CTRL</kbd> + <kbd>TAB</kbd>).
 
 Video: [How to enable and snap to grid in Blender 3D](https://www.youtube.com/watch?v=AyfwXfnZnKk)
+
+New in Blender 2.7.6 is “Absolute Grid Alignment” option:
+
+![](https://cloud.githubusercontent.com/assets/218624/17275560/1b16042a-56c1-11e6-9de6-f4abe8d96a8f.png)
+
+This option makes it super easy to align mesh geometry to the grid:
+
+![](https://cloud.githubusercontent.com/assets/218624/17275545/d582f92c-56c0-11e6-9dd8-7f03e4a7ea05.gif)
+
+Video: [Blender 2.76 Absolute grid snapping](https://www.youtube.com/watch?v=TbjQY9-Iy1k)
 
 ## Snap
 
