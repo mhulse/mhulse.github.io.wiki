@@ -274,6 +274,10 @@ On a subdiv surface, select an edge loop and use <kbd>SHIFT</kbd> + <kbd>E</kbd>
 
 In object mode, select an object and press <kbd>SHIFT</kbd> + <kbd>D</kbd>.
 
+In edit mode, use the same keys; here’s an example of face duplication:
+
+![](https://cloud.githubusercontent.com/assets/218624/17282434/a2f35fb6-575a-11e6-9e9c-f202fa89718d.gif)
+
 ## Poke faces
 
 ![](https://cloud.githubusercontent.com/assets/218624/14764311/2c81ef7c-0968-11e6-8d14-70ca1efd3b30.gif)
