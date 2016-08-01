@@ -97,6 +97,7 @@ These tips are geared for users on a Mac laptop using a three mouse button mouse
 * Scroll the <kbd>MMB</kbd> to “Zoom”
 * <kbd>F6</kbd> for options and numeric control
 * <kbd>CTRL</kbd> + <kbd>F</kbd> for “Faces” menu
+* On my laptop, <kbd>FN</kbd> + <kbd>1-0</kbd> for view changes. Keypad <kbd>5</kbd> is ortho view. <kbd>7</kbd> is top-down. Use <kbd>CTRL</kbd> and <kbd>FN</kbd> to flip to the opposite side.
 * …
 
 ## General 3d mesh concepts
