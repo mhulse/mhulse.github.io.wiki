@@ -4,9 +4,9 @@
 
 ## Blender/Unity Asset Organization
 
-Save your .blend into Sources/ folder so you can quickly edit it from Unity (via double clicking). These files are not used for any other reason; they’re just there for quick access as you’re developing.
+Save your `.blend` into `Sources/` folder so you can quickly edit it from Unity (via double clicking). These files are not used for any other reason; they’re just there for quick access as you’re developing.
 
-Exporting (fbx) is better because the file size is a lot smaller. Put these in your Prefabs/ folder (you could also call this folder “Exports”).
+Exporting (`.fbx`) is better because the file size is a lot smaller. Put these in your `Prefabs/` folder (you could also call this folder “Exports”).
 
 Overall, your folder structure looks like:
 
