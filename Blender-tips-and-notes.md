@@ -200,6 +200,12 @@ Also, <kbd>Vertices</kbd> > <kbd>Remove Doubles</kbd>
 
 ![](https://cloud.githubusercontent.com/assets/218624/17352161/3578ff46-58e9-11e6-91dc-bc8364f2bd39.png)
 
+Fix normals by clicking <kbd>W</kbd> and choosing “Flip Normals”.
+
+There‘s also some good normals tools in the Mesh menu (not sure what the hotkey is):
+
+![](https://cloud.githubusercontent.com/assets/218624/17352311/7e3bdd1a-58ea-11e6-9a8e-5ab407f3f2cc.png)
+
 ## Blender grid size
 
 You can set Blender’s grid size to be `.5`, which will match Unity’s default unit size:
