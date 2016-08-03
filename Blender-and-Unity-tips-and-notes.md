@@ -75,3 +75,16 @@ Knowing about this scale will help you to understand scale in Blender for things
 
 It’s a good idea to work with whole numbers when dealing with the Blender to Unity conversion. For example, the distance the window sill is from floor is `1` unit; this make it easy to calculate the overall height of the window as it relates to the overall height of the building (from floor to ceiling).
 
+## Blender Mesh Colliders Prep
+
+Create simpler mesh collider geometry in Blender. For example, flat planes for stairs:
+
+![](https://cloud.githubusercontent.com/assets/218624/17351732/0320772a-58e6-11e6-8a5f-09ec50150aaf.png)
+
+… Make sure to separate this mesh from the main stair model.
+
+![](https://cloud.githubusercontent.com/assets/218624/17351731/030ad8ca-58e6-11e6-93ad-812de6bee326.png)
+
+In Unity, enable colliders for the mesh and then turn off the “Mesh Renderer" for the ramps.
+
+
