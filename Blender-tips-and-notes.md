@@ -194,6 +194,12 @@ Also, <kbd>Vertices</kbd> > <kbd>Remove Doubles</kbd>
 * [A Guide to Clean Geometry](https://github.com/travnick/CryBlend/wiki/A-Guide-to-Clean-Geometry)
 * [MeshLint: Like Spell-checking for your Meshes](https://github.com/rking/meshlint)
 
+## Backface Culling
+
+<kbd>N</kbd> key, under `Shading`. Enable this if you want to see faces that have their normals reversed; this will make those faces invisible and will make it more obvious as to problems you need to fix (i.e. reverse your normal(s)):
+
+![](https://cloud.githubusercontent.com/assets/218624/17352161/3578ff46-58e9-11e6-91dc-bc8364f2bd39.png)
+
 ## Blender grid size
 
 You can set Blender’s grid size to be `.5`, which will match Unity’s default unit size:
