@@ -194,6 +194,12 @@ Also, <kbd>Vertices</kbd> > <kbd>Remove Doubles</kbd>
 * [A Guide to Clean Geometry](https://github.com/travnick/CryBlend/wiki/A-Guide-to-Clean-Geometry)
 * [MeshLint: Like Spell-checking for your Meshes](https://github.com/rking/meshlint)
 
+## Vertex Groups
+
+Select your verts, and do this:
+
+![](https://cloud.githubusercontent.com/assets/218624/17388383/a3556f78-59b0-11e6-90cc-eb97e37e2660.gif)
+
 ## Backface Culling
 
 <kbd>N</kbd> key, under `Shading`. Enable this if you want to see faces that have their normals reversed; this will make those faces invisible and will make it more obvious as to problems you need to fix (i.e. reverse your normal(s)):
