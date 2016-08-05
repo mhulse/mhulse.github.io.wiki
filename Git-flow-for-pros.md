@@ -1,3 +1,12 @@
+## Pushed a bad commit to `master` and want to revert to previous commit
+
+```
+# Find last shared commit (e.g., if on master, go back to where branches converge):
+$ git reset --hard f209b0e
+$ git push -f
+# If on Bitbucket, you will see “Commit deleted …” in the “Recent Activity” feed.
+```
+
 ## Merge conflicts with `master` when on a feature branch
 
 If you see something like:
