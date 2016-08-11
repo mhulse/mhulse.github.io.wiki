@@ -87,4 +87,9 @@ Create simpler mesh collider geometry in Blender. For example, flat planes for s
 
 In Unity, enable colliders for the mesh and then turn off the “Mesh Renderer" for the ramps.
 
+## Colors
+
+If you name your materials the same, then Unity will use those shared names. This is optimal as that allows Unity to not have a bunch of materials. 
+
+Alternatively, separating meshes and adding color materials in Unity is another approach to an optimized Unity workflow.
 
