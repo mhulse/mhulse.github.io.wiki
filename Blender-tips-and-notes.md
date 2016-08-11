@@ -198,6 +198,10 @@ Also, <kbd>Vertices</kbd> > <kbd>Remove Doubles</kbd>
 
 <kbd>ALT</kbd> + <kbd>C</kbd> and choose `Mesh from Curve`.
 
+### Solidify a mesh from curve
+
+When creating a mesh from a curve, it becomes a 2-dimensional surface which is not desirable. To make this surface 3-dimensional, add a “solidify” modifier and choose a thickness.
+
 ## Vertex Groups
 
 Select your verts, and do this:
