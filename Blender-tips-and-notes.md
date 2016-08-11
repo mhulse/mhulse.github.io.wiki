@@ -609,6 +609,8 @@ Use <kbd>CTRL</kbd> + <kbd>RMB</kbd> to select “Shortest Path”:
 
 ![](https://cloud.githubusercontent.com/assets/218624/17279991/1ba4a70c-5739-11e6-9c99-8e714b797206.gif)
 
+Select all co-planar using <kbd>SHIFT</kbd> + <kbd>G</kbd>.
+
 ## De-selecting things
 
 Use the <kbd>A</kbd> key!
