@@ -194,6 +194,10 @@ Also, <kbd>Vertices</kbd> > <kbd>Remove Doubles</kbd>
 * [A Guide to Clean Geometry](https://github.com/travnick/CryBlend/wiki/A-Guide-to-Clean-Geometry)
 * [MeshLint: Like Spell-checking for your Meshes](https://github.com/rking/meshlint)
 
+## Curve into mesh
+
+<kbd>ALT</kbd> + <kbd>C</kbd> and choose `Mesh from Curve`.
+
 ## Vertex Groups
 
 Select your verts, and do this:
