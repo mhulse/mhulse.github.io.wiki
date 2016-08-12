@@ -194,6 +194,10 @@ Also, <kbd>Vertices</kbd> > <kbd>Remove Doubles</kbd>
 * [A Guide to Clean Geometry](https://github.com/travnick/CryBlend/wiki/A-Guide-to-Clean-Geometry)
 * [MeshLint: Like Spell-checking for your Meshes](https://github.com/rking/meshlint)
 
+## Mirror modifier settings:
+
+![](https://cloud.githubusercontent.com/assets/218624/17611083/ef05a8a4-5ff8-11e6-96ae-938bb04f822a.png)
+
 ## Curve into mesh
 
 <kbd>ALT</kbd> + <kbd>C</kbd> and choose `Mesh from Curve`.
