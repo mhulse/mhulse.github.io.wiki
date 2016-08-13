@@ -194,6 +194,12 @@ Also, <kbd>Vertices</kbd> > <kbd>Remove Doubles</kbd>
 * [A Guide to Clean Geometry](https://github.com/travnick/CryBlend/wiki/A-Guide-to-Clean-Geometry)
 * [MeshLint: Like Spell-checking for your Meshes](https://github.com/rking/meshlint)
 
+## Horizontally-scrollable tool menus
+
+They can be scrolled using mouse wheel when in focus:
+
+![](https://cloud.githubusercontent.com/assets/218624/17640741/9a94fa72-60bb-11e6-9f39-f591b4a96d6d.gif)
+
 ## Mirror modifier settings:
 
 ![](https://cloud.githubusercontent.com/assets/218624/17611083/ef05a8a4-5ff8-11e6-96ae-938bb04f822a.png)
