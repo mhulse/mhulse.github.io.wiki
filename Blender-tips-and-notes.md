@@ -194,6 +194,10 @@ Also, <kbd>Vertices</kbd> > <kbd>Remove Doubles</kbd>
 * [A Guide to Clean Geometry](https://github.com/travnick/CryBlend/wiki/A-Guide-to-Clean-Geometry)
 * [MeshLint: Like Spell-checking for your Meshes](https://github.com/rking/meshlint)
 
+## Isolate object/selection
+
+<kbd>NUMPAD</kbd> + <kbd>/</kbd>
+
 ## Horizontally-scrollable tool menus
 
 They can be scrolled using mouse wheel when in focus:
