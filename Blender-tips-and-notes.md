@@ -627,6 +627,10 @@ Press [<kbd>CTRL</kbd> + <kbd>TAB</kbd>](https://www.blender.org/manual/modeling
 
 **In Edit mode:**
 
+Limit to visible:
+
+![](https://cloud.githubusercontent.com/assets/218624/17647415/7ccc6ad2-61a3-11e6-8def-6c0ce8ea6ae5.gif)
+
 Hover over vertex, face or edge and click <kbd>L</kbd> key; this will select all connected meshes:
 
 ![](https://cloud.githubusercontent.com/assets/218624/17274394/db5bcb58-5693-11e6-9956-5fdcc56eaab9.gif)
