@@ -196,7 +196,17 @@ Also, <kbd>Vertices</kbd> > <kbd>Remove Doubles</kbd>
 
 ## Isolate object/selection
 
+**In object mode:**
+
 <kbd>NUMPAD</kbd> + <kbd>/</kbd>
+
+**In edit mode:**
+
+<kbd>CTRL</kbd> + <kbd>I</kbd> to inverse selection, and <kbd>H</kbd> to hide.
+
+![](https://cloud.githubusercontent.com/assets/218624/17646992/73b8730a-6194-11e6-8872-127e636ecbc4.gif)
+
+Use <kbd>ALT</kbd> + <kbd>H</kbd> to unhide.
 
 ## Horizontally-scrollable tool menus
 
