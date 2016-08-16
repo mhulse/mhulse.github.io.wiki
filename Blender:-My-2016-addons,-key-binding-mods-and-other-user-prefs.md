@@ -24,11 +24,13 @@
 * [Zero Brush](https://blendersensei.com/zero-brush-1-5-cycles-bake-painting-is-here/)
 * [Blender 3D AddOn: Hard Ops v007.9 by masterXeon1001](https://gumroad.com/l/hardops)
 
-## Keyboard mods
+## MacOS keyboard mods
 
-### Avoid RSI!!!!!
+**Avoid RSI!!!!!**
 
 In MacOS, map <kbd>CONTROL</kbd> key to <kbd>CAPS LOCK</kbd>; this will save your thumb from reaching under your palm for that damn Blender-useful key!
+
+## Blender keyboard mods
 
 ![](https://cloud.githubusercontent.com/assets/218624/17710136/d04ff044-63a0-11e6-83a2-12b4ddefd013.png)
 
