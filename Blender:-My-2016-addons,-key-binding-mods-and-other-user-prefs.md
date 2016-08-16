@@ -26,7 +26,11 @@
 
 ## Keyboard mods
 
+### Avoid RSI!!!!!
+
 In MacOS, map <kbd>CONTROL</kbd> key to <kbd>CAPS LOCK</kbd>; this will save your thumb from reaching under your palm for that damn Blender-useful key!
+
+![](https://cloud.githubusercontent.com/assets/218624/17710136/d04ff044-63a0-11e6-83a2-12b4ddefd013.png)
 
 First, make a new “Keyconfig Preset”:
 
