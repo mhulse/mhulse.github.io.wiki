@@ -200,6 +200,8 @@ Also, <kbd>Vertices</kbd> > <kbd>Remove Doubles</kbd>
 
 <kbd>NUMPAD</kbd> + <kbd>/</kbd>
 
+Use <kbd>SHIFT</kbd> to select multiple.
+
 **In edit mode:**
 
 <kbd>CTRL</kbd> + <kbd>I</kbd> to inverse selection, and <kbd>H</kbd> to hide.
