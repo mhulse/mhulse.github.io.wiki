@@ -194,6 +194,16 @@ Also, <kbd>Vertices</kbd> > <kbd>Remove Doubles</kbd>
 * [A Guide to Clean Geometry](https://github.com/travnick/CryBlend/wiki/A-Guide-to-Clean-Geometry)
 * [MeshLint: Like Spell-checking for your Meshes](https://github.com/rking/meshlint)
 
+## Blender 2.77: Create new vertex, edge or planar face
+
+Here’s an example in ortho side view:
+
+![](https://cloud.githubusercontent.com/assets/218624/17879614/27919cc0-68a8-11e6-91e7-83987f10107c.gif)
+
+In edit mode, and ortho side view, select top face, and <kbd>CTRL</kbd> plus <kbd>LMB</kbd> and trace around (in this case) the skull.
+
+* Video: https://youtu.be/hz82peXQXJA
+
 ## Duplicate and Mirror mesh
 
 [In edit mode, select all of your objects. Press PERIOD to bring up the Pivot pie menu and LEFT-select 3D cursor. Next, press SHIFT + S and choose "Cursor to Center". Press SHIFT + D to duplicate selection; RIGHT-click to snap duplicate back to initial origin. Press CTRL + M for mirror and press X to mirror on the X axis and press ENTER to commit the change. Finally, reset your Pivot point by pressing PERIOD and choosing "Median Point".](https://youtu.be/sOD87DmdFCY)
