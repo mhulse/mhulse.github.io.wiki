@@ -194,6 +194,10 @@ Also, <kbd>Vertices</kbd> > <kbd>Remove Doubles</kbd>
 * [A Guide to Clean Geometry](https://github.com/travnick/CryBlend/wiki/A-Guide-to-Clean-Geometry)
 * [MeshLint: Like Spell-checking for your Meshes](https://github.com/rking/meshlint)
 
+## Duplicate and Mirror mesh
+
+[In edit mode, select all of your objects. Press PERIOD to bring up the Pivot pie menu and LEFT-select 3D cursor. Next, press SHIFT + S and choose "Cursor to Center". Press SHIFT + D to duplicate selection; RIGHT-click to snap duplicate back to initial origin. Press CTRL + M for mirror and press X to mirror on the X axis and press ENTER to commit the change. Finally, reset your Pivot point by pressing PERIOD and choosing "Median Point".](https://youtu.be/sOD87DmdFCY)
+
 ## Isolate object/selection
 
 **In object mode:**
