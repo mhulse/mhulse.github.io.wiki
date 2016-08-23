@@ -24,6 +24,10 @@
 * [Zero Brush](https://blendersensei.com/zero-brush-1-5-cycles-bake-painting-is-here/)
 * [Blender 3D AddOn: Hard Ops v007.9 by masterXeon1001](https://gumroad.com/l/hardops)
 
+## Pie menu
+
+In Blender 2.72, and above, enable the pie menus in the user preferences. CTRL + ALT + U or File >> User Preferences then the Addons tab. Search for "pie", enable the add-on called "User Interface: Pie Menus Official" (more info: https://wiki.blender.org/index.php/Dev:Ref/Release_Notes/2.72/UI/Pie_Menus).
+
 ## MacOS keyboard mods
 
 **Avoid RSI!!!!!**
