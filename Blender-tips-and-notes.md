@@ -311,6 +311,12 @@ Rip verts using <kbd>ALT</kbd> + <kbd>D</kbd>:
 * Rip Fill = <kbd>ALT</kbd> + <kbd>V</kbd>
 * Split = <kbd>Y</kbd> (use <kbd>G</kbd> to make new vert visible)
 
+Another split:
+
+![](https://cloud.githubusercontent.com/assets/218624/17879994/07f26928-68ab-11e6-870a-1f17224346c7.gif)
+
+<kbd>V</kbd> key.
+
 ## Start Blender app from command line
 
 ```bash
