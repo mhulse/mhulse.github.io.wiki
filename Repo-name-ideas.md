@@ -54,3 +54,9 @@ Data:
 ### Misc.
 
 > Hundreds of thousands of XXX members have enjoyed long, fruitful, rewarding careers working safely in this industry. Tragically, some individuals have had their careers, and in some cases their lives, cut short by an accident resulting from a disregard for safety. Do not let your name be added to this list of unfortunate victims. WORK SAFE, WORK SMART and enjoy a very meaningful career as a proud member of the XXX family!
+
+### Seinfeld
+
+Episode 2:
+
+> If a patient gets difficult you quone him!
