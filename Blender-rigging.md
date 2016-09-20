@@ -8,7 +8,7 @@
 6. CTRL + A and reset Rotation and Scale
 7. 
 
-## Quick start by @patflannery
+## Quick start TL;DR by @patflannery
 
 1. Start with your model. Make sure they're standing on the origin, with their feet at `Z=0`, and facing `Z` forward.
 
