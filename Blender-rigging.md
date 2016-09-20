@@ -7,3 +7,17 @@
 5. CTRL + A and reset Location
 6. CTRL + A and reset Rotation and Scale
 7. 
+
+## Quick start by @patflannery
+
+1. Start with your model. Make sure they're standing on the origin, with their feet at `Z=0`, and facing `Z` forward.
+
+2. Start adding your bones - in **Object Mode** hit <kbd>SHIFT</kbd> + <kbd>A</kbd> then add a bone to begin.
+
+ ![](https://cloud.githubusercontent.com/assets/218624/18679300/e494e99a-7f13-11e6-822e-c6e92e2f796f.png)
+
+3. Once you get them all in you name them all. Then you go to your model and in **Edit Mode** select verts, add them to **Vertex Groups** (in right options panel). with the same group names as the bones they correlate to.
+
+4. Then you **Parent** the model to the armature by selecting the model in **Object Mode**, then <kbd>SHIFT</kbd> Selecting the armature. Next press <kbd>CTRL</kbd> + <kbd>P</kbd> to open the "Set Parent To" menu. Of the available options click "With Empty Groups" to parent.
+
+5. Now select the armature, then switch to <kbd>Pose Mode</kbd>, and rotate some of the bones to test the rig. It should move the verts that were selected in your vertex groups.
