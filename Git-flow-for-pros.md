@@ -1,6 +1,13 @@
+## Mirroring `master` to `gh-pages`:
+
+```bash
+git checkout -B gh-pages master # Check out to gh-pages, starting from master
+git checkout master # Move back to master
+```
+
 ## Pushed a bad commit to `master` and want to revert to previous commit
 
-```
+```bash
 # Find last shared commit (e.g., if on master, go back to where branches converge):
 $ git reset --hard f209b0e
 $ git push -f
