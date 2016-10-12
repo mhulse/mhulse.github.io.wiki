@@ -1,8 +1,8 @@
 ## Mirroring `master` to `gh-pages`:
 
 ```bash
-git checkout -B gh-pages master # Check out to gh-pages, starting from master
-git checkout master # Move back to master
+$ git checkout -B gh-pages master # Check out to gh-pages, starting from master
+$ git checkout master # Move back to master
 ```
 
 ## Pushed a bad commit to `master` and want to revert to previous commit
