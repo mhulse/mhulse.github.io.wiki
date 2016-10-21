@@ -26,7 +26,7 @@ Add this to `.bash_profile`:
 
 ```bash
 # Default pip
-alias pip=pip3.4
+alias pip=pip3
 ```
 
 Reload your changes:
@@ -50,13 +50,13 @@ In your `.bash_profile`, append this:
 ```bash
 # Default Python
 # http://docs.webfaction.com/software/python.html#creating-a-python-alias
-alias python=python3.4
+alias python=python3
 
 # Default pyvenv
-alias pyvenv=pyvenv-3.4
+alias pyvenv=pyvenv-3
 
 # Default pip
-alias pip=pip3.4
+alias pip=pip3
 ```
 
 … and then reload your profile:
