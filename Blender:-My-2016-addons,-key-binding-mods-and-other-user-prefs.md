@@ -24,6 +24,29 @@
 * [Zero Brush](https://blendersensei.com/zero-brush-1-5-cycles-bake-painting-is-here/)
 * [Blender 3D AddOn: Hard Ops v007.9 by masterXeon1001](https://gumroad.com/l/hardops)
 
+## Backup prefs
+
+First, quit Blender and copy your existing prefs to your Dropbox folder:
+
+```bash
+$ cp -R ~/Library/Application\ Support/Blender ~/Dropbox/blender
+```
+
+Next, replace your prefs with the copy:
+
+```bash
+$ rm -rf ~/Library/Application\ Support/Blender
+$ ln -s ~/Dropbox/blender ~/Library/Application\ Support/Blender
+```
+
+Next time you open Blender it’ll use the prefs located in your Dropbox.
+
+When a new version of blender comes around, just duplicate the previous version’s pref folder and re-name the copy to match the new version of blender:
+
+![screenshot 2016-04-13 21 20 20](https://cloud.githubusercontent.com/assets/218624/14517031/05e93a34-01be-11e6-8b7a-57091b2231c9.png)
+
+**Tip:** Lock the `startup.blend` file to avoid accidentally overwriting it.
+
 ## Pie menu
 
 In Blender 2.72, and above, enable the pie menus in the user preferences. CTRL + ALT + U or File >> User Preferences then the Addons tab. Search for "pie", enable the add-on called "User Interface: Pie Menus Official" (more info: https://wiki.blender.org/index.php/Dev:Ref/Release_Notes/2.72/UI/Pie_Menus).
