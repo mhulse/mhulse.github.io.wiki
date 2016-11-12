@@ -49,7 +49,6 @@ These tips are geared for users on a Mac laptop using a three mouse button mouse
 - [Bevel](#bevel)
 - [Screen capture](#screen-capture)
 - [Properties](#properties)
-- [Backup prefs](#backup-prefs)
 - [3D cursor](#3d-cursor)
 - [Snap to grid](#snap-to-grid)
 - [Snap](#snap)
@@ -514,29 +513,6 @@ Click the red `X` to stop recording.
 ## Properties
 
 Click <kbd>N</kbd> key.
-
-## Backup prefs
-
-First, quit Blender and copy your existing prefs to your Dropbox folder:
-
-```bash
-$ cp -R ~/Library/Application\ Support/Blender ~/Dropbox/blender
-```
-
-Next, replace your prefs with the copy:
-
-```bash
-$ rm -rf ~/Library/Application\ Support/Blender
-$ ln -s ~/Dropbox/blender ~/Library/Application\ Support/Blender
-```
-
-Next time you open Blender it’ll use the prefs located in your Dropbox.
-
-When a new version of blender comes around, just duplicate the previous version’s pref folder and re-name the copy to match the new version of blender:
-
-![screenshot 2016-04-13 21 20 20](https://cloud.githubusercontent.com/assets/218624/14517031/05e93a34-01be-11e6-8b7a-57091b2231c9.png)
-
-**Tip:** Lock the `startup.blend` file to avoid accidentally overwriting it.
 
 ## 3D cursor
 
