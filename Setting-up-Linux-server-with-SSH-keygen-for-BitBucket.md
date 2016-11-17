@@ -8,7 +8,7 @@
 1. For comparison’s sake, list the contents of `.ssh` directory: `$ ls -a ~/.ssh`.
 1. Check to see if `ssh-agent` is running: `$ ps -e  | grep [s]sh-agent`.
 1. If not (above command returns nothing) then run: `ssh-agent /bin/bash`.
-1. Add newly-created key to the `ssh-agent`: `$ ssh-add ~/.ssh/id_rsa`.
+1. Add newly-created key to the `ssh-agent`: `$ ssh-add ~/.ssh/id_rsa` (note that you can remove **all** identities using `ssh-add -D` or **specific entries** using `ssh-add -d ~/.ssh/id_rsa`).
 1. View list of keys the `ssh-agent` is managing: `$ ssh-add -l`.
 1. Run `$ cat ~/.ssh/id_rsa.pub` and copy the output to your clipboard.
 
