@@ -47,33 +47,3 @@ Done!
 ### Links
 
 * [Set up SSH for Git and Mercurial on Mac OSX/Linux](https://confluence.atlassian.com/pages/viewpage.action?pageId=270827678)
-
-## Workflow notes
-
-### Pushing and pulling
-
-While not mandatory, it’s always best to think of version control as a one-way street. That is to say, make edits on your local machine, push to your DVCS server, and then pull to your dev/production machines.
-
-While you can edit the dev or production machine’s repository, and push those changes back to your DVCS server, it more likely you’ll run into conflicts based on the experience of your team (and the number of people working on the project).
-
-So, while it’s not breaking any rules, I always try to edit my project on my local development machine and go through the process of pushing to dev/production. It may take longer, but it will save you a bunch of potential headaches down the line.
-
-### Branches
-
-When making changes to your code, remember that it can’t hurt to create a `develop` (for example) branch. This would allow you to make changes without wiping the `master` branch. When you are ready, you can merge `develop` into `master`; this workflow is useful in that you are not disturbing a working `master` branch during your development process and it makes it easier to fix things if you need to revert.
-
-Some workflows consider the `master` branch to be the release branch. From there, you work on development/feature branches and can merge when tests on development branches pass and the master code reviewer has approved the new changes.
-
-For smaller projects, depending on the needs of the project, I typically just work on my main branch.
-
-For large open source projects, branches are used to apply patches; it’s considered bad form to apply your patch to the designated `master`.
-
-Merging and switching branches can be done easily via GitHub for Mac (my preference).
-
-Creating and changing a branch via the command line:
-
-```bash
-$ git checkout -b iss53
-```
-
-More [info here](http://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging).
