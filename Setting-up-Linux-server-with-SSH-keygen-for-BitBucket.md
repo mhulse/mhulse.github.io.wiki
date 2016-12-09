@@ -40,9 +40,9 @@ Done!
 
 1. SSH to your server.
 1. Navigate to your repo: `$ cd target-folder-name/`.
-1. Run `$ git remote update && git status`.
+1. Run ~~`$ git remote update && git status`~~ `$ git fetch`.
 1. If there are changes to pull, then run `$ git pull`.
-1. Optionally re-run `$ git remote update && git status` to see if everything is clean.
+1. Optionally re-run ~~`$ git remote update && git status`~~ `$ git fetch && git pull` to see if everything is clean.
 
 ### Links
 
