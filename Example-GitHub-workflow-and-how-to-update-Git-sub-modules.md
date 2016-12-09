@@ -143,7 +143,10 @@ Merging and switching branches can be done easily via GitHub for Mac (my prefere
 Creating and changing a branch via the command line:
 
 ```bash
-$ git checkout -b iss53
+# Create a new branch:
+$ git checkout -b new-branch-name
+# Checking out a new branch:
+$ git checkout new-branch-name
 ```
 
 More [info here](http://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging).
