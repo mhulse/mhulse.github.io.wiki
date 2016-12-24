@@ -375,3 +375,58 @@ Image Size                      : 2100x1500
 Megapixels                      : 3.1
 Thumbnail Image                 : (Binary data 920 bytes, use -b option to extract)
 ```
+
+Another tool, mdls:
+
+```bash
+$ mdls test.jpg
+_kMDItemOwnerUserID            = 501
+kMDItemBitsPerSample           = 32
+kMDItemColorSpace              = "RGB"
+kMDItemContentCreationDate     = 2016-12-24 20:07:49 +0000
+kMDItemContentModificationDate = 2016-12-24 20:07:49 +0000
+kMDItemContentType             = "public.jpeg"
+kMDItemContentTypeTree         = (
+    "public.jpeg",
+    "public.item",
+    "public.data",
+    "public.image",
+    "public.jpeg",
+    "public.content"
+)
+kMDItemCreator                 = "Adobe Photoshop CC 2017 (Macintosh)"
+kMDItemDateAdded               = 2016-12-24 20:07:52 +0000
+kMDItemDisplayName             = "test.jpg"
+kMDItemFinderComment           = "Hello world!"
+kMDItemFSContentChangeDate     = 2016-12-24 20:07:52 +0000
+kMDItemFSCreationDate          = 2016-12-24 20:07:52 +0000
+kMDItemFSCreatorCode           = "8BIM"
+kMDItemFSFinderFlags           = 0
+kMDItemFSHasCustomIcon         = (null)
+kMDItemFSInvisible             = 0
+kMDItemFSIsExtensionHidden     = 0
+kMDItemFSIsStationery          = (null)
+kMDItemFSLabel                 = 0
+kMDItemFSName                  = "test.jpg"
+kMDItemFSNodeCount             = (null)
+kMDItemFSOwnerGroupID          = 20
+kMDItemFSOwnerUserID           = 501
+kMDItemFSSize                  = 222341
+kMDItemFSTypeCode              = "JPEG"
+kMDItemHasAlphaChannel         = 0
+kMDItemKind                    = "JPEG image"
+kMDItemLastUsedDate            = 2016-12-24 20:24:09 +0000
+kMDItemLogicalSize             = 222341
+kMDItemOrientation             = 0
+kMDItemPhysicalSize            = 225280
+kMDItemPixelCount              = 3150000
+kMDItemPixelHeight             = 1500
+kMDItemPixelWidth              = 2100
+kMDItemProfileName             = "sRGB IEC61966-2.1"
+kMDItemResolutionHeightDPI     = 300
+kMDItemResolutionWidthDPI      = 300
+kMDItemUseCount                = 1
+kMDItemUsedDates               = (
+    "2016-12-24 08:00:00 +0000"
+)
+```
