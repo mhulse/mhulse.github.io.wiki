@@ -228,3 +228,118 @@ Short version to get properties:
 $ identify -ping test.jpg
 test.jpg JPEG 2100x1500 2100x1500+0+0 8-bit sRGB 222KB 0.000u 0:00.009
 ```
+
+Using Exiftool:
+
+```bash
+$ exiftool test.jpg
+ExifTool Version Number         : 10.36
+File Name                       : test.jpg
+Directory                       : .
+File Size                       : 217 kB
+File Modification Date/Time     : 2016:12:24 12:07:52-08:00
+File Access Date/Time           : 2016:12:24 12:34:29-08:00
+File Inode Change Date/Time     : 2016:12:24 12:08:13-08:00
+File Permissions                : rw-r--r--
+File Type                       : JPEG
+File Type Extension             : jpg
+MIME Type                       : image/jpeg
+Exif Byte Order                 : Big-endian (Motorola, MM)
+Orientation                     : Horizontal (normal)
+X Resolution                    : 300
+Y Resolution                    : 300
+Resolution Unit                 : inches
+Software                        : Adobe Photoshop CC 2017 (Macintosh)
+Modify Date                     : 2016:12:24 12:07:49
+Color Space                     : sRGB
+Exif Image Width                : 2100
+Exif Image Height               : 1500
+Compression                     : JPEG (old-style)
+Thumbnail Offset                : 322
+Thumbnail Length                : 920
+IPTC Digest                     : 00000000000000000000000000000000
+Displayed Units X               : inches
+Displayed Units Y               : inches
+Print Style                     : Centered
+Print Position                  : 0 0
+Print Scale                     : 1
+Global Angle                    : 90
+Global Altitude                 : 30
+URL List                        :
+Slices Group Name               : test
+Num Slices                      : 1
+Pixel Aspect Ratio              : 1
+Photoshop Thumbnail             : (Binary data 920 bytes, use -b option to extract)
+Has Real Merged Data            : Yes
+Writer Name                     : Adobe Photoshop
+Reader Name                     : Adobe Photoshop CC 2017
+Photoshop Quality               : 12
+Photoshop Format                : Standard
+Progressive Scans               : 3 Scans
+XMP Toolkit                     : Adobe XMP Core 5.6-c138 79.159824, 2016/09/14-01:09:01
+Creator Tool                    : Adobe Photoshop CC 2017 (Macintosh)
+Create Date                     : 2016:12:24 12:07:49-08:00
+Metadata Date                   : 2016:12:24 12:07:49-08:00
+Format                          : image/jpeg
+Instance ID                     : xmp.iid:421642fc-b721-4e31-b57f-74ac6f0c4a8e
+Document ID                     : xmp.did:421642fc-b721-4e31-b57f-74ac6f0c4a8e
+Original Document ID            : xmp.did:421642fc-b721-4e31-b57f-74ac6f0c4a8e
+Color Mode                      : RGB
+ICC Profile Name                : sRGB IEC61966-2.1
+History Action                  : created
+History Instance ID             : xmp.iid:421642fc-b721-4e31-b57f-74ac6f0c4a8e
+History When                    : 2016:12:24 12:07:49-08:00
+History Software Agent          : Adobe Photoshop CC 2017 (Macintosh)
+Profile CMM Type                : Lino
+Profile Version                 : 2.1.0
+Profile Class                   : Display Device Profile
+Color Space Data                : RGB
+Profile Connection Space        : XYZ
+Profile Date Time               : 1998:02:09 06:49:00
+Profile File Signature          : acsp
+Primary Platform                : Microsoft Corporation
+CMM Flags                       : Not Embedded, Independent
+Device Manufacturer             : IEC
+Device Model                    : sRGB
+Device Attributes               : Reflective, Glossy, Positive, Color
+Rendering Intent                : Media-Relative Colorimetric
+Connection Space Illuminant     : 0.9642 1 0.82491
+Profile Creator                 : HP
+Profile ID                      : 0
+Profile Copyright               : Copyright (c) 1998 Hewlett-Packard Company
+Profile Description             : sRGB IEC61966-2.1
+Media White Point               : 0.95045 1 1.08905
+Media Black Point               : 0 0 0
+Red Matrix Column               : 0.43607 0.22249 0.01392
+Green Matrix Column             : 0.38515 0.71687 0.09708
+Blue Matrix Column              : 0.14307 0.06061 0.7141
+Device Mfg Desc                 : IEC http://www.iec.ch
+Device Model Desc               : IEC 61966-2.1 Default RGB colour space - sRGB
+Viewing Cond Desc               : Reference Viewing Condition in IEC61966-2.1
+Viewing Cond Illuminant         : 19.6445 20.3718 16.8089
+Viewing Cond Surround           : 3.92889 4.07439 3.36179
+Viewing Cond Illuminant Type    : D50
+Luminance                       : 76.03647 80 87.12462
+Measurement Observer            : CIE 1931
+Measurement Backing             : 0 0 0
+Measurement Geometry            : Unknown
+Measurement Flare               : 0.999%
+Measurement Illuminant          : D65
+Technology                      : Cathode Ray Tube Display
+Red Tone Reproduction Curve     : (Binary data 2060 bytes, use -b option to extract)
+Green Tone Reproduction Curve   : (Binary data 2060 bytes, use -b option to extract)
+Blue Tone Reproduction Curve    : (Binary data 2060 bytes, use -b option to extract)
+DCT Encode Version              : 100
+APP14 Flags 0                   : [14]
+APP14 Flags 1                   : (none)
+Color Transform                 : YCbCr
+Image Width                     : 2100
+Image Height                    : 1500
+Encoding Process                : Baseline DCT, Huffman coding
+Bits Per Sample                 : 8
+Color Components                : 3
+Y Cb Cr Sub Sampling            : YCbCr4:4:4 (1 1)
+Image Size                      : 2100x1500
+Megapixels                      : 3.1
+Thumbnail Image                 : (Binary data 920 bytes, use -b option to extract)
+```
