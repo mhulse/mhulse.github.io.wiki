@@ -430,3 +430,9 @@ kMDItemUsedDates               = (
     "2016-12-24 08:00:00 +0000"
 )
 ```
+
+Just get the "Comments" section:
+
+```bash
+$ mdls -raw -name kMDItemFinderComment test.jpg
+```
