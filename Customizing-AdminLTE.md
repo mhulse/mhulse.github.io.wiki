@@ -65,8 +65,15 @@ module.exports = function(grunt) {
 			}
 		},
 		watch: {
-			files: ['build/less/*.less', 'build/less/skins/*.less', 'dist/js/app.js'],
-			tasks: ['less', 'uglify']
+			files: [
+				'build/less/*.less',
+				'build/less/skins/*.less',
+				'dist/js/app.js'
+			],
+			tasks: [
+				'less',
+				'uglify'
+			]
 		},
 		less: {
 			development: {
@@ -147,9 +154,14 @@ module.exports = function(grunt) {
 		},
 		bootlint: {
 			options: {
-				relaxerror: ['W005']
+				relaxerror: [
+					'W005'
+				]
 			},
-			files: ['pages/**/*.html', '*.html']
+			files: [
+				'pages/**/*.html',
+				'*.html'
+			]
 		}
 	});
 	grunt.loadNpmTasks('grunt-bootlint');
