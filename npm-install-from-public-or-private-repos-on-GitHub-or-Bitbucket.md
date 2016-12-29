@@ -1,4 +1,4 @@
-```
+```bash
 # Get the latest from GitHub, public repo:
 $ npm install username/my-new-project --save-dev
 # Bitbucket, private repo:
