@@ -1,5 +1,3 @@
-# Customizing [AdminLTE](https://github.com/almasaeed2010/AdminLTE)
-
 Download latest release from the [AdminLTE GitHub releases](https://github.com/almasaeed2010/AdminLTE/releases) page.
 
 Move those files into your project’s repo (e.g. `myproject`).
