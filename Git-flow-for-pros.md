@@ -359,3 +359,55 @@ $ git diff master
 # Diff between branch A and branch B (even if on branch C):
 $ git diff branch-A branch-B
 ```
+
+---
+
+Cheat sheet for print:
+
+![rebase](https://cloud.githubusercontent.com/assets/218624/21830102/678d05a6-d74f-11e6-9ec0-57cb395ceabb.png)
+
+```bash
+# Adding features to a feature branch and rebasing
+$ git add -a
+$ git commit -m 'Commit message (issue number)' # Adds all tracked files to staging area and commits.
+# OR:
+# $ git commit -a # Commits all local changes in tracked files + editor.
+# Vim: Type i for insert mode.
+# First line should be title of commit …
+# If using issue tracking system, like JIRA,
+# put the issue number in parenthesis at the end.
+# Additional lines should be a log of the work
+# completed (with \n\n separators).
+esc
+:wq
+$ git push # Optional.
+# OR, if pushing for first time:
+# $ git push --set-upstream origin feature-branch
+$ git checkout master
+$ git fetch && git pull
+$ git checkout feature-branch
+# Only do if multiple commits in history:
+$ git rebase -i master
+# Vim step 1:
+cw and hit s (squash) or f (fixup) or p (pick) to keep intact or r (reword)
+Note: keep first line as pick, and squash the rest.
+esc
+:wq (write and quit)
+# Vim step 2:
+dd  (remove entire line)
+a   (append text after the cursor)
+A   (append text at the end of the line)
+i   (insert text before the cursor)
+I   (insert text before the first non-blank in the line)
+gI  (insert text in column 1)
+o   (begin a new line below the cursor and insert text)
+O   (begin a new line above the cursor and insert text)
+esc
+:wq (write and quit)
+$ git log --oneline
+$ git push -f origin feature-branch
+# Never do a --force on master!
+$ git checkout master
+$ git fetch && git pull
+$ git status
+```
