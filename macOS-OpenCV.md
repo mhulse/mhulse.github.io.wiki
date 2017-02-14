@@ -9,4 +9,7 @@ $ brew tap homebrew/science
 
 # Installing OpenCV 3 with Python 3 bindings via Homebrew:
 $ brew install opencv3 --with-contrib --with-python3 --HEAD
+
+# Tell Homebrew’s Python 2.7 install to look for additional packages in /usr/local/opt/opencv3/lib/python2.7/site-packages
+$ echo /usr/local/opt/opencv3/lib/python2.7/site-packages >> /usr/local/lib/python2.7/site-packages/opencv3.pth
 ```
