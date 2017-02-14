@@ -53,3 +53,5 @@ readline: ~/.inputrc: line 48: -o: unknown variable name
 '3.2.0-dev'
 >>> 
 ```
+
+Read the article above to set virtual environments.
