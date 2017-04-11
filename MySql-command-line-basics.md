@@ -1,8 +1,8 @@
 Dumb and load sql:
 
 ```bash
-$ mysqldump -u root health_connect_alpha > micky_dump.sql
-$ mysql -u root < file.sql
+$ mysqldump -u root db_name > dump.sql
+$ mysql -u root < dump.sql
 ```
 
 Enter into mysql prompt using (in this case, `root` is the user):
