@@ -1,7 +1,7 @@
 ## Delete branches locally other than master
 
 ```bash
-git branch | grep -v "master" | xargs git branch -D
+$ git branch | grep -v "master" | xargs git branch -D
 ```
 
 ## Syncing a fork
