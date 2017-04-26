@@ -1,3 +1,0 @@
-## [[XAMPP: Mac]]
-
-## [[XAMPP: Windows]]
