@@ -10,6 +10,11 @@ Install (make sure to match your PHP version):
 
 ```bash
 $ brew install memcached php71-memcache
+# After some installation boilerplate …
+To have launchd start memcached now and restart at login:
+  brew services start memcached
+Or, if you don't want/need a background service you can just run:
+  /usr/local/opt/memcached/bin/memcached
 ```
 
 Start `memcached` daemon with 24MB on port 11211 (default):
