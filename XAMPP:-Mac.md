@@ -9,8 +9,7 @@ $ brew search memcached
 Install (make sure to match your PHP version):
 
 ```bash
-$ brew install memcached
-$ brew install php71-memcache
+$ brew install memcached php71-memcache
 ```
 
 Start `memcached` daemon with 24MB on port 11211 (default):
