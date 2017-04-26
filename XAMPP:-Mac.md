@@ -9,7 +9,7 @@ $ brew search memcached
 Install (make sure to match your PHP version):
 
 ```bash
-$ brew install memcached homebrew/php/php71-memcached
+$ brew install memcached
 # After some installation boilerplate …
 To have launchd start memcached now and restart at login:
   brew services start memcached
