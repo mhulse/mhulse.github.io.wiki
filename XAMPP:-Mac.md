@@ -1,7 +1,22 @@
-## Installing memcached for XAMPP/Mac:
+## Installing `memcached` for XAMPP/Mac using Homebrew:
+
+List all of the available packages:
 
 ```bash
-$ sudo /Applications/XAMPP/xamppfiles/bin/pecl install memcache
+$ brew search memcached
+```
+
+Install (make sure to match your PHP version):
+
+```bash
+$ brew install memcached
+$ brew install php71-memcache
+```
+
+Start `memcached` daemon with 24MB on port 11211 (default):
+
+```bash
+$ memcached -d -m 24 -p 11211
 ```
 
 … and then add this to your `php.ini`:
@@ -10,7 +25,12 @@ $ sudo /Applications/XAMPP/xamppfiles/bin/pecl install memcache
 extension="memcache.so"
 ```
 
-Then restart XAMPP.
+Then restart XAMPP and verify:
+
+```bash
+$ php -i | grep memcached
+# should show memcached version, etc.
+```
 
 ---
 
