@@ -1,3 +1,19 @@
+## Installing memcached for XAMPP/Mac:
+
+```bash
+$ sudo /Applications/XAMPP/xamppfiles/bin/pecl install memcache
+```
+
+… and then add this to your `php.ini`:
+
+```apache
+extension="memcache.so"
+```
+
+Then restart XAMPP.
+
+---
+
 I needed a simple way to test some demo pages, so I installed XAMPP:
 
 > [XAMPP is an easy to install Apache distribution containing MySQL, PHP and Perl. XAMPP is really very easy to install and to use - just download, extract and start.](http://www.apachefriends.org/en/xampp.html)
