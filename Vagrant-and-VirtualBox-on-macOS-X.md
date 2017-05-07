@@ -19,21 +19,10 @@ Somewhere on you machine, create a directory for you Vagrant projects. I put min
 Navigate to your new Vagrant project folder and run (**see caveats section below.**):
 
 ```bash
-$ vagrant init debian/contrib-jessie64
+$ vagrant init ubuntu/trusty64
 ```
-
-I’m using the contrib version as it [supports syncing of files out-of-the-box](https://github.com/mitchellh/vagrant/issues/7157#issuecomment-198804896).
 
 **Note:** The best place to find more boxes is [HashiCorp’s Atlas box catalog](https://atlas.hashicorp.com/boxes/search).
-
-Edit your `Vagrantfile` and add this right under the port forwarding section:
-
-```rb
-  # Port forwarding for your web server:
-  config.vm.network :forwarded_port, host: 80, guest: 80
-  # … and mysql (if you use a local db):
-  config.vm.network :forwarded_port, host: 3306, guest: 3306
-```
 
 Next, run:
 
@@ -89,14 +78,25 @@ Vagrant allows us to install dependencies, a.k.a. “[Automatic Provisioning](ht
 First, here’s what your `Vagrantfile` should look like:
 
 ```rb
-Vagrant.configure("2") do |config|
+# -*- mode: ruby -*-
+# vi: set ft=ruby :
 
-  config.vm.box = "debian/contrib-jessie64"
+# https://github.com/spiritix/vagrant-php7
+VAGRANTFILE_API_VERSION = "2"
 
-  # Port forwarding for your web server:
-  config.vm.network :forwarded_port, host: 80, guest: 80
-  # … and mysql (if you use a local db):
-  config.vm.network :forwarded_port, host: 3306, guest: 3306
+Vagrant.configure(VAGRANTFILE_API_VERSION) do |config|
+
+  config.vm.box = "ubuntu/trusty64"
+
+  # Network configuration:
+  config.vm.network "private_network", ip: "192.168.100.100"
+
+  config.vm.synced_folder ".", "/vagrant",
+    create: true,
+    id: "vagrant-root",
+    owner: "vagrant",
+    group: "www-data",
+    mount_options: ["dmode=775,fmode=664"]
 
   # Run this shell script when setting up the machine:
   config.vm.provision :shell, path: "bootstrap.sh"
@@ -110,8 +110,8 @@ Create a file called `bootstrap.sh` next to your `Vagrantfile` and add these con
 #!/usr/bin/env bash
 
 DOCUMENT_ROOT="public_html/"
-SERVER_NAME="dev.local"
-
+SERVER_NAME="cth.local"
+DATABASE_NAME="cth"
 
 #-----------------------------------------------------------------------
 
@@ -138,9 +138,19 @@ Message "STARTING BOOTSTRAP!"
 
 Update
 
+Message "MYSQL PREPARATION"
+
+sudo debconf-set-selections <<< "mysql-server mysql-server/root_password password root"
+sudo debconf-set-selections <<< "mysql-server mysql-server/root_password_again password root"
+
 Message "INSTALLING TOOLS AND HELPERS"
 
-sudo apt-get install -y --force-yes software-properties-common
+sudo apt-get install -y --force-yes \
+  software-properties-common \
+  vim \
+  htop \
+  curl \
+  git
 
 Message "INSTALLING PERSONAL PACKAGE ARCHIVES (PPAs)"
 
@@ -152,6 +162,8 @@ Message "INSTALLING PACKAGES"
 
 sudo apt-get install -y --force-yes \
   apache2 \
+  mysql-server-5.6 \
+  git-core \
   libapache2-mod-php7.1 \
   php7.1 \
   php7.1-bcmath \
@@ -216,6 +228,17 @@ Message "INSTALLING COMPOSER"
 curl -s https://getcomposer.org/installer | php
 sudo mv composer.phar /usr/local/bin/composer
 sudo chmod +x /usr/local/bin/composer
+
+Message "INSTALLING PHPMYADMIN"
+
+wget -k https://files.phpmyadmin.net/phpMyAdmin/4.0.10.11/phpMyAdmin-4.0.10.11-english.tar.gz
+sudo tar -xzvf phpMyAdmin-4.0.10.11-english.tar.gz -C /var/www/
+sudo rm phpMyAdmin-4.0.10.11-english.tar.gz
+sudo mv /var/www/phpMyAdmin-4.0.10.11-english/ /var/www/phpmyadmin
+
+Message "SETTING UP DATABASE"
+mysql -uroot -proot -e "GRANT ALL PRIVILEGES ON *.* TO 'root'@'%' IDENTIFIED BY 'root' WITH GRANT OPTION; FLUSH PRIVILEGES;"
+mysql -uroot -proot -e "CREATE DATABASE ${DATABASE_NAME}";
 
 Message "BOOTSTRAP FINISHED!"
 ```
