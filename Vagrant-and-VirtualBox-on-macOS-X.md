@@ -2,6 +2,12 @@
 
 First, [Install Vagrant](https://www.vagrantup.com) and [VirtualBox](https://www.virtualbox.org/wiki/Downloads).
 
+Use the links above to install manually, **or**:
+
+```bash
+$ brew cask install virtualbox vagrant vagrant-manager
+```
+
 Somewhere on you machine, create a directory for you Vagrant projects. I put mine here:
 
 ```bash
