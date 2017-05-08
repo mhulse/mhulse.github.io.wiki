@@ -1,3 +1,14 @@
+## Update a local branch that has been force pushed
+
+```bash
+$ git co feature-branch
+$ git fetch
+$ git reset origin/feature-branch --hard
+# or --soft to keep local tracked changes.
+```
+
+See: [git pull after forced update](http://stackoverflow.com/a/9813888)
+
 ## Delete branches locally other than master
 
 ```bash
