@@ -16,7 +16,7 @@ You can connect to a specific database like so:
 $ psql -d postgres
 ```
 
-PostgresSQL version:
+PostgreSQL version:
 
 ```psql
 # SELECT version();
