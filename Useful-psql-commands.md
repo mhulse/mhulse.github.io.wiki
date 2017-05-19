@@ -58,7 +58,19 @@ List schema tables:
 # \dt+
 ```
 
-list all schemas with:
+Show the types along with their schema:
+
+```psql
+# \dT+
+```
+
+See all the types in schema `foo`:
+
+```psql
+# \dT+ foo.*
+```
+
+List all schemas with:
 
 ```psql
 # \dn
