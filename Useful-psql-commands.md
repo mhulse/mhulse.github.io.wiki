@@ -16,6 +16,12 @@ You can connect to a specific database like so:
 $ psql -d postgres
 ```
 
+PostgresSQL version:
+
+```psql
+# SELECT version();
+```
+
 You can view your databases using:
 
 ```psql
