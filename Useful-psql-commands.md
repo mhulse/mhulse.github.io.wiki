@@ -73,7 +73,7 @@ Show all columns for a given table including type information, references and ke
 List users:
 
 ```psql
-# \dt
+# \du
 ```
 
 If you’re all done, you can exit using:
