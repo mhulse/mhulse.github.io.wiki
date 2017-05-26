@@ -15,11 +15,11 @@
 Reversing the above process is easy:
 
 ```bash
-$ rm ~/.ssh/id_rsa*
 # Remove a specific identity:
 $ ssh-add -d ~/.ssh/id_rsa
 # Remove all identities:
 $ ssh-add -D
+$ rm ~/.ssh/id_rsa*
 ```
 
 ## Add key to BitBucket
