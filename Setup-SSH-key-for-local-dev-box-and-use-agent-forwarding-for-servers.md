@@ -7,7 +7,7 @@ $ ls -al ~/.ssh
 
 **Options:**
 
-1. If you don't have an existing public and private key pair, or don't wish to use any that are available to connect to BitBucket, then [generate a new SSH key]().
+1. If you don't have an existing public and private key pair, or don't wish to use any that are available to connect to BitBucket, then [generate a new SSH key](#generate-a-new-ssh-key-and-adding-it-to-the-ssh-agent).
 1. If you see an existing public and private key pair listed (for example `id_rsa.pub` and `id_rsa`) that you would like to use to connect to BitBucket, you can [add your SSH key to the ssh-agent]().
 
 ## Generate a new SSH key and adding it to the `ssh-agent`
