@@ -156,14 +156,14 @@ I consider this to be the best middle-ground option because:
     alias tomcat=catalina
     ```
 
+    Use the above alias to run any other Tomcat `catalina` commands.
+
 1. Reload your profile: `$ source ~/.bash_profile`.
 1. Symlink your JSP app:
 
     ```bash
     $ ln -s ~/github/organization-or-team/repo-name/ /Applications/tomcat/webapps/repo-name/
     ```
-
-    Use the above alias to run any other Tomcat `catalina` commands.
 
     Tomcat `7.x`: **If you have any issues with getting symlinked apps to work**, navigate to `/Applications/apache-tomcat-7.0.78/webapps/` and create a directory named `META-INF` and create a file, within this directory, named `context.xml`; copy/paste the following into this file: 
 
