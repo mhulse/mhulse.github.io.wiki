@@ -165,6 +165,18 @@ I consider this to be the best middle-ground option because:
 
     Use the above alias to run any other Tomcat `catalina` commands.
 
+1. Tomcat `7.x`:
+
+    In order for the symlink to work, you’ll want to navigate to `/Applications/apache-tomcat-7.0.78/webapps/` and create a directory named `META-INF` and create a file, within this directory, named `context.xml`; copy/paste the following into this file: 
+
+    ```xml
+    <?xml version="1.0" encoding="UTF-8"?>
+    <Context path="/myapp" allowLinking="true">
+    </Context>
+    ```
+
+    You may need to restart Tomcat.
+
 1. Add this to `/Applications/apache-tomcat-7.0.78/conf/tomcat-users.xml`, right before the closing `</tomcat-users>`:
 
     ```xml
@@ -184,18 +196,6 @@ I consider this to be the best middle-ground option because:
     ```
 
 1. Visit <http://localhost:8080/app-name> and your app should load; you may need to include a `WEB-INF/` or `META-INF/` depending on your JSP/JAVA application needs.
-
-1. Tomcat `7.x`:
-
-    In order for the symlink to work, you’ll want to navigate to `/Applications/apache-tomcat-7.0.78/webapps/` and create a directory named `META-INF` and create a file, within this directory, named `context.xml`; copy/paste the following into this file: 
-
-    ```xml
-    <?xml version="1.0" encoding="UTF-8"?>
-    <Context path="/myapp" allowLinking="true">
-    </Context>
-    ```
-
-    You may need to restart Tomcat.
 
 Check the `RUNNING.txt` file at the root of the Tomcat install for more useful information.
 
