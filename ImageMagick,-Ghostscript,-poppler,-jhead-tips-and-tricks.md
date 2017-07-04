@@ -4,7 +4,7 @@ Get info about a PDF:
 
 ```bash
 $ brew install poppler
-$ pdfimages -list butterflies-book-3.cover.pdf
+$ pdfimages -list foo.pdf
 page   num  type   width height color comp bpc  enc interp  object ID x-ppi y-ppi size ratio
 --------------------------------------------------------------------------------------------
    1     0 image    2432  2592  cmyk    4   8  jpeg   no        15  0   297   297 3493K  14%
