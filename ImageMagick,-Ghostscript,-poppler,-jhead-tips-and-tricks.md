@@ -440,6 +440,6 @@ $ mdls -raw -name kMDItemFinderComment test.jpg
 Scale a PDF using [pdfScale](https://github.com/tavinus/pdfScale):
 
 ```bash
-# CreateSpace A5, including trim:
+# LuLu A5, including trim:
 pdfscale -v -v -r 'custom in 5.955 8.515' -f disable -s 1.1 foo.pdf
 ```
