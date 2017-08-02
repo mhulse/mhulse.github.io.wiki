@@ -41,6 +41,14 @@ Dynamic includes (execution time):
 <c:import url="http://www.example.com/foo/bar.html" />
 ```
 
+Passing params to `jsp:include`:
+
+```jsp
+<jsp:include page="includes/top.jsp">
+	<jsp:param name="title" value="Detective Activity" />
+</jsp:include>
+```
+
 ### Links
 
 * [Stack Overflow: EL Wiki Page](http://stackoverflow.com/tags/el/info)
