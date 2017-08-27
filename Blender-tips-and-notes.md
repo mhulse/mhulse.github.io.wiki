@@ -494,6 +494,8 @@ Use <kbd>CTRL</kbd> + <kbd>.</kbd> and <kbd>OPTION</kbd> + <kbd>.</kbd> to toggl
 
 <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>B</kbd> to bevel individual points.
 
+To avoid geometry overlap, you can toggle the “clamp” setting using the C key.
+
 ## Screen capture
 
 Install “[Screencast Key Status Tool](https://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/3D_interaction/Screencast_Key_Status_Tool)”.
