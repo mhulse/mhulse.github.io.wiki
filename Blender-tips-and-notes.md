@@ -578,6 +578,10 @@ In Edit mode, press <kbd>SHIFT</kbd> + <kbd>W</kbd>:
 
 This tool rotates a line of selected elements forming an arc between the mouse-cursor and the 3D-cursor.
 
+It can be pretty tricky and will be dependent on the initial position of your mouse pointer and your 3D cursor:
+
+![download](https://user-images.githubusercontent.com/218624/29754061-ef17175e-8b32-11e7-9e35-581894aad34b.gif)
+
 ## Array modifier
 
 Apply `Array` modifier to object. In Object mode, `Apply` the modifier. Back in Edit mode, hit <kbd>W</kbd> and <kbd>R</kbd> to remove doubles:
