@@ -4,6 +4,35 @@
 
 ## Blender/Unity Asset Organization
 
+### Optimal directory structure
+
+```text
+•
+├── Gizmos
+├── Main
+│   ├── Animations
+│   ├── Audio
+│   ├── GUI
+│   ├── Materials
+│   ├── Models
+│   ├── Plugins
+│   ├── Prefabs
+│   ├── Resources
+│   ├── Scripts
+│   ├── Shaders
+│   ├── Terrain
+│   ├── Textures
+│   └── Utilities
+├── Sandbox
+├── Scenes
+├── Standard Assets
+└── StreamingAssets
+```
+
+- [Is there a way to import a package to a specific folder?](https://forum.unity3d.com/threads/is-there-a-way-to-import-a-package-to-a-specific-folder.173393/#post-3057765)
+
+### Other ways of doing it
+
 Save your `.blend` into `Sources/` folder so you can quickly edit it from Unity (via double clicking). These files are not used for any other reason; they’re just there for quick access as you’re developing.
 
 Exporting (`.fbx`) is better because the file size is a lot smaller. Put these in your `Prefabs/` folder (you could also call this folder “Exports”).
