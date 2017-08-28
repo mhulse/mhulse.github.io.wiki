@@ -41,6 +41,10 @@ This is set via the properties panel (<kbd>N</kbd> key).
 
 ## Blender and Unity 3D axis
 
+Unity is Z-forward & Y-up. This is useful to know when exporting FBX from Blender:
+
+![](https://user-images.githubusercontent.com/218624/29757371-401bf20a-8b60-11e7-9eae-1cb642944b6c.png)
+
 > Blender is Z up, Unity is Y up. This is the nature of the beast for ANY set of 3D programs, some choose Y,
 > some Z, some offer both as "options".
 
