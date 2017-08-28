@@ -667,6 +667,11 @@ Hold down the <kbd>FN</kbd> key and:
 1. Click <kbd>/</kbd> to focus on selected object (does not matter what part is selected). Repeat this step to switch between “local” and “scene” views (in edit mode, the object will be the only thing visible when toggling between <kbd>/</kbd>)
 1. Click <kbd>.</kbd> to focus on selected part of object.
 
+Note that the above may or may not work depending on if you are using a laptop and/or have a system keyboard application helping out (i.e. [Karabiner](https://pqrs.org/osx/karabiner/)). An alternative to keyboard shortcuts is to use the <kbd>Q</kbd> key:
+
+![](https://user-images.githubusercontent.com/218624/29761660-1e6e2ece-8b7f-11e7-9269-186691e165f2.gif)
+
+
 ## Mesh Select Mode
 
 <kbd>CTRL</kbd> + <kbd>TAB</kbd>
