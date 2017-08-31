@@ -99,6 +99,8 @@ Knowing about this scale will help you to understand scale in Blender for things
 
 ## General rule of thumb measurements
 
+![](https://user-images.githubusercontent.com/218624/29905812-b7325be2-8dc5-11e7-96a4-89f7bcf27076.png)
+
 * **Door length:** `2.5` units
 * **Door height:** `3` units
 * **Window length:** `5` units
