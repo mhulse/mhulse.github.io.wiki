@@ -617,6 +617,10 @@ Click and hold <kbd>MMB</kbd>, and move mouse. Use <kbd>SHIFT</kbd> to pan aroun
 
 ## Selecting things
 
+Select co-planer using <kbd>CTRL</kbd> + <kbd>OPTION</kbd> + <kbd>SHIFT</kbd> + <kbd>F</kbd>:
+
+![recording-102-encoded](https://user-images.githubusercontent.com/218624/29957678-9a8a199c-8ea3-11e7-8ecb-a81d9607d041.gif)
+
 **In Object mode:**
 
 Use <kbd>RMB</kbd> for selection. Hold down <kbd>SHIFT</kbd> to select multiple.
