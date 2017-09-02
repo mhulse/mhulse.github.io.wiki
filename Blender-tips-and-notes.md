@@ -568,6 +568,8 @@ The options are displayed above. Note that dissolve can combine/merge faces into
 1. Hit <kbd>SHIFT</kbd> + <kbd>G</kbd> and choose `Amount of Connecting Edges`.
 1. Deselect any vertices that have been selected but that you don’t want to delete (in this case, the corners) and click the <kbd>X</kbd> key and choose `Dissolve Vertices`
 
+**See companion video:** [Blender 2.78: Low poly ngon modeling/cleanup ... Terrain example](https://www.youtube.com/watch?v=RZzvLDHuTr8) 
+
 ## Bending
 
 Documentation: [Docs » Modeling » Meshes » Editing » Deforming » Bend](https://www.blender.org/manual/modeling/meshes/editing/deforming/bend.html)
