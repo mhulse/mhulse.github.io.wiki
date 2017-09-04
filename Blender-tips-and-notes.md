@@ -645,6 +645,8 @@ Hover over vertex, face or edge and click <kbd>L</kbd> key; this will select all
 
 ![](https://cloud.githubusercontent.com/assets/218624/17274394/db5bcb58-5693-11e6-9956-5fdcc56eaab9.gif)
 
+Pressing <kbd>CTRL</kbd> + <kbd>L</kbd> will select all geometry connected to any selected element(s).
+
 Use <kbd>SHIFT</kbd> + <kbd>L</kbd> to deselect all connected meshes.
 
 Click <kbd>C</kbd> and paint your selection; use the <kbd>MMB</kbd> to size the brush. Click <kbd>RMB</kbd> to exit.
