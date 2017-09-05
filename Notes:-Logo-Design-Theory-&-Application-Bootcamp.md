@@ -1,10 +1,16 @@
-### Conceptual simplicty
+## About
+
+Notes from [udemy](https://www.udemy.com/) video: [Logo Design Theory & Application Bootcamp](https://www.udemy.com/logo-design-theory-application-bootcamp)
+
+## Rule of thumbs for logo creation
+
+### Conceptual simplicity
 
 One idea and make it sweet.
 
 ### Great typography
 
-Readablility. Scale, size, interest. Strike balance.
+Readability. Scale, size, interest. Strike balance.
 
 ### Well crafted
 
@@ -42,7 +48,7 @@ If the client provides any reference material, you can put this in a directory n
 
 ## Look at competitor’s logos in this industry space
 
-A few goals of “comptetitive analysis”:
+A few goals of “competitive analysis”:
 
 - See what others are doing
 - Find territory to avoid
@@ -102,7 +108,7 @@ Keep thing conceptual. **AVOID LITERAL!**
 
 Don’t “explain” a logo **in the logo**.
 
-Keep your sketches simple and conceptual; the goal of the sketch pahse is to eliminate icons and shapes that just don’t work. It should be fluid, messy set of drawings to help you get into the right territory. 
+Keep your sketches simple and conceptual; the goal of the sketch phase is to eliminate icons and shapes that just don’t work. It should be fluid, messy set of drawings to help you get into the right territory. 
 
 Let it flow. Be prolific. The more sketches you can generate the better.
 
