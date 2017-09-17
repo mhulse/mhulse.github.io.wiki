@@ -193,6 +193,10 @@ Also, <kbd>Vertices</kbd> > <kbd>Remove Doubles</kbd>
 * [A Guide to Clean Geometry](https://github.com/travnick/CryBlend/wiki/A-Guide-to-Clean-Geometry)
 * [MeshLint: Like Spell-checking for your Meshes](https://github.com/rking/meshlint)
 
+## Shear
+
+<kbd>SHIFT</kbd> + <kbd>CTRL</kbd> + <kbd>OPTION</kbd> + <kbd>S</kbd>
+
 ## Blender 2.77: Create new vertex, edge or planar face
 
 Here’s an example in ortho side view:
