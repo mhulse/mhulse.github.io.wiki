@@ -193,10 +193,6 @@ Also, <kbd>Vertices</kbd> > <kbd>Remove Doubles</kbd>
 * [A Guide to Clean Geometry](https://github.com/travnick/CryBlend/wiki/A-Guide-to-Clean-Geometry)
 * [MeshLint: Like Spell-checking for your Meshes](https://github.com/rking/meshlint)
 
-## Shear
-
-<kbd>SHIFT</kbd> + <kbd>CTRL</kbd> + <kbd>OPTION</kbd> + <kbd>S</kbd>
-
 ## Blender 2.77: Create new vertex, edge or planar face
 
 Here’s an example in ortho side view:
@@ -475,6 +471,14 @@ Click the <kbd>W</kbd> and choose “Subdivide” (keypad <kbd>1</kbd> or <kbd>2
 Documentation: [Docs » Modeling » Meshes » Editing » Vertex Tools](https://www.blender.org/manual/modeling/meshes/editing/vertices.html?highlight=vertex%20slide)
 
 > Select the point and press <kbd>Shift</kbd> + <kbd>V</kbd> or <kbd>GG</kbd>. Alternatively you can go through the menus by selecting Mesh -> Vertices -> Slide. Then move it to the desired point on the line with the mouse and click to set it. Hold <kbd>Alt</kbd> to slide it past the end of the edge.
+
+## Shear edge(s)
+
+![](https://user-images.githubusercontent.com/218624/30526591-d17592c0-9bd1-11e7-960c-42fd451c41c5.gif)
+
+<kbd>SHIFT</kbd> + <kbd>CTRL</kbd> + <kbd>OPTION</kbd> + <kbd>S</kbd>
+
+Companion video: [Blender 2.78: Shear edges and slide along edge(s)](https://www.youtube.com/watch?v=B1P2KrFInvU)
 
 ## Cut or Join
 
