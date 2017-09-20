@@ -625,6 +625,8 @@ Use <kbd>fn</kbd> + <kbd>1</kbd> through <kbd>0</kbd> on a laptop and number pad
 
 Click and hold <kbd>MMB</kbd>, and move mouse. Use <kbd>SHIFT</kbd> to pan around.
 
+Ctrl+Alt+MMB, or Shift+Ctrl+MMB or Shift+Alt+MMB to rotate around the various axes.
+
 ## Selecting things
 
 Select co-planer using <kbd>CTRL</kbd> + <kbd>OPTION</kbd> + <kbd>SHIFT</kbd> + <kbd>F</kbd>:
