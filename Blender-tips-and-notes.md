@@ -548,6 +548,12 @@ This option makes it super easy to align mesh geometry to the grid:
 
 Video: [Blender 2.76 Absolute grid snapping](https://www.youtube.com/watch?v=TbjQY9-Iy1k)
 
+Note that you have to use the X/Y/Z handles to achieve absolute grid snapping:
+
+![](https://user-images.githubusercontent.com/218624/30788472-8ea712c2-a151-11e7-8d97-f318f121d312.gif)
+
+… As of Blender 2.78, “Edge Slide” does not currently snap the absolute grid!
+
 ## Snap
 
 <kbd>SHIFT</kbd> + <kbd>S</kbd>
