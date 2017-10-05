@@ -568,6 +568,10 @@ With this option on:
 
 > Now every time you load Blender, you can hold down <kbd>CTRL</kbd> when performing a transformation to snap your selection to the nearest vertex. –[Blender Default Settings – 2014](http://blairwillems.com/2014/02/blender-defaults-2014/)
 
+## Move object(s) origin to cursor
+
+<kbd>SHIFT</kbd> + <kbd>S</kbd> and choose `Selection to cursor`.
+
 ## Delete/dissolve
 
 Hit the <kbd>X</kbd> key.
