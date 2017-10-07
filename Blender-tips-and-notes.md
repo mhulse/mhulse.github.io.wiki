@@ -8,86 +8,6 @@ These tips are geared for users on a Mac laptop using a three mouse button mouse
 
 ---
 
-<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:0 orderedList:0 -->
-
-- [Blender Quick Start](#blender-quick-start)
-- [General 3d mesh concepts](#general-3d-mesh-concepts)
-	- [Ngons vs. Tris vs. Quads](#ngons-vs-tris-vs-quads)
-		- [Example mesh](#example-mesh)
-	- [Planar, non-planar, coplanar faces/polygons](#planar-non-planar-coplanar-facespolygons)
-	- [Concave and convex faces/polygons](#concave-and-convex-facespolygons)
-	- [Non-manifold geometry](#non-manifold-geometry)
-	- [Summary](#summary)
-- [Cleaning up your mesh](#cleaning-up-your-mesh)
-- [Blender grid size](#blender-grid-size)
-- [Quad view](#quad-view)
-- [Walkthrough/flythrough](#walkthroughflythrough)
-- [Spin, sweep or lathe](#spin-sweep-or-lathe)
-- [Separating](#separating)
-- [Start Blender app from command line](#start-blender-app-from-command-line)
-- [Apply transformation](#apply-transformation)
-- [Flatten edges](#flatten-edges)
-- [Weighted edge creases](#weighted-edge-creases)
-- [Duplicate](#duplicate)
-- [Poke faces](#poke-faces)
-- [Auto merge verts](#auto-merge-verts)
-- [Grease pencil](#grease-pencil)
-- [Sculpting](#sculpting)
-- [Camera clip](#camera-clip)
-- [Edge slide](#edge-slide)
-- [Toggle sidebars](#toggle-sidebars)
-- [Fill a hole](#fill-a-hole)
-- [Make face circular](#make-face-circular)
-- [Layers](#layers)
-- [Using Karabiner to make FN and number keys work](#using-karabiner-to-make-fn-and-number-keys-work)
-- [Proportional Editing](#proportional-editing)
-- [Subdivide](#subdivide)
-- [Triangulate](#triangulate)
-- [Vert slide along edge](#vert-slide-along-edge)
-- [Cut or Join](#cut-or-join)
-- [Individual origins as center](#individual-origins-as-center)
-- [Bevel](#bevel)
-- [Screen capture](#screen-capture)
-- [Properties](#properties)
-- [3D cursor](#3d-cursor)
-- [Snap to grid](#snap-to-grid)
-- [Snap](#snap)
-- [Delete/dissolve](#deletedissolve)
-	- [Dissolve unused verts](#dissolve-unused-verts)
-- [Bending](#bending)
-- [Array modifier](#array-modifier)
-- [Create new objects, quickly](#create-new-objects-quickly)
-- [Contextual menus](#contextual-menus)
-- [View modes](#view-modes)
-- [Views](#views)
-- [Moving around](#moving-around)
-- [Selecting things](#selecting-things)
-- [De-selecting things](#de-selecting-things)
-- [Deleting or hiding things](#deleting-or-hiding-things)
-- [Focus selection](#focus-selection)
-- [Mesh Select Mode](#mesh-select-mode)
-- [Grow selection](#grow-selection)
-- [Edge and face loop select](#edge-and-face-loop-select)
-- [Separate the selection into a new object](#separate-the-selection-into-a-new-object)
-- [Selection mode](#selection-mode)
-- [Select similar](#select-similar)
-- [Select Faces By Sides](#select-faces-by-sides)
-- [Object or edit modes](#object-or-edit-modes)
-- [Extrude, inset, rotate, scale and move](#extrude-inset-rotate-scale-and-move)
-- [Merge faces](#merge-faces)
-- [Loop cut](#loop-cut)
-- [Center pivot to newly joined object](#center-pivot-to-newly-joined-object)
-- [Point of origin](#point-of-origin)
-- [Groups, parents and joins](#groups-parents-and-joins)
-- [Boolean](#boolean)
-- [Copy/paste](#copypaste)
-- [Plugin installation](#plugin-installation)
-- [Export SVG from Illy to Blender](#export-svg-from-illy-to-blender)
-
-<!-- /TOC -->
-
----
-
 ## Blender Quick Start
 
 * Toggle sidebars using <kbd>T</kbd>, <kbd>N</kbd> and <kbd>SHIFT</kbd> + <kbd>SPACE</kbd>
@@ -457,6 +377,8 @@ Click <kbd>G</kbd> to begin editing; use the <kbd>MMB</kbd> scroll to scale the 
 > Note that using “Enable” has the opposite effect of “Connected”.
 
 Click <kbd>O</kbd> again to exit Proportional Editing mode.
+
+Use <kbd>ALT</kbd> + <kbd>O</kbd> to use proportional editing in “connected” mode. You can use <kbd>SHIFT</kbd> + <kbd>O</kbd> to cycle through the different mode types.
 
 ## Subdivide
 
