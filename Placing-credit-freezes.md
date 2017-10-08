@@ -34,6 +34,6 @@ Unfortunately, I kept getting:
 
 Call instead: 1 (888) 397-3742
 
-At the prompts: 2, 2, 2, 2, 1, ssn#, mmddyyy, addy, payment/credit card info.
+Go through the prompts … You’ll need your ssn#, mmddyyy, addy, payment/credit card info.
 
 Phone call ends with "we have placed a freeze; you will receive mail with PIN number to un-freeze. Goodbye".
