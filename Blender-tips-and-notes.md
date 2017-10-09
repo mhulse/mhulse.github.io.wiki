@@ -609,6 +609,7 @@ Use the <kbd>A</kbd> key!
 
 * In Object mode Select the object you want to delete and press <kbd>X</kbd> or <kbd>FN</kbd> + <kbd>DELETE</kbd>, then press <kbd>RETURN</kbd> to confirm.
 * Press <kbd>H</kbd> to hide an object and <kbd>ALT</kbd> + <kbd>H</kbd> to unhide.
+* Press <kbd>SHIFT</kbd> + <kbd>H</kbd> to hide all but selected.
 
 ## Focus selection
 
