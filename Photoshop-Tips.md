@@ -1,0 +1,1 @@
+CTRL+ALT+Shift+E. It will now flatten the image and paste the result on a new layer.
