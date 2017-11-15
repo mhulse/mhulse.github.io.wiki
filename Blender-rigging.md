@@ -14,7 +14,7 @@
 
 2. Start adding your bones - in **Object Mode** hit <kbd>SHIFT</kbd> + <kbd>A</kbd> then add a bone to begin.
 
- ![](https://cloud.githubusercontent.com/assets/218624/18679300/e494e99a-7f13-11e6-822e-c6e92e2f796f.png)
+    ![](https://cloud.githubusercontent.com/assets/218624/18679300/e494e99a-7f13-11e6-822e-c6e92e2f796f.png)
 
 3. Once you get them all in you name them all. Then you go to your model and in **Edit Mode** select verts, add them to **Vertex Groups** (in right options panel). with the same group names as the bones they correlate to.
 
