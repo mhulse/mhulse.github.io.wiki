@@ -1,4 +1,4 @@
-## Prepping model
+## Prepping mesh for rig
 
 1. Remove doubles
 2. Put on floor
@@ -21,3 +21,7 @@
 4. Then you **Parent** the model to the armature by selecting the model in **Object Mode**, then <kbd>SHIFT</kbd> Selecting the armature. Next press <kbd>CTRL</kbd> + <kbd>P</kbd> to open the "Set Parent To" menu. Of the available options click "With Empty Groups" to parent.
 
 5. Now select the armature, then switch to <kbd>Pose Mode</kbd>, and rotate some of the bones to test the rig. It should move the verts that were selected in your vertex groups.
+
+## Links
+
+* [Armatures & Mesh Rigging A Character In Blender](https://www.katsbits.com/tutorials/blender/character-6-armature-rigging.php)
