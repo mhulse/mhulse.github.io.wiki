@@ -1,12 +1,8 @@
-These tips are geared for users on a Mac laptop using a three mouse button mouse.
+## Shade smooth, bevel and split
 
-**See also:**
+… makes for a nice looking mesh:
 
-* I’ve posted some [companion vids on Youtube](https://www.youtube.com/channel/UCFoE0SgDe0t82Ra2UAit57Q)
-* [[Blender: My 2016 addons, key binding mods and other user prefs]]
-* [[Blender and Unity tips and notes]]
-
----
+![](https://user-images.githubusercontent.com/218624/33346553-fe8b4132-d444-11e7-93d7-bd98992700e3.png)
 
 ## Blender 2.77: Create new vertex, edge or planar face
 
@@ -21,12 +17,6 @@ In edit mode, and ortho side view, select top face, and <kbd>CTRL</kbd> plus <kb
 ## Duplicate and Mirror mesh
 
 [In edit mode, select all of your objects. Press PERIOD to bring up the Pivot pie menu and LEFT-select 3D cursor. Next, press SHIFT + S and choose "Cursor to Center". Press SHIFT + D to duplicate selection; RIGHT-click to snap duplicate back to initial origin. Press CTRL + M for mirror and press X to mirror on the X axis and press ENTER to commit the change. Finally, reset your Pivot point by pressing PERIOD and choosing "Median Point".](https://youtu.be/sOD87DmdFCY)
-
-## Shade smooth, bevel and split
-
-… makes for a nice looking mesh:
-
-![](https://user-images.githubusercontent.com/218624/33346553-fe8b4132-d444-11e7-93d7-bd98992700e3.png)
 
 ## Repeat last command
 
