@@ -55,6 +55,16 @@ $ ssh-add -D
 $ rm ~/.ssh/id_rsa*
 ```
 
+## Copy SSH key
+
+Copy your key to your clipboard:
+
+```bash
+$ cat ~/.ssh/id_rsa.pub | pbcopy
+```
+
+Or, if you don’t have `pbcopy`, just cat the file and copy the output manually.
+
 ## Setting up SSH agent forwarding
 
 Confirm that your own SSH key is set up and working:
