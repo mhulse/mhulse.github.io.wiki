@@ -684,6 +684,10 @@ Do <kbd>CTRL</kbd> + <kbd>A</kbd> > “Apply Rotation” before using the script
 
 ![](https://cloud.githubusercontent.com/assets/218624/11139038/15235d84-897f-11e5-980c-531622a25a90.png)
 
+If there are multiple paths in your SVG, then select the all, and press <kbd>CTRL</kbd> + <kbd>J</kbd>.
+
+Next, click <kbd>ALT</kbd> + <kbd>C</kbd> and choose “Mesh from Curve/Meta/Surf/Text”.
+
 ## Maths in Blender fields
 
 ![](https://user-images.githubusercontent.com/218624/27930901-1aaa3464-624d-11e7-859d-c302b791f8a0.png)
