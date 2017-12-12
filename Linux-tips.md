@@ -24,4 +24,16 @@ $ groups <username>
 $ groups
 # Add user to existing group:
 $ sudo usermod -a -G <existing-group> <user>
+# Change a user’s primary group:
+$ usermod -g groupname username
+# View the numerical IDs associated with each group:
+$ id
+# View the numerical IDs associated with each group:
+$ id exampleusername
+# Create a New User and Assign a Group in One Command:
+$ useradd -G examplegroup exampleusername
+# Add a User to Multiple Groups:
+$ usermod -a -G group1,group2,group3 exampleusername
+# View All Groups on the System
+$ getent group
 ```
