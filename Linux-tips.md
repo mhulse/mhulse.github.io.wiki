@@ -13,3 +13,15 @@ Changing password for user myuser.
 New password: xxxx
 Retype new password: xxxx
 ```
+
+Groups:
+
+```bash
+# Create new group:
+$ sudo groupadd mynewgroup
+$ groups <username>
+# No username will default to your user:
+$ groups
+# Add user to existing group:
+$ sudo usermod -a -G <existing-group> <user>
+```
