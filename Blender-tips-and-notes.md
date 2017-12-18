@@ -48,14 +48,6 @@ They can be scrolled using mouse wheel when in focus:
 
 ![](https://cloud.githubusercontent.com/assets/218624/17611083/ef05a8a4-5ff8-11e6-96ae-938bb04f822a.png)
 
-## Curve into mesh
-
-<kbd>ALT</kbd> + <kbd>C</kbd> and choose `Mesh from Curve`.
-
-### Solidify a mesh from curve
-
-When creating a mesh from a curve, it becomes a 2-dimensional surface which is not desirable. To make this surface 3-dimensional, add a “solidify” modifier and choose a thickness.
-
 ## Vertex Groups
 
 Select your verts, and do this:
@@ -687,6 +679,16 @@ Do <kbd>CTRL</kbd> + <kbd>A</kbd> > “Apply Rotation” before using the script
 If there are multiple paths in your SVG, then select the all, and press <kbd>CTRL</kbd> + <kbd>J</kbd>.
 
 Next, click <kbd>ALT</kbd> + <kbd>C</kbd> and choose “Mesh from Curve/Meta/Surf/Text”.
+
+Alternatively, you may want to import SVG, select curve, convert it to `3D` in the properties panel. From there, convert curve to mesh using `Curve into mesh` technique.
+
+## Curve into mesh
+
+<kbd>ALT</kbd> + <kbd>C</kbd> and choose `Mesh from Curve`.
+
+### Solidify a mesh from curve
+
+When creating a mesh from a curve, it becomes a 2-dimensional surface which is not desirable. To make this surface 3-dimensional, add a “solidify” modifier and choose a thickness.
 
 ## Maths in Blender fields
 
