@@ -19,6 +19,7 @@ Groups:
 ```bash
 # Create new group:
 $ sudo groupadd mynewgroup
+# View groups for user:
 $ groups <username>
 # No username will default to your user:
 $ groups
