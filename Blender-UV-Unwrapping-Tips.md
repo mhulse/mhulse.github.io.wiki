@@ -5,4 +5,7 @@
 1. Choose any image for this texture
 1. Split your view by dragging on the grab handle in upper-right of viewport (right above the + symbol)
 1. Switch one window to “UV/Image Editor” (use bottom-left menu to the left of “View”)
-1. 
+
+## To be sorted:
+
+Press <kbd>U</kbd> to unwrap.
