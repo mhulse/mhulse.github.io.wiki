@@ -1,3 +1,11 @@
+## Searching through git revisions
+
+```bash
+$ git grep "\$userCoaches" $(git rev-list --all)
+```
+
+The quote = regex, so escaping the dolla dolla sign is needed.
+
 ## Update a local branch that has been force pushed
 
 ```bash
