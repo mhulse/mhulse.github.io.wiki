@@ -3,7 +3,7 @@
 Useful if you modify a file that you want to reset:
 
 ```bash
-git co master -- public_html/assets/plugins/bootstrap-3.3.7/css/bootstrap.min.css
+$ git co master -- public_html/assets/plugins/bootstrap-3.3.7/css/bootstrap.min.css
 ```
 
 ## Searching through git revisions
