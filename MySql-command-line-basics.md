@@ -7,6 +7,8 @@ $ mysqldump -u root db_name > dump.sql
 $ mysql -u root < dump.sql
 ```
 
+**Note:** `-p` = prompt for password (default, so this option may be omitted). For no prompt, you can include the password like using `-p<password>` (no space between the `-p` and `<`!) This also works: `--password=pass_val`.
+
 Enter into mysql prompt using (in this case, `root` is the user):
 
 ```bash
