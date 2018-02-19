@@ -1,7 +1,9 @@
-Dumb and load sql:
+Dump and load sql:
 
 ```bash
+# Dump:
 $ mysqldump -u root db_name > dump.sql
+# Load:
 $ mysql -u root < dump.sql
 ```
 
