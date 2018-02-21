@@ -43,4 +43,8 @@ Useful commands (enter into `$ mysql` command prompt):
 # Import SQL:
 > USE dbname;
 > SET autocommit=0; source dbname.sql; COMMIT;
+
+# List tables in database:
+> USE dbname;
+> SHOW TABLES;
 ```
