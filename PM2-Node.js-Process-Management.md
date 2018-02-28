@@ -27,6 +27,9 @@ $ pm2 resurrect
 # To view running apps (should be root user, but may be others):
 $ pm2 list
 
+# Remove app from PM2:
+$ pm2 delete site.com
+
 # To view app error logs:
 $ pm2 log --lines 500
 ```
