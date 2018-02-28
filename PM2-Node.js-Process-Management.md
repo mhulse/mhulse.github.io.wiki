@@ -19,7 +19,7 @@ $ pm2 start server.js --name site.com --watch
 $ pm2 save
 
 # If --watch is enabled, stopping it won’t stop watching! You must do:
-$ pm2 stop --watch 0
+$ pm2 stop site.com --watch 0
 
 # If you have saved your list of PM2 processes in the past, and they are not listed, you can re-initialize them:
 $ pm2 resurrect
