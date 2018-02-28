@@ -13,7 +13,7 @@ You can use PM2 to manage Node.js apps:
 # To start a node process using PM2, navigate to the app's server.js (or whatever file is the main server JS file):
 $ cd <this repo>/server/server.js
 # … and run:
-$ pm2 start server.js --name site.com
+$ pm2 start server.js --name site.com --watch
 
 # To save your list of running apps so they start when server gets restarted:
 $ pm2 save
