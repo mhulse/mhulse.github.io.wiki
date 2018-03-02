@@ -121,6 +121,8 @@ Now you can SSH into the desired server and your SSH key will allow you to pull/
 
 ## Example config
 
+**Note:** `UseKeychain` is for macOS.
+
 ```text
 Host *
   AddKeysToAgent yes
