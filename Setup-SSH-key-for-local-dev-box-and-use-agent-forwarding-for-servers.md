@@ -119,6 +119,21 @@ Now you can SSH into the desired server and your SSH key will allow you to pull/
 1. Switch to the account you want to manage and click `SSH keys`; add a new key which should be named to match the server name (e.g., `dev.foodomain.com`).
 1. Paste the key into the `Key` field and click `Add key`.
 
+## Example config
+
+```text
+Host *
+  AddKeysToAgent yes
+  UseKeychain yes
+  IdentityFile ~/.ssh/id_rsa
+
+Host 172.17.*
+  ForwardAgent yes
+
+Host 10.1.10.*
+  ForwardAgent yes
+```
+
 ## Troubleshooting
 
 - If you have ssh agent forwarding setup properly on you Mac, but it’s not working on the connected server, you may need to disconnect from the server, and then run `ssh-add -K` on your Mac. The next time you connect to the server, it should work.
