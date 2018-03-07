@@ -29,12 +29,17 @@ $ sudo usermod -a -G <existing-group> <user>
 $ usermod -g groupname username
 # View the numerical IDs associated with each group:
 $ id
+$ id -a # Same as above.
 # View the numerical IDs associated with each group:
 $ id exampleusername
 # Create a New User and Assign a Group in One Command:
 $ useradd -G examplegroup exampleusername
-# Add a User to Multiple Groups:
-$ usermod -a -G group1,group2,group3 exampleusername
+# Assign a primary group to a user:
+$ usermod -g primarygroupname username
+# Assign secondary groups to a user (`-a` keeps already existing secondary groups intact, otherwise they would be removed):
+$ usermod -a -G secondarygroupname username
+# Add a User to multiple secondary groups:
+$ usermod -a -G group1,group2,group3 username
 # View All Groups on the System
 $ getent group
 ```
