@@ -36,6 +36,8 @@ $ id exampleusername
 $ useradd -G examplegroup exampleusername
 # Assign a primary group to a user:
 $ usermod -g primarygroupname username
+# Show your user’s primary group:
+$ id -gn
 # Assign secondary groups to a user (`-a` keeps already existing secondary groups intact, otherwise they would be removed):
 $ usermod -a -G secondarygroupname username
 # Add a User to multiple secondary groups:
