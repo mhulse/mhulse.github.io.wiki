@@ -45,3 +45,5 @@ $ usermod -a -G group1,group2,group3 username
 # View All Groups on the System
 $ getent group
 ```
+
+**Remember:** if changing/adding groups for your user, you will need to log out and back in again.
