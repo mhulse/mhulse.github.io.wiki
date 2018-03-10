@@ -15,6 +15,9 @@ $ cd <this repo>/server/server.js
 # … and run:
 $ pm2 start server.js --name site.com --watch
 
+# Restart a node process by name:
+$ pm2 restart site.com
+
 # To save your list of running apps so they start when server gets restarted:
 $ pm2 save
 
