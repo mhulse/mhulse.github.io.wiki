@@ -192,6 +192,8 @@ Copy/pasted here for convenience:
 *.unity linguist-generated
 ```
 
+**Warning:** It is not recommended to use LFS to manage `.unity` scene files, otherwise you will be forced to have only one person working on a scene at all times
+
 ## Links
 
 - [Mastering Unity Project Folder Structure. Level 0 – Folders required for version control systems](http://developers.nravo.com/mastering-unity-project-folder-structure-level-0-vcs/)
