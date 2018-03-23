@@ -6,7 +6,7 @@ You’ll find that there are quite a lot of files and folders in a Unity project
 
 Use [GitHub’s Unity .gitignore template](https://github.com/github/gitignore/blob/master/Unity.gitignore).
 
-**WARNING:** Apparently, in some versions of Unity `5.x`, the `Library/` folder should be in version control (though, you can add an ignore entry for `[Ll]ibrary/ShaderCache*`); if you are working with an older project, I would suggest including this folder in version control ([more info](https://stackoverflow.com/q/38024383/922323)).
+**WARNING:** Apparently, in some early versions of Unity `5.x`, the `Library/` folder should be in version control (though, you can add an ignore entry for `[Ll]ibrary/ShaderCache*`); if you are working with an older project, I would suggest including this folder in version control ([more info](https://stackoverflow.com/q/38024383/922323)).
 
 
 Copy/pasted here for convenience (added OS-generated section):
