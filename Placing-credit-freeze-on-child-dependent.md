@@ -22,4 +22,17 @@ Mail a letter to:
 
 ## [Experian](https://www.experian.com/fraud/form-minor-child.html)
 
-Coming soon …
+Mail a letter to:
+
+Experian  
+PO Box 9554  
+Allen, TX 75013
+
+* Child’s date of birth
+* Previous addresses for the past two years
+* Child’s full name, including middle initial
+* A copy of your child’s Social Security card
+* A copy of your child’s birth certificate
+* A copy of your driver’s license with current address
+* Proof of your address, such as a copy of a bank statement, utility bill, insurance statement, etc.
+
