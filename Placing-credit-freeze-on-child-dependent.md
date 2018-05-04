@@ -28,6 +28,8 @@ Experian
 PO Box 9554  
 Allen, TX 75013
 
+The letter must contain **enlarged** copies of the following documents (assuming you’re the parent):
+
 * Child’s date of birth
 * Previous addresses for the past two years
 * Child’s full name, including middle initial
@@ -36,3 +38,48 @@ Allen, TX 75013
 * A copy of your driver’s license with current address
 * Proof of your address, such as a copy of a bank statement, utility bill, insurance statement, etc.
 
+Include this form:
+
+```text
+Your identification information
+
+
+
+Name
+
+
+Address
+
+
+City	State	ZIP code
+
+
+Social Security number
+
+
+Date of birth
+
+
+Home telephone number	Extension	Business/alternate phone	Extension
+
+
+Report number
+
+Please select one of the following options:
+[  ] Order your child's personal credit report
+
+[  ] Add a temporary fraud alert to your child's credit file
+
+[  ] Add an extended fraud victim’s alert to your child's credit file
+
+[  ] Place a security freeze on your child's credit file
+
+[  ] Temporarily remove a security freeze from your child's credit file
+
+[  ] Permanently remove a security freeze from your child's credit file
+
+[  ] Check here if you are blind or visually impaired within the meaning of the Americans with Disabilities Act and can provide proof upon request, indicating that you are eligible to receive your credit report or score report in an alternate format such as Braille, Large Print or Audio CD.
+[  ] Braille	[  ] Large Print	[  ] Audio CD
+
+Write any comments below
+```
