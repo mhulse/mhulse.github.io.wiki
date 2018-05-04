@@ -20,6 +20,6 @@ Mail a letter to:
 
 
 
-## [Experian](https://www.experian.com/blogs/ask-experian/requesting-a-security-freeze-for-a-minor-childs-credit-report/)
+## [Experian](https://www.experian.com/fraud/form-minor-child.html)
 
 Coming soon …
