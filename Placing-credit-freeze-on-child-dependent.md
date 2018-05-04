@@ -1,3 +1,11 @@
+# Good info here: [TransUnion Child Credit Freeze Summary](http://newsmom.com/transunion-child-credit-freeze/)
+
+Though, not certain if I would trust the fax number specified in the above article.
+
+What follows is a work in progress …
+
+---
+
 > … you need to contact the three credit reporting agencies directly and ask them to create a credit report. And then immediately put a freeze on it. Equifax, TransUnion and Experian will create a file at your request and may charge a fee for the freeze based on your state.
 
 ## [Equifax](https://www.freeze.equifax.com/Freeze/jsp/SFF_FrzMinorChild.jsp)
@@ -18,7 +26,7 @@ The letter must contain **enlarged** copies of the following documents (assuming
 
 Mail a letter to:
 
-
+* A written request to place a “protected consumer freeze” on the named individual’s file
 
 ## [Experian](https://www.experian.com/fraud/form-minor-child.html)
 
