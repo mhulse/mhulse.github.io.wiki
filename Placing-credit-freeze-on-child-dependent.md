@@ -38,6 +38,8 @@ The letter must contain **enlarged** copies of the following documents (assuming
 * A copy of your driver’s license with current address
 * Proof of your address, such as a copy of a bank statement, utility bill, insurance statement, etc.
 
+Electronic submission is an option here: <https://www.experian.com/consumer/upload/>
+
 Include this form:
 
 ```text
