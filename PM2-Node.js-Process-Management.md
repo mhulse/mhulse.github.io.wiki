@@ -21,6 +21,9 @@ $ pm2 restart site.com
 # To save your list of running apps so they start when server gets restarted:
 $ pm2 save
 
+# Make sure pm2 starts on server boot using “init system” for server (this example is CentOS):
+$ pm2 startup systemd
+
 # If --watch is enabled, stopping it won’t stop watching! You must do:
 $ pm2 stop site.com --watch 0
 
@@ -35,4 +38,10 @@ $ pm2 delete site.com
 
 # To view app error logs:
 $ pm2 log --lines 500
+
+# More information about a specific application:
+$ pm2 info site.com
+
+# Display the application status, CPU, and memory usage:
+$ pm2 monit
 ```
