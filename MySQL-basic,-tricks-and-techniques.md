@@ -1,3 +1,15 @@
+## Copy SQL from one server to other
+
+```bash
+$ scp ./output/2018-05-29-foo.sql <user>@111.11.111.11:/var/www/project/2018-05-29-foo.sql
+```
+
+## Table to CSV
+
+```bash
+$ 'mysql -h 111.11.111.11 -u <user> -p<password> -D <database_name>' -BAq < foo.sql > ./output/2018-05-29-foo.sql
+```
+
 ## Temp backup table
 
 Using a temporary store of the old data in case your attempted update/insert business fails/introduces a bug:
