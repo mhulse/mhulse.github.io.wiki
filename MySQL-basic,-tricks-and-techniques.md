@@ -1,11 +1,17 @@
 ## Temp backup table
 
 ```sql
-create table session_content_backup LIKE session_content // creates a backup table with the same schema
-insert into session_content_backup SELECT * FROM session_content // copy the existing data over to the new backup table
-truncate session_content //deletes the existing data, while preserving data in the backup
-//DO YOUR UPDATE/INsert here.
-drop table session_content_backup //cleanup time.
+# Creates a backup table with the same schema:
+> create table session_content_backup LIKE session_content
+# Copy the existing data over to the new backup table:
+> insert into session_content_backup SELECT * FROM session_content
+# Deletes the existing data, while preserving data in the backup:
+> truncate session_content
+#
+# DO YOUR UPDATE/INSERT here!
+#
+# Clean-up time:
+> drop table session_content_backup
 ```
 
 ## Dump and load sql
