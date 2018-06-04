@@ -1,5 +1,7 @@
 ## Temp backup table
 
+Using a temporary store of the old data in case your attempted update/insert business fails/introduces a bug:
+
 ```sql
 # Creates a backup table with the same schema:
 > create table session_content_backup LIKE session_content
