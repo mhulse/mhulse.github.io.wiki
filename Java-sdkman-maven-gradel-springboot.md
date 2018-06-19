@@ -7,8 +7,8 @@ $ sdk install java 8.0.171-oracle
 $ sdk install gradle
 $ sdk install maven
 $ sdk install springboot
-$ git clone git@bitbucket.org:ieq/alcohol-partners.git
-$ cd alcohol-partners
+$ git clone git@bitbucket.org:ieq/some-spring-project.git
+$ cd some-spring-project
 $ mvn spring-boot:run
 ```
 
