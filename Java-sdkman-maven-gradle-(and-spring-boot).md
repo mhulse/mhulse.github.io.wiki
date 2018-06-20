@@ -6,6 +6,11 @@ $ source ~/.sdkman/bin/sdkman-init.sh
 $ sdk install java 8.0.171-oracle
 $ sdk install gradle
 $ sdk install maven
+```
+
+Optional, if you want to use spring-boot framework:
+
+```
 $ sdk install springboot
 $ git clone git@bitbucket.org:ieq/some-spring-project.git
 $ cd some-spring-project
