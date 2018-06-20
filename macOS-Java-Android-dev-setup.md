@@ -22,6 +22,12 @@ Reload your profile:
 $ source "$HOME/.bash_profile"
 ```
 
+Accept licenses:
+
+```bash
+$ yes | sdkmanager --licenses
+```
+
 Install all of the Android SDK components:
 
 ```bash
