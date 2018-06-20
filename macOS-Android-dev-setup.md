@@ -26,5 +26,14 @@ Warning: File /Users/mhulse/.android/repositories.cfg could not be loaded.
 
 **Note:** I think you can ignore the warning.
 
+Occasionally run:
+
+```bash
+brew update
+sdkmanager --update
+```
+
+Lastly, install Eclipse, IntelliJ, Android Studio, or your other favorite IDE.
+
 
 
