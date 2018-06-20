@@ -8,6 +8,17 @@ $ sdk install gradle
 $ sdk install maven
 ```
 
+You may need to add this to your profile:
+
+```bash
+# Java
+# You may need to run:
+# $ java --request
+# and click “More Info…” to visit the Java Developer Kit download website.
+export JRE_HOME=$(/usr/libexec/java_home)
+export JAVA_HOME=$(/usr/libexec/java_home)
+```
+
 Optional, if you want to use spring-boot framework:
 
 ```
