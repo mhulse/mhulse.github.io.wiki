@@ -55,7 +55,6 @@ $ brew doctor && brew update && brew upgrade && brew cask outdated | xargs brew 
 
 ## Links
 
-- https://github.com/mhulse/dotfizzles/blob/389a2423004e86bcf3f8ccf3cc84d6363831f73e/.bash/functions.bash#L233-L242
 - [Easily setup an Android development environment on a Mac](https://gist.github.com/patrickhammond/4ddbe49a67e5eb1b9c03)
-
+- [`functions.bash`](https://github.com/mhulse/dotfizzles/blob/389a2423004e86bcf3f8ccf3cc84d6363831f73e/.bash/functions.bash#L233-L242)
 
