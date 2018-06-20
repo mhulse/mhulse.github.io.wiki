@@ -29,11 +29,14 @@ Warning: File /Users/mhulse/.android/repositories.cfg could not be loaded.
 Occasionally run:
 
 ```bash
-brew update
-sdkmanager --update
+$ brew update
+$ sdkmanager --update
 ```
 
 Lastly, install Eclipse, IntelliJ, Android Studio, or your other favorite IDE.
 
+## Links
+
+- [Easily setup an Android development environment on a Mac](https://gist.github.com/patrickhammond/4ddbe49a67e5eb1b9c03)
 
 
