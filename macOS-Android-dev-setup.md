@@ -35,8 +35,27 @@ $ sdkmanager --update
 
 Lastly, install Eclipse, IntelliJ, Android Studio, or your other favorite IDE.
 
+If you are feeling adventurous, install Android Studio using Homebrew as a cask:
+
+```bash
+$ brew cask install android-studio
+```
+
+For brew casks, occasionally run:
+
+```bash
+brew cask outdated | xargs brew cask reinstall
+```
+
+Optimal brew commands to update everything (including casks):
+
+```bash
+$ brew doctor && brew update && brew upgrade && brew cask outdated | xargs brew cask reinstall && sdkmanager --update && brew cleanup && brew prune && brew doctor
+```
+
 ## Links
 
+- https://github.com/mhulse/dotfizzles/blob/389a2423004e86bcf3f8ccf3cc84d6363831f73e/.bash/functions.bash#L233-L242
 - [Easily setup an Android development environment on a Mac](https://gist.github.com/patrickhammond/4ddbe49a67e5eb1b9c03)
 
 
