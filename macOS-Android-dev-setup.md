@@ -29,7 +29,9 @@ Warning: File /Users/mhulse/.android/repositories.cfg could not be loaded.
 Occasionally run:
 
 ```bash
+$ brew doctor
 $ brew update
+# Update all installed packages to the latest version:
 $ sdkmanager --update
 ```
 
