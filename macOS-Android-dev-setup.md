@@ -16,6 +16,12 @@ export ANDROID_NDK_HOME=/usr/local/share/android-ndk
 export ANDROID_SDK_ROOT=/usr/local/share/android-sdk
 ```
 
+Reload your profile:
+
+```bash
+$ source "$HOME/.bash_profile"
+```
+
 Install all of the Android SDK components:
 
 ```bash
