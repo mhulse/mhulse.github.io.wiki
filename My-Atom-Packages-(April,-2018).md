@@ -1,3 +1,17 @@
+Output a list of your Atom packages using:
+
+```bash
+$ apm list --installed --bare | grep '^[^@]\+' -o > atom-packages.$(date +%Y-%m-%d).txt
+```
+
+Load packages using:
+
+```bash
+$ apm install --packages-file ~/Desktop/atom-packages.*.txt
+```
+
+Here’s what I have installed as of 2018-07-02:
+
 ```bash
 atom-autocomplete-php
 atom-beautify
