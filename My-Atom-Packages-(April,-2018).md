@@ -64,3 +64,19 @@ tabs-to-spaces
 text-manipulation
 tool-bar
 ```
+
+## Notes
+
+[Indent Guide Improved](https://atom.io/packages/indent-guide-improved) styles:
+
+```less
+.indent-guide-improved {
+    background-color: fade(white, 5%);
+    &.indent-guide-stack {
+        background-color: fade(cyan, 20%);
+        &.indent-guide-active {
+            background-color: fade(yellow, 20%);
+        }
+    }
+}
+```
