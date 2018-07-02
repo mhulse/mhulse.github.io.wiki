@@ -67,7 +67,7 @@ tool-bar
 
 ## Notes
 
-[Indent Guide Improved](https://atom.io/packages/indent-guide-improved) styles:
+**Better** [Indent Guide Improved](https://atom.io/packages/indent-guide-improved) styles:
 
 ```less
 .indent-guide-improved {
