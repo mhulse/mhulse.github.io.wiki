@@ -10,6 +10,8 @@ Load packages using:
 $ apm install --packages-file ~/Desktop/atom-packages.*.txt
 ```
 
+**Note:** I suggest running the above install command when Atom is closed. After installation, open Atom and click “yes” if/when it asks you to install dependencies.
+
 Here’s what I have installed as of 2018-07-02:
 
 ```bash
