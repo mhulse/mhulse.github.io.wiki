@@ -80,3 +80,15 @@ tool-bar
     }
 }
 ```
+
+Key mappings:
+
+```yaml
+'atom-workspace':
+  'cmd-m': 'wrap-in-tag:wrap'
+
+# https://github.com/atom/atom/issues/6082#issuecomment-196381781
+'body':
+  'cmd-q': 'core:save'
+  'cmd-q cmd-q': 'application:quit'
+```
