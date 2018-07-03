@@ -83,7 +83,7 @@ tool-bar
 
 Key mappings:
 
-```yaml
+```cson
 'atom-workspace':
   'cmd-m': 'wrap-in-tag:wrap'
 
