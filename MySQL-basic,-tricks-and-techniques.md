@@ -4,7 +4,7 @@
 # Shows detailed information regarding table structure (field + value types):
 > desc table_name
 # Shows the sql needed to create a given table:
-> show create table table
+> show create table table_name
 ```
 
 ## Copy SQL from one server to other
