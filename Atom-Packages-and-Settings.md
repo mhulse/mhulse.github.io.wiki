@@ -92,3 +92,5 @@ Key mappings:
   'cmd-q': 'core:save'
   'cmd-q cmd-q': 'application:quit'
 ```
+
+Also, for package [`autoclose-html`](https://atom.io/packages/autoclose-html), set “Force Inline” settings to `*` and disable “Make Never Close Elements Self-Closing”.
