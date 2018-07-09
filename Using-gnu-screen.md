@@ -20,6 +20,8 @@ $ screen -r 16363
 <kbd><kbd>control</kbd> + <kbd>a</kbd> + <kbd>p</kbd></kbd>
 - Clone (add a new one):  
 <kbd><kbd>control</kbd> + <kbd>a</kbd> + <kbd>c</kbd></kbd>
+- Detach:  
+<kbd><kbd>control</kbd> + <kbd>a</kbd> + <kbd>c</kbd></kbd>
 - Close the current window:  
 `$ exit` (if in the last remaining window it terminates the screen session)
 
