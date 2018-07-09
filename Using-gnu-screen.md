@@ -23,6 +23,17 @@ $ screen -r 16363
 - Close the current window:  
 `$ exit` (if in the last remaining window it terminates the screen session)
 
+## Example
+
+Java app running on server:
+
+1. Using commands above, find screen session you want to access
+1. If app is running, quit it using <kbd><kbd>control</kbd> + <kbd>C</kbd></kbd>
+1. Assuming there’s changes you want from version control: `$ git pull`
+1. Restart the app: `$ gradle run`
+1. Detach screen (see commands above)
+1. `$ exit` (or close your terminal window)
+
 ## Links
 
 - [Using Screen on Mac OS X](http://www.kinnetica.com/2011/05/29/using-screen-on-mac-os-x/)
