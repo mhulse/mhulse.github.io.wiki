@@ -21,7 +21,7 @@ $ screen -r 16363
 - Clone (add a new one):  
 <kbd><kbd>control</kbd> + <kbd>a</kbd> + <kbd>c</kbd></kbd>
 - Detach:  
-<kbd><kbd>control</kbd> + <kbd>a</kbd> + <kbd>c</kbd></kbd>
+<kbd><kbd>control</kbd> + <kbd>a</kbd> + <kbd>d</kbd></kbd>
 - Close the current window:  
 `$ exit` (if in the last remaining window it terminates the screen session)
 
