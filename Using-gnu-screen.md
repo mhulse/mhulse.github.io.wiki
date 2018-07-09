@@ -27,7 +27,8 @@ $ screen -r 16363
 
 Java app running on server:
 
-1. Using commands above, find screen session you want to access
+1. Using commands above, find screen session you want to access  
+**Note:** Screens are connected to users, so you might need to `sudo su <username>`
 1. If app is running, quit it using <kbd><kbd>control</kbd> + <kbd>C</kbd></kbd>
 1. Assuming there’s changes you want from version control: `$ git pull`
 1. Restart the app: `$ gradle run`
