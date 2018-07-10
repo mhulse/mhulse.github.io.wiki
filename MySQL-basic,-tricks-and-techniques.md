@@ -1,3 +1,9 @@
+## Explain
+
+> In MySQL you can prepend a query with `explain` and it shows you how the optimizer will handle the query; so if you’re doing a lot of joins, it will tell you if it’s using an index, or how many rows it needs to deal with.
+
+## Data display
+
 ```sql
 # Display column:value on single row:
 > select * from table_name\G
