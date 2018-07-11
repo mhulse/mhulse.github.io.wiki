@@ -138,6 +138,10 @@ Host 10.1.10.*
   ForwardAgent yes
 ```
 
+## Copying existing
+
+**Quick tip:** You can also copy an existing `id_rsa` private key to a server; as long as the `id_rsa.pub` matches (via Bitbucket or GitHub), and you’ve added the key to the ssh-agent (and reload your profile) then everything should work. Though, I do suggest you take the time to setup [ssh agent forwarding](#setting-up-ssh-agent-forwarding).
+
 ## Troubleshooting
 
 - If you have ssh agent forwarding setup properly on you Mac, but it’s not working on the connected server, you may need to disconnect from the server, and then run `ssh-add -K` on your Mac. The next time you connect to the server, it should work.
