@@ -140,7 +140,7 @@ Host 10.1.10.*
 
 ## Copying existing
 
-**Quick tip:** You can also copy an existing `id_rsa` private key to a server; as long as the `id_rsa.pub` matches (via Bitbucket or GitHub), and you’ve added the key to the ssh-agent (and reload your profile) then everything should work. Though, I do suggest you take the time to setup [ssh agent forwarding](#setting-up-ssh-agent-forwarding).
+You can also copy an existing `id_rsa` _private key_ to a server; as long as the `id_rsa.pub` _public key_  matches (via Bitbucket or GitHub), and you’ve added the key to the ssh-agent (and reload your profile) then everything should work. Though, I do suggest you take the time to setup [ssh agent forwarding](#setting-up-ssh-agent-forwarding).
 
 ## Troubleshooting
 
