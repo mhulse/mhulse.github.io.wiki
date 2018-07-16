@@ -8,10 +8,10 @@ Example:
 
 ```json
 {
-    status: 1,
-    action: "Your request resulted in an error; did you forget to pass param1?",
-    message: "java.lang.IllegalArgumentException: 121"
-    data: [{}]
+    "status": 1,
+    "action": "Your request resulted in an error; did you forget to pass param1?",
+    "message": "java.lang.IllegalArgumentException: 121"
+    "data": [{}]
 }
 ```
 
