@@ -4,7 +4,19 @@ status | int | 0=success, 1=error, 2=failure. Success meaning everything went as
 action | String | Informative potentially end user digestible suggestion of what to do next
 message | String | A snippet extraordinarily well formatted English text which may or may not be digestible by an end user and will include error text should they occur
 
-The above approach reminds me of shell exit codes:
+Example:
+
+```json
+{
+    status: 1,
+    action: "Your request resulted in an error; did you forget to pass param1?",
+    message: "java.lang.IllegalArgumentException: 121"
+    data: [{}]
+}
+```
+
+
+The above approach to `status` codes reminds me of shell exit codes:
 
 ```bash
 Exit code 0        Success
