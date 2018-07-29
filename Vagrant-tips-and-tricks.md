@@ -1,6 +1,6 @@
 ## Ruby language
 
-The [Vagrantfile](../../blob/master/Vagrantfile) syntax is in the [Ruby Programming Language](https://www.ruby-lang.org/en/).
+The [`Vagrantfile`](../../blob/master/Vagrantfile) syntax is in the [Ruby Programming Language](https://www.ruby-lang.org/en/).
 
 Some helpful tips to get you started in editing and debugging a `Vagrantfile`:
 
