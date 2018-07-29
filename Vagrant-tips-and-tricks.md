@@ -121,6 +121,24 @@ Alternatively, you can use [Transmit](https://panic.com/transmit/):
 
 … once you have the server connection saved, select it, and choose <kbd>Servers</kbd> > <kbd>Mount as Disk...</kbd>
 
+## Connect to VM MySQL using SSH tunnel and [MySQL Workbench](https://dev.mysql.com/downloads/workbench/)
+
+The following tip [found here](https://www.barrykooij.com/connect-mysql-vagrant-machine/#comment-86263).
+
+In Workbench (or any MySQL tool) select connection method (Standard TCP/IP over SSH).
+
+Port is usually `2222` for vagrant SSH:
+
+- **Hostname:** `127.0.0.1:2222`
+- **Username:** `vagrant`
+- **SSH key file:** `/path/to/local/site/.vagrant/machines/default/virtualbox/private_key`
+
+Then enter your DB settings:
+
+- **Hostname:** `127.0.0.1`
+- **Port:** `3306`
+- **Username:** `root`
+
 ### Links
 
 - [How To Use SSHFS to Mount Remote File Systems Over SSH](https://www.digitalocean.com/community/tutorials/how-to-use-sshfs-to-mount-remote-file-systems-over-ssh)
