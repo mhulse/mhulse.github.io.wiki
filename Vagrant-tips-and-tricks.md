@@ -1,3 +1,12 @@
+## Ruby language
+
+The [Vagrantfile](../../blob/master/Vagrantfile) syntax is in the [Ruby Programming Language](https://www.ruby-lang.org/en/).
+
+Some helpful tips to get you started in editing and debugging a `Vagrantfile`:
+
+- Use double quoted strings when you need to do: `"Hello #{var}"`
+- Use `puts ...` to print debug messages to the console.
+
 ## Multiple VMs in one Vagrantfile
 
 Example `Vagrantfile`:
