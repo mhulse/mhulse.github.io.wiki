@@ -1,6 +1,9 @@
 ## CHiPs
 
 * [Sick Leave](https://www.imdb.com/title/tt0534518/)
+* [Off Road](https://chips-tv.com/wiki/Off_Road) (fun and memorable)
+* [A Simple Operation](https://www.imdb.com/title/tt0534419/) (the heart attack scene was good)
+* [Moonlight](https://chips-tv.com/wiki/Moonlight) (captures overall cheeze of the show, and is good)
 
 ## Rockford Files
 
