@@ -4,7 +4,8 @@
 * [Off Road](https://chips-tv.com/wiki/Off_Road) (fun and memorable)
 * [A Simple Operation](https://www.imdb.com/title/tt0534419/) (the heart attack scene was good)
 * [Moonlight](https://chips-tv.com/wiki/Moonlight) (captures overall cheeze of the show, and is good)
-* [Finders Keepers](https://www.imdb.com/title/tt0534457/?ref_=ttfc_fc_tt)
+* [Finders Keepers](https://www.imdb.com/title/tt0534457/)
+* [Battle of the Bands ](https://www.imdb.com/title/tt0534425/)
 
 ## Rockford Files
 
