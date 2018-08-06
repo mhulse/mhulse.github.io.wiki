@@ -53,6 +53,10 @@ If you are feeling adventurous, install Android Studio using Homebrew as a cask:
 
 ```bash
 $ brew cask install android-studio
+# IntelliJ Community Edition (free):
+$ brew cask install intellij-idea-ce
+# IntelliJ Pro (paid):
+# $ brew cask install intellij-idea
 ```
 
 For brew casks, occasionally run:
