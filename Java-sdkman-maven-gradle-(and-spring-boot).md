@@ -3,7 +3,9 @@ This works in a macOS environment:
 ```bash
 $ curl -s "https://get.sdkman.io" | bash
 $ source ~/.sdkman/bin/sdkman-init.sh
-$ sdk install java 8.0.171-oracle
+# Check available java versions:
+$ sdk list java
+$ sdk install java 8.0.181-oracle
 $ sdk install gradle
 $ sdk install maven
 ```
