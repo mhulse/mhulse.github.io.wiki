@@ -45,3 +45,15 @@ $ gradle -v
 $ mvn --version
 $ spring --version
 ```
+
+If you use Homebrew, you might want to run:
+
+```bash
+$ brew doctor && brew update && brew upgrade && brew cleanup && brew prune && brew doctor
+```
+
+If you use casks:
+
+```bash
+$ brew cask outdated | xargs brew cask reinstall
+```
