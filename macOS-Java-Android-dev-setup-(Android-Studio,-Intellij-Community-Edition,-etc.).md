@@ -9,7 +9,7 @@ $ brew cask install android-sdk
 $ brew cask install android-ndk
 ```
 
-Update your environment variables:
+Update your environment variables (add this to your `.bash_profile`):
 
 ```bash
 export ANDROID_NDK_HOME=/usr/local/share/android-ndk
