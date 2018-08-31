@@ -1,3 +1,5 @@
+**See also:** [[macOS Java Android dev setup (Android Studio, Intellij Community Edition, etc.)]]
+
 ## Import existing Gradle project
 
 1. From the *Welcome* window, choos “Import Project”.
