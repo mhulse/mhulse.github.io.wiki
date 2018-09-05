@@ -1,13 +1,41 @@
 **See also:** [[macOS Java Android dev setup (Android Studio, Intellij Community Edition, etc.)]]
 
-## “Import” existing Gradle project
+## Import existing Gradle project
 
-> When you use “Import Project”, you are presented with a series of dialogs to set various options (for both Gradle and the project). Using “Open”, you do not get those dialogs as IDEA will use defaults (of which, you can manually change later). 
+### “Import Project” vs. “Open”
+
+> When you use “Import Project”, you are presented with a series of dialogs to set various options (for both Gradle and the project). Using “Open”, you do not get those dialogs as IDEA will use defaults (of which, you can manually change later).
+
+### Using “Import Project”
 
 1. From the *Welcome* window, choose “Import Project”.
-1. In the Finder window, Navigate to your project’s root and click “Open”.
+1. In the Finder window, navigate to your project’s root and click “Open”.
 1. From the “Import Project” window, choose “Import project from external model” and choose *Gradle* ([see docs](https://www.jetbrains.com/help/idea/import-from-gradle-page-1.html)).
+
+    ![](https://user-images.githubusercontent.com/218624/45113328-f0a00200-b0fe-11e8-9f3c-b7ce64f22166.png)
+
 1. Choose “Use gradle 'wrapper' task configuration”
+
+    ![](https://user-images.githubusercontent.com/218624/45113362-06152c00-b0ff-11e8-8019-ce34d252f149.png)
+
+IDEA will process your new project and open the IDE window.
+
+1. Click “Add Configuration”
+
+    ![](https://user-images.githubusercontent.com/218624/45113479-51c7d580-b0ff-11e8-8ebe-c6e7299ca924.png)
+
+1. From the “Run/Debug Configurations” window, click the “Add New Configuration” plus icon in the top left of window; choose “Gradle”
+
+    ![](https://user-images.githubusercontent.com/218624/45113556-8f2c6300-b0ff-11e8-8902-13f91597a246.png)
+
+1. Fill out the configuration like so:
+
+    ![](https://user-images.githubusercontent.com/218624/45113668-d3b7fe80-b0ff-11e8-9005-e11ebc19bcea.png)
+
+1. Click “Apply” and “OK”.
+1. Now you can run the project using the green “debug” icon:
+
+    ![](https://user-images.githubusercontent.com/218624/45113784-22fe2f00-b100-11e8-8337-f47a2deb40a3.png)
 
 ## Tips
 
