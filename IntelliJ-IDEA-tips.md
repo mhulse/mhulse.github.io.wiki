@@ -46,3 +46,4 @@ IDEA will process your new project and open the IDE window.
 - Option + Enter for contextual options based selected context
 - Copy class smartly using contextual menu and it will refactor the copied code contextually
 - CTRL + G or SHIFT + CTRL + G to multi-select
+- Hold down <kbd>COMMAND</kbd> to make whatever you’re hovering over clickable (if it’s a class, you can click to jump to that definition).
