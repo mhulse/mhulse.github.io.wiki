@@ -32,6 +32,10 @@ IDEA will process your new project and open the IDE window.
 
     ![](https://user-images.githubusercontent.com/218624/45113668-d3b7fe80-b0ff-11e8-9005-e11ebc19bcea.png)
 
+    Make sure to [click “Single instance only”](https://stackoverflow.com/a/34342178/922323):
+
+    ![](https://user-images.githubusercontent.com/218624/45119856-66ad6480-b111-11e8-8c82-f96ca80a78c8.png)
+
 1. Click “Apply” and “OK”.
 1. Now you can run the project using the green “debug” icon:
 
