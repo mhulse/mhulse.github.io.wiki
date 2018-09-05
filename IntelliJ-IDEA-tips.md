@@ -1,5 +1,12 @@
 **See also:** [[macOS Java Android dev setup (Android Studio, Intellij Community Edition, etc.)]]
 
+## Tips
+
+- Option + Enter for contextual options based selected context
+- Copy class smartly using contextual menu and it will refactor the copied code contextually
+- <kbd>CTRL</kbd> + <kbd>G</kbd> or <kbd>SHIFT</kbd> + <kbd>CTRL</kbd> + <kbd>G</kbd> to multi-select
+- Hold down <kbd>COMMAND</kbd> to make whatever you’re hovering over clickable (if it’s a class, you can click to jump to that definition).
+
 ## Import existing Gradle project
 
 ### “Import Project” vs. “Open”
@@ -40,10 +47,3 @@ IDEA will process your new project and open the IDE window.
 1. Now you can run the project using the green “debug” icon:
 
     ![](https://user-images.githubusercontent.com/218624/45113784-22fe2f00-b100-11e8-8337-f47a2deb40a3.png)
-
-## Tips
-
-- Option + Enter for contextual options based selected context
-- Copy class smartly using contextual menu and it will refactor the copied code contextually
-- CTRL + G or SHIFT + CTRL + G to multi-select
-- Hold down <kbd>COMMAND</kbd> to make whatever you’re hovering over clickable (if it’s a class, you can click to jump to that definition).
