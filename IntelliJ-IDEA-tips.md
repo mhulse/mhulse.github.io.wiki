@@ -2,6 +2,7 @@
 
 ## Tips
 
+- If not done so already, go to `View` menu and choose `Toolbar`
 - Option + Enter for contextual options based selected context
 - Copy class smartly using contextual menu and it will refactor the copied code contextually
 - <kbd>CTRL</kbd> + <kbd>G</kbd> or <kbd>SHIFT</kbd> + <kbd>CTRL</kbd> + <kbd>G</kbd> to multi-select
