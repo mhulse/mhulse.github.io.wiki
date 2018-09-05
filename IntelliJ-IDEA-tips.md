@@ -7,6 +7,7 @@
 - Copy class smartly using contextual menu and it will refactor the copied code contextually
 - <kbd>CTRL</kbd> + <kbd>G</kbd> or <kbd>SHIFT</kbd> + <kbd>CTRL</kbd> + <kbd>G</kbd> to multi-select
 - Hold down <kbd>COMMAND</kbd> to make whatever you’re hovering over clickable (if it’s a class, you can click to jump to that definition).
+- If your Jetty/other server doesn’t shut down properly, and you run into conflicting ports, then run `lsof -i:<port number>`; once process is found, use `kill -9 <process id>`
 
 ## Import existing Gradle project
 
