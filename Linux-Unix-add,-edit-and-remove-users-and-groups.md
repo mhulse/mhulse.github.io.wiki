@@ -17,33 +17,41 @@ Retype new password: xxxx
 Groups:
 
 ```bash
-# Create new group:
-$ sudo groupadd mynewgroup
-# View groups for user:
-$ groups <username>
-# No username will default to your user:
-$ groups
-# Add user to existing group:
-$ sudo usermod -a -G <existing-group> <user>
-# Change a user’s primary group:
-$ usermod -g groupname username
-# View the numerical IDs associated with each group:
-$ id
-$ id -a # Same as above.
-# View the numerical IDs associated with each group:
-$ id exampleusername
-# Create a New User and Assign a Group in One Command:
-$ useradd -G examplegroup exampleusername
-# Assign a primary group to a user:
-$ usermod -g primarygroupname username
-# Show your user’s primary group:
-$ id -gn
-# Assign secondary groups to a user (`-a` keeps already existing secondary groups intact, otherwise they would be removed):
-$ usermod -a -G secondarygroupname username
-# Add a User to multiple secondary groups:
-$ usermod -a -G group1,group2,group3 username
 # View All Groups on the System
 $ getent group
+
+# Create new group:
+$ sudo groupadd <new-group-name>
+
+# View groups for user:
+$ groups <user>
+
+# Show your user’s primary group:
+$ id -gn
+
+# No user will default to your user:
+$ groups
+
+# Create a new user and assign a group in one command:
+$ useradd -G <group> <user>
+
+# Assign/change a user’s primary group:
+$ usermod -g <primary-group-name> <user>
+
+# Add a user to multiple secondary groups:
+$ usermod -a -G <group1>,<group2>,<group3> <user>
+
+# Add user to existing secondary group (`-a` keeps already existing secondary groups intact, otherwise they would be removed):
+$ sudo usermod -a -G <existing-group> <user>
+
+# View the numerical IDs associated with each group:
+$ id
+
+# Same as above:
+$ id -a
+
+# View the numerical IDs associated with each group:
+$ id <user>
 ```
 
 **Remember:** if changing/adding groups for your user, you will need to log out and back in again.
