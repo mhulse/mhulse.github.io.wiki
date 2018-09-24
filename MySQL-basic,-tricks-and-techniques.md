@@ -1,3 +1,7 @@
+## Dumping and importing from/to MySQL in an UTF-8 safe way
+
+> [In a nutshell: to avoid your shell character set from messing with imports, use -r to export and SOURCE when importing.](https://makandracards.com/makandra/595-dumping-and-importing-from-to-mysql-in-an-utf-8-safe-way)
+
 ## Explain
 
 > In MySQL you can prepend a query with `explain` and it shows you how the optimizer will handle the query; so if you’re doing a lot of joins, it will tell you if it’s using an index, or how many rows it needs to deal with.
