@@ -1,9 +1,10 @@
-Add Linux user:
+## Users
 
 ```bash
 # List local users:
 $ cut -d: -f1 /etc/passwd
-# Add a new user:
+# Add a new user (use `-m` option (no args) to create the user’s home directory automatically.
+# However, it is not necessary to use it on Red Hat and other systems on which such directory is created automatically:
 $ sudo adduser myuser
 # Remove a user:
 $ sudo userdel myuser && rm -r /home/myuser
@@ -14,7 +15,7 @@ New password: xxxx
 Retype new password: xxxx
 ```
 
-Groups:
+## Groups
 
 ```bash
 # View All Groups on the System
