@@ -86,8 +86,6 @@ Useful commands (enter into `$ mysql` command prompt):
 > GRANT SELECT, INSERT, DELETE ON dbname.* TO 'user'@'localhost';
 
 # Another example:
-
-```sql
 GRANT CREATE TEMPORARY TABLES,
 DELETE,
 EXECUTE,
@@ -97,8 +95,7 @@ LOCK TABLES,
 SELECT,
 SHOW VIEW,
 UPDATE
-ON transition_assessment_tool.* TO 'tat_user' @'localhost';
-```
+ON foo_assessment_tool.* TO 'foo_user' @'localhost';
 
 # When finished with permission changes:
 > FLUSH PRIVILEGES;
