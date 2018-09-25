@@ -85,6 +85,21 @@ Useful commands (enter into `$ mysql` command prompt):
 # User permission for specific database:
 > GRANT SELECT, INSERT, DELETE ON dbname.* TO 'user'@'localhost';
 
+# Another example:
+
+```sql
+GRANT CREATE TEMPORARY TABLES,
+DELETE,
+EXECUTE,
+GRANT OPTION,
+INSERT,
+LOCK TABLES,
+SELECT,
+SHOW VIEW,
+UPDATE
+ON transition_assessment_tool.* TO 'tat_user' @'localhost';
+```
+
 # When finished with permission changes:
 > FLUSH PRIVILEGES;
 
