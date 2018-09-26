@@ -1,5 +1,13 @@
 ## Users
 
+> `useradd` is native binary compiled with the system. But, `adduser` is a perl script which uses `useradd` binary in back-end.
+> 
+> `adduser` is more user friendly and interactive than its back-end `useradd`. There's no difference in features provided.
+> 
+> `adduser` isn't available on all distros (eg. suse-based), and on some others it's just a symlink to `useradd` (redhat-based). 
+
+**Note:** See groups section below to create user and add to group in one fell swoop.
+
 ```bash
 # List local users:
 $ cut -d: -f1 /etc/passwd
