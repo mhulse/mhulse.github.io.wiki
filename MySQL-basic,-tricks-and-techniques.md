@@ -100,6 +100,10 @@ SHOW VIEW,
 UPDATE
 ON foo_assessment_tool.* TO 'foo_user' @'localhost';
 
+# Another:
+
+GRANT ALL PRIVILEGES ON foo_assessment_tool.* TO 'foo_user'@'%';
+
 # When finished with permission changes:
 > FLUSH PRIVILEGES;
 
