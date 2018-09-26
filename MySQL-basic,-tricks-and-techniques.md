@@ -79,6 +79,9 @@ Useful commands (enter into `$ mysql` command prompt):
 # Create a user:
 > CREATE USER 'user'@'localhost' IDENTIFIED BY 'password';
 
+# Note: user@% would allow access from all locations.
+# user@localhost would only allow access from localhost. 
+
 # Create a database:
 > CREATE DATABASE dbname;
 
