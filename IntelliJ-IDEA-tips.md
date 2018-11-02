@@ -24,21 +24,15 @@ Copy class smartly using contextual menu and it will refactor the copied code co
 
 Hold down <kbd>COMMAND</kbd> to make whatever you’re hovering over clickable (if it’s a class, you can click to jump to that definition).
 
-## Import existing Gradle project
+## Killing test server process
+
+If your Jetty/other server doesn’t shut down properly, and you run into conflicting ports, then run `lsof -i:<port number>`; once process is found, use `kill -9 <process id>`
+
+## Example Gradle “Import Project”
 
 ### “Import Project” vs. “Open”
 
 > When you use “Import Project”, you are presented with a series of dialogs to set various options (for both Gradle and the project). Using “Open”, you do not get those dialogs as IDEA will use defaults (of which, you can manually change later).
-
-### Using import project and an “Application” configuration
-
-> **Q:** [What’s the difference between IntelliJ IDEA “Application” or “Gradle” configurations?](https://intellij-support.jetbrains.com/hc/en-us/community/posts/360000816420-Java-Spark-project-Configuration-Application-or-Gradle-)
-> 
-> **A:** IntelliJ IDEA can either build and run the project itself or delegate these actions to Gradle. In some cases the project will build and run properly only with the delegation (in case of some complex configuration of your build scripts that IntelliJ IDEA doesn't understand and cannot convert to its internal build and run actions). So, it's up to you which way to use.
-> 
-> [Gradle Goodness: Delegate Build And Run Actions To Gradle In IntelliJ IDEA](http://mrhaki.blogspot.com/2016/11/gradle-goodness-delegate-build-and-run.html)
-
-### Using “Import Project” and a “Gradle” configuration
 
 **I now prefer using an `Application` configuration vs. `Gradle` as it’s way faster! See notes above.**
 
@@ -53,6 +47,22 @@ Hold down <kbd>COMMAND</kbd> to make whatever you’re hovering over clickable (
     ![](https://user-images.githubusercontent.com/218624/45113362-06152c00-b0ff-11e8-8019-ce34d252f149.png)
 
 IDEA will process your new project and open the IDE window.
+
+## Setting up configurations
+
+### “Application” vs. “Gradle” configurations
+
+> **Q:** [What’s the difference between IntelliJ IDEA “Application” or “Gradle” configurations?](https://intellij-support.jetbrains.com/hc/en-us/community/posts/360000816420-Java-Spark-project-Configuration-Application-or-Gradle-)
+> 
+> **A:** IntelliJ IDEA can either build and run the project itself or delegate these actions to Gradle. In some cases the project will build and run properly only with the delegation (in case of some complex configuration of your build scripts that IntelliJ IDEA doesn't understand and cannot convert to its internal build and run actions). So, it's up to you which way to use.
+> 
+> [Gradle Goodness: Delegate Build And Run Actions To Gradle In IntelliJ IDEA](http://mrhaki.blogspot.com/2016/11/gradle-goodness-delegate-build-and-run.html)
+
+### “Application” configuration
+
+
+
+### “Gradle” configuration
 
 1. Click “Add Configuration”
 
@@ -71,8 +81,7 @@ IDEA will process your new project and open the IDE window.
     ![](https://user-images.githubusercontent.com/218624/45119856-66ad6480-b111-11e8-8c82-f96ca80a78c8.png)
 
 1. Click “Apply” and “OK”.
+
 1. Now you can run the project using the green “debug” icon:
 
     ![](https://user-images.githubusercontent.com/218624/45113784-22fe2f00-b100-11e8-8337-f47a2deb40a3.png)
-
-**Note:** If your Jetty/other server doesn’t shut down properly, and you run into conflicting ports, then run `lsof -i:<port number>`; once process is found, use `kill -9 <process id>`
