@@ -1,13 +1,24 @@
 **See also:** [[macOS Java Android dev setup (Android Studio, Intellij Community Edition, etc.)]]
 
-## Tips
+## Show Toolbar
 
-- If not done so already, go to `View` menu and choose `Toolbar`
-- Option + Enter for contextual options based selected context
-- Copy class smartly using contextual menu and it will refactor the copied code contextually
-- <kbd>CTRL</kbd> + <kbd>G</kbd> or <kbd>SHIFT</kbd> + <kbd>CTRL</kbd> + <kbd>G</kbd> to multi-select
-- Hold down <kbd>COMMAND</kbd> to make whatever you’re hovering over clickable (if it’s a class, you can click to jump to that definition).
-- If your Jetty/other server doesn’t shut down properly, and you run into conflicting ports, then run `lsof -i:<port number>`; once process is found, use `kill -9 <process id>`
+If not done so already, go to `View` menu and choose `Toolbar`
+
+## Contextual options
+
+Option + Enter for contextual options based selected context
+
+## Copy smart
+
+Copy class smartly using contextual menu and it will refactor the copied code contextually
+
+## Multi-select (like Atom/Sublime)
+
+<kbd>CTRL</kbd> + <kbd>G</kbd> or <kbd>SHIFT</kbd> + <kbd>CTRL</kbd> + <kbd>G</kbd> to multi-select
+
+## Jump to definition
+
+Hold down <kbd>COMMAND</kbd> to make whatever you’re hovering over clickable (if it’s a class, you can click to jump to that definition).
 
 ## Import existing Gradle project
 
@@ -15,7 +26,11 @@
 
 > When you use “Import Project”, you are presented with a series of dialogs to set various options (for both Gradle and the project). Using “Open”, you do not get those dialogs as IDEA will use defaults (of which, you can manually change later).
 
-### Using “Import Project”
+### Using import project and an “Application” configuration
+
+### Using “Import Project” and a “Gradle” configuration
+
+**I now prefer using an `Application` configuration vs. `Gradle` as it’s way faster! See notes above.**
 
 1. From the *Welcome* window, choose “Import Project”.
 1. In the Finder window, navigate to your project’s root and click “Open”.
@@ -49,3 +64,5 @@ IDEA will process your new project and open the IDE window.
 1. Now you can run the project using the green “debug” icon:
 
     ![](https://user-images.githubusercontent.com/218624/45113784-22fe2f00-b100-11e8-8337-f47a2deb40a3.png)
+
+**Note:** If your Jetty/other server doesn’t shut down properly, and you run into conflicting ports, then run `lsof -i:<port number>`; once process is found, use `kill -9 <process id>`
