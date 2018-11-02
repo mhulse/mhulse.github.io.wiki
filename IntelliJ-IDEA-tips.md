@@ -1,5 +1,9 @@
 **See also:** [[macOS Java Android dev setup (Android Studio, Intellij Community Edition, etc.)]]
 
+## Comments that obey indentation
+
+
+
 ## Show Toolbar
 
 If not done so already, go to `View` menu and choose `Toolbar`
@@ -27,6 +31,12 @@ Hold down <kbd>COMMAND</kbd> to make whatever you’re hovering over clickable (
 > When you use “Import Project”, you are presented with a series of dialogs to set various options (for both Gradle and the project). Using “Open”, you do not get those dialogs as IDEA will use defaults (of which, you can manually change later).
 
 ### Using import project and an “Application” configuration
+
+> **Q:** [What’s the difference between IntelliJ IDEA “Application” or “Gradle” configurations?](https://intellij-support.jetbrains.com/hc/en-us/community/posts/360000816420-Java-Spark-project-Configuration-Application-or-Gradle-)
+> 
+> **A:** IntelliJ IDEA can either build and run the project itself or delegate these actions to Gradle. In some cases the project will build and run properly only with the delegation (in case of some complex configuration of your build scripts that IntelliJ IDEA doesn't understand and cannot convert to its internal build and run actions). So, it's up to you which way to use.
+> 
+> [Gradle Goodness: Delegate Build And Run Actions To Gradle In IntelliJ IDEA](http://mrhaki.blogspot.com/2016/11/gradle-goodness-delegate-build-and-run.html)
 
 ### Using “Import Project” and a “Gradle” configuration
 
