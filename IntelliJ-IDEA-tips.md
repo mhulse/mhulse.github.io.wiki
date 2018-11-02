@@ -58,17 +58,35 @@ IDEA will process your new project and open the IDE window.
 > 
 > [Gradle Goodness: Delegate Build And Run Actions To Gradle In IntelliJ IDEA](http://mrhaki.blogspot.com/2016/11/gradle-goodness-delegate-build-and-run.html)
 
-### “Application” configuration
-
-
-
-### “Gradle” configuration
+### Setting up a configuration
 
 1. Click “Add Configuration”
 
     ![](https://user-images.githubusercontent.com/218624/45113479-51c7d580-b0ff-11e8-8ebe-c6e7299ca924.png)
 
-1. From the “Run/Debug Configurations” window, click the “Add New Configuration” plus icon in the top left of window; choose “Gradle”
+#### “Application” configuration (preferred … It’s faster!)
+
+1. From the “Run/Debug Configurations” window, click the “Add New Configuration” plus icon in the top left of window; choose “Application”:
+
+    ![](https://user-images.githubusercontent.com/218624/47928784-6f59b700-de84-11e8-8f26-40b36ddd8ef6.png)
+
+1. Fill out the configuration like so:
+
+    ![screenshot 2018-11-02 09 50 40](https://user-images.githubusercontent.com/218624/47929056-27875f80-de85-11e8-8e7e-72dbc71d4a84.png)
+
+    Make sure to [click “Single instance only”](https://stackoverflow.com/a/34342178/922323):
+
+    ![](https://user-images.githubusercontent.com/218624/45119856-66ad6480-b111-11e8-8c82-f96ca80a78c8.png)
+
+1. Click “Apply” and “OK”.
+
+1. Now you can run the project using the green “debug” or “run” icons:
+
+    ![](https://user-images.githubusercontent.com/218624/47928959-f313a380-de84-11e8-85e0-58855fcf930c.png)
+
+#### “Gradle” configuration
+
+1. From the “Run/Debug Configurations” window, click the “Add New Configuration” plus icon in the top left of window; choose “Gradle”:
 
     ![](https://user-images.githubusercontent.com/218624/45113556-8f2c6300-b0ff-11e8-8902-13f91597a246.png)
 
@@ -82,6 +100,6 @@ IDEA will process your new project and open the IDE window.
 
 1. Click “Apply” and “OK”.
 
-1. Now you can run the project using the green “debug” icon:
+1. Now you can run the project using the green “debug” or “run” icons:
 
     ![](https://user-images.githubusercontent.com/218624/45113784-22fe2f00-b100-11e8-8337-f47a2deb40a3.png)
