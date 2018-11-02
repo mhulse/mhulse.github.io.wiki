@@ -1,8 +1,35 @@
 **See also:** [[macOS Java Android dev setup (Android Studio, Intellij Community Edition, etc.)]]
 
+## [EditorConfig](http://editorconfig.org/)
+
+This should be enabled by default:
+
+![](https://user-images.githubusercontent.com/218624/47929212-99f83f80-de85-11e8-87cf-a1a1bfefa9f4.png)
+
+Put a file named `.editorconfig` at the root of your project:
+
+```
+# This file is for unifying the coding style for different editors and IDEs.
+# EditorConfig is AweSome: http://editorconfig.org/
+
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_size = 4
+indent_style = space
+```
+
+Here’s a more complex example: [@mhulse / gh-boiler / `.editorconfig`](https://github.com/mhulse/gh-boiler/blob/e16d3e0b2c65a20fc8e102b9519e28949ddc18a9/.editorconfig)
+
 ## Comments that obey indentation
 
+<kbd>File</kbd> > <kbd>Settings</kbd> > <kbd>Editor</kbd> > <kbd>Code Style</kbd> > <kbd>Java</kbd> > <kbd>Code Generation</kbd>
 
+![](https://user-images.githubusercontent.com/218624/47929546-95805680-de86-11e8-80db-b192609b6dd1.png)
 
 ## Show Toolbar
 
