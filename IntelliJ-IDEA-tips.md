@@ -131,6 +131,10 @@ Next, IDEA will process your new project and open the IDE window.
 
     ![](https://user-images.githubusercontent.com/218624/45119856-66ad6480-b111-11e8-8c82-f96ca80a78c8.png)
 
+    > The best way to share IntelliJ Run/Debug configurations between projects is to use the “Share” checkmark. The share check-mark pulls the setting out of your `workspace.xml` and instead puts it in the directory `.idea\runConfigurations`. This is designed so you can share the setting with others. You could copy this file and put it in the same location in all your idea projects.
+
+    ![](https://user-images.githubusercontent.com/218624/48578832-8f02cd80-e8cf-11e8-8303-dfcdbda23ed0.png)
+
 1. Click “Apply” and “OK”.
 
 1. Now you can run the project using the green “debug” or “run” icons:
