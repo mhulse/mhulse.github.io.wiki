@@ -73,9 +73,11 @@ If your Jetty/other server doesn’t shut down properly, and you run into confli
 
     ![](https://user-images.githubusercontent.com/218624/45113362-06152c00-b0ff-11e8-8019-ce34d252f149.png)
 
-    > You can also specify how to group modules in your project. For example, if you want to sort out your modules and group them by their qualified names, use the using qualified names option. In this case when module groups are generated using Gradle group, the prefixes in module names are also accounted for. (See: [Creating a new Gradle project](https://www.jetbrains.com/help/idea/gradle.html#project_create_gradle))
+    > You can also specify how to group modules in your project. For example, if you want to sort out your modules and group them by their qualified names, use the using qualified names option. In this case when module groups are generated using Gradle group, the prefixes in module names are also accounted for.  
+    > (See: [Creating a new Gradle project](https://www.jetbrains.com/help/idea/gradle.html#project_create_gradle))
     >
-    > IntelliJ IDEA allows you to logically group modules. If you have a large project with multiple modules, grouping will make it easier to navigate through your project. (See: [Group modules](https://www.jetbrains.com/help/idea/creating-and-managing-modules.html#grouping-modules))
+    > IntelliJ IDEA allows you to logically group modules. If you have a large project with multiple modules, grouping will make it easier to navigate through your project.  
+    > (See: [Group modules](https://www.jetbrains.com/help/idea/creating-and-managing-modules.html#grouping-modules))
 
 Next, IDEA will process your new project and open the IDE window.
 
