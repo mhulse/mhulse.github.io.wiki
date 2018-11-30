@@ -61,7 +61,7 @@ If your Jetty/other server doesn’t shut down properly, and you run into confli
 
 > When you use “Import Project”, you are presented with a series of dialogs to set various options (for both Gradle and the project). Using “Open”, you do not get those dialogs as IDEA will use defaults (of which, you can manually change later).
 
-**I now prefer using an `Application` configuration vs. `Gradle` as it’s way faster! See [[“Application” vs. “Gradle” configurations]] for more info.**
+**I now prefer using an `Application` configuration vs. `Gradle` as it’s way faster! See [“Application” vs. “Gradle” configurations](#application-vs-gradle-configurations) for more info.**
 
 1. From the *Welcome* window, choose “Import Project”.
 1. In the Finder window, navigate to your project’s root and click “Open”.
