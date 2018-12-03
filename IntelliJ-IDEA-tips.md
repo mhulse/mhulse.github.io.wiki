@@ -107,11 +107,11 @@ Next, IDEA will process your new project and open the IDE window.
 
     ![](https://user-images.githubusercontent.com/218624/49404772-450a4c00-f705-11e8-8ed1-824c9e877c45.png)
 
+    **Note:** Make sure your Gradle `clean` task is ran before the `build`!
+
     **In older versions of IntelliJ,** Make sure to [click “Single instance only”](https://stackoverflow.com/a/34342178/922323) (looks like this is now the default in newer versions of IntelliJ):
 
     ![](https://user-images.githubusercontent.com/218624/45119856-66ad6480-b111-11e8-8c82-f96ca80a78c8.png)
-
-    **Note:** Make sure your Gradle `clean` task is ran before the `build`!
 
     Click “Share” too, if you want to include this config via git:
 
