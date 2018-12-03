@@ -111,6 +111,8 @@ Next, IDEA will process your new project and open the IDE window.
 
     ![](https://user-images.githubusercontent.com/218624/45119856-66ad6480-b111-11e8-8c82-f96ca80a78c8.png)
 
+    **Note:** Make sure your Gradle `clean` task is ran before the `build`!
+
     Click “Share” too, if you want to include this config via git:
 
     ![](https://user-images.githubusercontent.com/218624/48578832-8f02cd80-e8cf-11e8-8303-dfcdbda23ed0.png)
