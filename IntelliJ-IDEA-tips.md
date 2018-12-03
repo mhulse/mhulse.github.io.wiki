@@ -105,9 +105,9 @@ Next, IDEA will process your new project and open the IDE window.
 
 1. Fill out the configuration like so:
 
-    ![screenshot 2018-11-02 09 50 40](https://user-images.githubusercontent.com/218624/47929056-27875f80-de85-11e8-8e7e-72dbc71d4a84.png)
+    ![](https://user-images.githubusercontent.com/218624/49404772-450a4c00-f705-11e8-8ed1-824c9e877c45.png)
 
-    Make sure to [click “Single instance only”](https://stackoverflow.com/a/34342178/922323):
+    **In older versions of IntelliJ,** Make sure to [click “Single instance only”](https://stackoverflow.com/a/34342178/922323) (looks like this is now the default in newer versions of IntelliJ):
 
     ![](https://user-images.githubusercontent.com/218624/45119856-66ad6480-b111-11e8-8c82-f96ca80a78c8.png)
 
