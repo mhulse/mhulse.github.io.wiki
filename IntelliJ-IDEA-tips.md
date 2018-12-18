@@ -1,5 +1,15 @@
 **See also:** [[macOS Java Android dev setup (Android Studio, Intellij Community Edition, etc.)]]
 
+## Gradle tool window
+
+<kbd>View</kbd> -> <kbd>Tool Windows</kbd> -> <kbd>Gradle</kbd>
+
+![](https://user-images.githubusercontent.com/218624/50188578-f0ef9200-02d6-11e9-80ef-ce3f48ca3b59.png)
+
+**Note:** Click the refresh icon in this tool window if you get a message like:
+
+> Warning: Unable to make the module: ap-site.main, related gradle configuration was not found. Please, re-import the Gradle project and try again.
+
 ## [EditorConfig](http://editorconfig.org/)
 
 This should be enabled by default:
