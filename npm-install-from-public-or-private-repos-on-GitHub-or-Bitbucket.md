@@ -10,6 +10,7 @@ $ npm install git+ssh://git@bitbucket.org/username/my-new-project.git#master --s
 # Bitbucket, private repo:
 $ npm install git+https://username:password@bitbucket.org/username/my-new-project.git#master
 $ npm install git+ssh://git@bitbucket.org/username/my-new-project.git#master
-# Or, if you published as npm package:
+
+# … or, if you published as npm package:
 $ npm install my-new-project --save-dev
 ```
