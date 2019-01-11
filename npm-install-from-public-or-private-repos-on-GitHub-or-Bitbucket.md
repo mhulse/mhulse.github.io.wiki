@@ -1,7 +1,7 @@
 ```bash
 # Get the latest from GitHub, public repo:
 $ npm install username/my-new-project --save-dev
-# Bitbucket, private repo:
+# GitHub, private repo:
 $ npm install git+https://token:x-oauth-basic@github.com/username/my-new-project.git#master
 $ npm install git+ssh://git@github.com/username/my-new-project.git#master
 
