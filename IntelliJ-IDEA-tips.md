@@ -1,6 +1,8 @@
 **See also:** [[macOS Java Android dev setup (Android Studio, Intellij Community Edition, etc.)]]
 
-## Gradle tool window
+## General UI setup
+
+### Gradle tool window
 
 <kbd>View</kbd> -> <kbd>Tool Windows</kbd> -> <kbd>Gradle</kbd>
 
@@ -10,7 +12,7 @@
 
 > Warning: Unable to make the module: ap-site.main, related gradle configuration was not found. Please, re-import the Gradle project and try again.
 
-## [EditorConfig](http://editorconfig.org/)
+### [EditorConfig](http://editorconfig.org/)
 
 This should be enabled by default:
 
@@ -35,35 +37,15 @@ indent_style = space
 
 Here’s a more complex example: [@mhulse / gh-boiler / `.editorconfig`](https://github.com/mhulse/gh-boiler/blob/e16d3e0b2c65a20fc8e102b9519e28949ddc18a9/.editorconfig)
 
-## Comments that obey indentation
+### Comments that obey indentation
 
 <kbd>File</kbd> > <kbd>Settings</kbd> > <kbd>Editor</kbd> > <kbd>Code Style</kbd> > <kbd>Java</kbd> > <kbd>Code Generation</kbd>
 
 ![](https://user-images.githubusercontent.com/218624/47929546-95805680-de86-11e8-80db-b192609b6dd1.png)
 
-## Show Toolbar
+### Show Toolbar
 
 If not done so already, go to `View` menu and choose `Toolbar`
-
-## Contextual options
-
-Option + Enter for contextual options based selected context
-
-## Copy smart
-
-Copy class smartly using contextual menu and it will refactor the copied code contextually
-
-## Multi-select (like Atom/Sublime)
-
-<kbd>CTRL</kbd> + <kbd>G</kbd> or <kbd>SHIFT</kbd> + <kbd>CTRL</kbd> + <kbd>G</kbd> to multi-select
-
-## Jump to definition
-
-Hold down <kbd>COMMAND</kbd> to make whatever you’re hovering over clickable (if it’s a class, you can click to jump to that definition).
-
-## Killing test server process
-
-If your Jetty/other server doesn’t shut down properly, and you run into conflicting ports, then run `lsof -i:<port number>`; once process is found, use `kill -9 <process id>`
 
 ## Example Gradle “Import Project”
 
@@ -158,3 +140,34 @@ Next, IDEA will process your new project and open the IDE window.
 1. Now you can run the project using the green “debug” or “run” icons:
 
     ![](https://user-images.githubusercontent.com/218624/45113784-22fe2f00-b100-11e8-8337-f47a2deb40a3.png)
+## Tips
+
+### Debugging
+
+#### Killing test server process
+
+If your Jetty/other server doesn’t shut down properly, and you run into conflicting ports, then run `lsof -i:<port number>`; once process is found, use `kill -9 <process id>`
+
+### Useful keyboard shortcuts
+
+#### Contextual options
+
+Option + Enter for contextual options based selected context
+
+#### Open file
+
+Hit <kbd>SHIFT</kbd> twice and search for file by typing its name.
+
+#### Multi-select (like Atom/Sublime)
+
+<kbd>CTRL</kbd> + <kbd>G</kbd> or <kbd>SHIFT</kbd> + <kbd>CTRL</kbd> + <kbd>G</kbd> to multi-select
+
+#### Jump to definition
+
+Hold down <kbd>COMMAND</kbd> to make whatever you’re hovering over clickable (if it’s a class, you can click to jump to that definition).
+
+### File management
+
+#### Copy smart
+
+Copy class smartly using contextual menu and it will refactor the copied code contextually
