@@ -1,3 +1,7 @@
+## Midsomer Murders
+
+* [Shot at Dawn](https://www.imdb.com/title/tt1106669/)
+
 ## CHiPs
 
 * [Sick Leave](https://www.imdb.com/title/tt0534518/)
