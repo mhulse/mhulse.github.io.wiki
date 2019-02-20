@@ -3,6 +3,7 @@
 * [Shot at Dawn](https://www.imdb.com/title/tt1106669/)
 * [Blood Wedding](https://www.imdb.com/title/tt1106214/)
 * [Left for Dead](https://www.imdb.com/title/tt1108395/)
+* [The Dogleg Murders](https://www.imdb.com/title/tt1447353/)
 
 ## CHiPs
 
