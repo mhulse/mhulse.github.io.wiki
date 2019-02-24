@@ -4,6 +4,7 @@
 * [Blood Wedding](https://www.imdb.com/title/tt1106214/)
 * [Left for Dead](https://www.imdb.com/title/tt1108395/)
 * [The Dogleg Murders](https://www.imdb.com/title/tt1447353/)
+* [The Great and the Good](https://www.imdb.com/title/tt1447355/)
 
 ## CHiPs
 
