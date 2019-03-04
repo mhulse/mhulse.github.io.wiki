@@ -13,6 +13,7 @@ Season 3 and 4 in general is pretty damn good.
 * [Left for Dead](https://www.imdb.com/title/tt1108395/)
 * [The Dogleg Murders](https://www.imdb.com/title/tt1447353/)
 * [The Great and the Good](https://www.imdb.com/title/tt1447355/)
+* [Fit for Murder](https://www.imdb.com/title/tt1822669/) (DCI Tom Barnaby’s last episode)
 
 ## CHiPs
 
