@@ -1,0 +1,222 @@
+## Install [Homebrew](https://brew.sh/)
+
+If it’s not already installed, install Homebrew:
+
+```bash
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+
+## Install MySQL
+
+Check Homebrew’s default [“formulae” in it’s main repository](https://formulae.brew.sh/):
+
+```bash
+$ brew info mysql
+mysql: stable 8.0.15 (bottled)
+...
+```
+
+Looks good! Next, install MySQL:
+
+```bash
+$ brew install mysql
+```
+
+The installation will output a bit of info; the most useful info being:
+
+```bash
+We've installed your MySQL database without a root password. To secure it run:
+    mysql_secure_installation
+
+MySQL is configured to only allow connections from localhost by default
+
+To connect run:
+    mysql -uroot
+
+To have launchd start mysql now and restart at login:
+  brew services start mysql
+Or, if you don't want/need a background service you can just run:
+  mysql.server start
+```
+
+If all goes smoothly, you should be able to use [Homebrew Services](https://github.com/Homebrew/homebrew-services) to manage `mysql`:
+
+```bash
+# Start the MySQL service at login with:
+$ brew services start mysql
+# Run the MySQL service but don't start it at login (nor boot) with:
+$ brew services run mysql
+# Stop the MySQL service with:
+$ brew services stop mysql
+# Restart the MySQL service with:
+$ brew services restart mysql
+# List all services managed by brew services with:
+$ brew services list
+# Remove all unused services with:
+$ brew services cleanup
+```
+
+Load and start the MySQL service (at login):
+
+```bash
+$ brew services start mysql
+==> Successfully started `mysql` (label: homebrew.mxcl.mysql)
+```
+
+**Note:** The above command is equivulent to:
+
+```bash
+$ ln -sfv /usr/local/opt/mysql/*.plist ~/Library/LaunchAgents
+$ launchctl load ~/Library/LaunchAgents/homebrew.mxcl.mysql.plist
+```
+
+Next, check if the MySQL service has been loaded:
+
+```bash
+$ brew services list
+Name      Status  User   Plist
+mysql     started mhulse /Users/mhulse/Library/LaunchAgents/homebrew.mxcl.mysql.plist
+```
+
+Verify the installed MySQL instance:
+
+```bash
+$ mysql -V
+mysql  Ver 8.0.15 for osx10.14 on x86_64 (Homebrew)
+```
+
+**Optional:** Set a root password:
+
+```bash
+$ mysqladmin --user root password 'yourpassword'
+# Optionally:
+$ mysql_secure_installation
+```
+
+Now you can connect to your database like so:
+
+```bash
+$ mysql -u root
+Welcome to the MySQL monitor.  Commands end with ; or \g.
+Your MySQL connection id is 12
+Server version: 8.0.15 Homebrew
+
+Copyright (c) 2000, 2019, Oracle and/or its affiliates. All rights reserved.
+
+Oracle is a registered trademark of Oracle Corporation and/or its
+affiliates. Other names may be trademarks of their respective
+owners.
+
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+```
+
+**Bonus!** Allow your macOS user to type `mysql` with no password (**replace `<user>`** for your login’s user name):
+
+```
+mysql -u root << "EOF"
+  FLUSH PRIVILEGES;
+  CREATE USER '<user>'@'localhost' IDENTIFIED BY '';
+  CREATE USER '<user>'@'%' IDENTIFIED BY '';
+  GRANT ALL PRIVILEGES ON *.* TO '<user>'@'localhost';
+  GRANT ALL PRIVILEGES ON *.* TO '<user>'@'%';
+  FLUSH PRIVILEGES;
+EOF
+```
+
+mysql -u root << "EOF"
+  FLUSH PRIVILEGES;
+  CREATE USER 'mhulse'@'localhost' IDENTIFIED BY '';
+  CREATE USER 'mhulse'@'%' IDENTIFIED BY '';
+  GRANT ALL PRIVILEGES ON *.* TO 'mhulse'@'localhost';
+  GRANT ALL PRIVILEGES ON *.* TO 'mhulse'@'%';
+  FLUSH PRIVILEGES;
+EOF
+
+That’s it! Use whatever tool you’d prefer for database management.
+
+See also: [[MySQL basic, tricks and techniques]]
+
+## Reinstall or remove MySQL
+
+**Be aware:** In case of reinstalling `mysql`, your root password remains the same.
+
+You could simply run:
+
+```bash
+$ brew reinstall mysql
+```
+
+Or, if you want to uninstall everything and start fresh …
+
+Make sure to backup your local databases (assuming MySQL is running):
+
+```bash
+# Create a backup of an entire Database Management System (DBMS):
+$ mysqldump --all-databases --single-transaction --quick --lock-tables=false > full-backup-$(date +%F).sql -u root -p
+# Back up a specific database. Replace db1 with the name of the database you want to back up:
+$ mysqldump -u username -p db1 --single-transaction --quick --lock-tables=false > db1-backup-$(date +%F).sql
+```
+
+Uninstall:
+
+```bash
+$ brew services stop mysql
+Stopping `mysql`... (might take a while)
+==> Successfully stopped `mysql` (label: homebrew.mxcl.mysql)
+
+$ brew remove mysql
+Uninstalling /usr/local/Cellar/mysql/8.0.15... (267 files, 234.6MB)
+```
+
+Homebrew house cleaning:
+
+```
+$ brew cleanup
+$ brew doctor
+```
+
+Unload previous MySQL auto-login (this file may not exist):
+
+```bash
+$ launchctl unload -w ~/Library/LaunchAgents/homebrew.mxcl.mysql.plist
+```
+
+Remove files (some of these paths may not exist):
+
+```bash
+$ sudo rm /usr/local/mysql
+$ sudo rm -rf /usr/local/var/mysql
+$ sudo rm -rf /usr/local/mysql*
+$ sudo rm ~/Library/LaunchAgents/homebrew.mxcl.mysql.plist
+$ sudo rm -rf /Library/StartupItems/MySQLCOM
+$ sudo rm -rf /Library/PreferencePanes/My*
+$ rm -rf ~/Library/PreferencePanes/My*
+$ sudo rm -rf /Library/Receipts/mysql*
+$ sudo rm -rf /Library/Receipts/MySQL*
+$ sudo rm -rf /private/var/db/receipts/*mysql*
+```
+
+Remove previous MySQL configuration (this file may not exist):
+
+```bash
+$ sudo nano /etc/hostconfig
+# Remove the line MYSQLCOM=-YES-
+# If file has not contents, just exit without saving (CTRL + X)
+```
+
+Couldn’t hurt to run:
+
+```bash
+$ brew doctor
+$ brew update
+$ brew upgrade
+$ brew cleanup
+$ brew cleanup --prune-prefix
+$ brew doctor
+```
+
+## Links
+
+- [Install MySQL on macOS Sierra](https://gist.github.com/nrollr/3f57fc15ded7dddddcc4e82fe137b58e)
+- [Remove MySQL completely](https://gist.github.com/vitorbritto/0555879fe4414d18569d)
+- [[MySQL basic, tricks and techniques]]
