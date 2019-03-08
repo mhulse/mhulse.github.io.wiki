@@ -96,7 +96,7 @@ $ mysql_secure_installation
 Now you can connect to your database like so (replace `<password>` for your password):
 
 ```bash
-$ mysql -u root -p<password>
+$ mysql -u root -p
 Welcome to the MySQL monitor.  Commands end with ; or \g.
 Your MySQL connection id is 12
 Server version: 8.0.15 Homebrew
