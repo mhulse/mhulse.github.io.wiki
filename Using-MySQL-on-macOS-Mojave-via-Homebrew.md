@@ -123,15 +123,6 @@ mysql -u root << "EOF"
 EOF
 ```
 
-mysql -u root << "EOF"
-  FLUSH PRIVILEGES;
-  CREATE USER 'mhulse'@'localhost' IDENTIFIED BY '';
-  CREATE USER 'mhulse'@'%' IDENTIFIED BY '';
-  GRANT ALL PRIVILEGES ON *.* TO 'mhulse'@'localhost';
-  GRANT ALL PRIVILEGES ON *.* TO 'mhulse'@'%';
-  FLUSH PRIVILEGES;
-EOF
-
 That’s it! Use whatever tool you’d prefer for database management.
 
 See also: [[MySQL basic, tricks and techniques]]
