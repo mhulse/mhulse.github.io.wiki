@@ -58,7 +58,7 @@ $ brew services list
 $ brew services cleanup
 ```
 
-Load and start the MySQL service (at login):
+For example, load and start the MySQL service (at login):
 
 ```bash
 $ brew services start mysql
