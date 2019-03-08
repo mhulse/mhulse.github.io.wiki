@@ -87,18 +87,16 @@ $ mysql -V
 mysql  Ver 8.0.15 for osx10.14 on x86_64 (Homebrew)
 ```
 
-**Optional:** Set a root password:
+Next, set a root password and configure other options:
 
 ```bash
-$ mysqladmin --user root password 'yourpassword'
-# Optionally:
 $ mysql_secure_installation
 ```
 
-Now you can connect to your database like so:
+Now you can connect to your database like so (replace `<password>` for your password):
 
 ```bash
-$ mysql -u root
+$ mysql -u root -p<password>
 Welcome to the MySQL monitor.  Commands end with ; or \g.
 Your MySQL connection id is 12
 Server version: 8.0.15 Homebrew
