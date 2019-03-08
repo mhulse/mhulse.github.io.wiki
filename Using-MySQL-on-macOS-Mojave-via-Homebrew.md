@@ -20,6 +20,8 @@ Looks good! Next, install MySQL:
 
 ```bash
 $ brew install mysql
+==> Downloading https://homebrew.bintray.com/bottles/mysql-8.0.15.mojave.bottle.tar.gz
+...
 ```
 
 The installation will output a bit of info; the most useful info being:
