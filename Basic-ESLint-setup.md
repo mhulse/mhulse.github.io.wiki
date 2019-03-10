@@ -25,6 +25,28 @@ $ ./node_modules/.bin/eslint --init
 Successfully created .eslintrc.js file in /Users/mhulse/dev/github/mhulse/parallel-image-downloader
 ```
 
+## Example `.eslintrc.js`
+
+```js
+module.exports = {
+    "env": {
+        "browser": true,
+        "commonjs": true,
+        "es6": true
+    },
+    "extends": "eslint:recommended",
+    "globals": {
+        "Atomics": "readonly",
+        "SharedArrayBuffer": "readonly"
+    },
+    "parserOptions": {
+        "ecmaVersion": 2018
+    },
+    "rules": {
+    }
+};
+```
+
 ## Links
 
 - [How to use ESLint in Node.js Applications?](https://hackernoon.com/how-to-use-eslint-in-node-js-applications-cc4b2298ce55)
