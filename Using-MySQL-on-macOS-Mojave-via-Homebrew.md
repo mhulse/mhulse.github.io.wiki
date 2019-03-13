@@ -93,6 +93,12 @@ Next, set a root password and configure other options:
 $ mysql_secure_installation
 ```
 
+**Tip:** If you don’t want a root password, run:
+
+```bash
+$ mysqladmin -u root -p<password> password ''
+```
+
 Now you can connect to your database like so (use password you created when running `mysql_secure_installation` above):
 
 ```bash
