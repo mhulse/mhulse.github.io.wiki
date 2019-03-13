@@ -113,7 +113,7 @@ Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
 **Bonus!** Allow your macOS user to type `mysql` with no password (**replace `<user>`** for your login’s user name):
 
 ```
-mysql -u root << "EOF"
+mysql -u root -p<password> << "EOF"
   FLUSH PRIVILEGES;
   CREATE USER '<user>'@'localhost' IDENTIFIED BY '' WITH GRANT OPTION;
   CREATE USER '<user>'@'%' IDENTIFIED BY '' WITH GRANT OPTION;
