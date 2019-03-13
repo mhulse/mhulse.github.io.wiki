@@ -115,8 +115,10 @@ Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
 ```
 mysql -u root -p<password> << "EOF"
   FLUSH PRIVILEGES;
-  CREATE USER '<user>'@'localhost' IDENTIFIED BY '' WITH GRANT OPTION;
-  CREATE USER '<user>'@'%' IDENTIFIED BY '' WITH GRANT OPTION;
+  CREATE USER '<user>'@'localhost' IDENTIFIED BY '';
+  CREATE USER '<user>'@'%' IDENTIFIED BY '';
+  GRANT GRANT OPTION ON *.* TO '<user>'@'localhost';
+  GRANT GRANT OPTION ON *.* TO '<user>'@'%';
   GRANT ALL PRIVILEGES ON *.* TO '<user>'@'localhost';
   GRANT ALL PRIVILEGES ON *.* TO '<user>'@'%';
   FLUSH PRIVILEGES;
