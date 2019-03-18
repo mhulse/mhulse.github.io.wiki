@@ -2,7 +2,7 @@
 
 If it’s not already installed, install Homebrew:
 
-```bash
+```shellsession
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
 
@@ -10,7 +10,7 @@ If it’s not already installed, install Homebrew:
 
 Check Homebrew’s default [“formulae” in it’s main repository](https://formulae.brew.sh/):
 
-```shellsession
+```ShellSession
 $ brew info mysql
 mysql: stable 8.0.15 (bottled)
 ...
@@ -18,7 +18,7 @@ mysql: stable 8.0.15 (bottled)
 
 Looks good! Next, install MySQL:
 
-```bash
+```shellsession
 $ brew install mysql
 ==> Downloading https://homebrew.bintray.com/bottles/mysql-8.0.15.mojave.bottle.tar.gz
 ...
@@ -26,7 +26,7 @@ $ brew install mysql
 
 The installation will output a bit of info; the most useful info being:
 
-```bash
+```shellsession
 We've installed your MySQL database without a root password. To secure it run:
     mysql_secure_installation
 
@@ -43,7 +43,7 @@ Or, if you don't want/need a background service you can just run:
 
 If all goes smoothly, you should be able to use [Homebrew Services](https://github.com/Homebrew/homebrew-services) to manage `mysql`:
 
-```bash
+```shellsession
 # Start the MySQL service at login with:
 $ brew services start mysql
 # Run the MySQL service but don't start it at login (nor boot) with:
@@ -60,21 +60,21 @@ $ brew services cleanup
 
 For example, load and start the MySQL service (at login):
 
-```bash
+```shellsession
 $ brew services start mysql
 ==> Successfully started `mysql` (label: homebrew.mxcl.mysql)
 ```
 
 **Note:** The above command is equivulent to:
 
-```bash
+```shellsession
 $ ln -sfv /usr/local/opt/mysql/*.plist ~/Library/LaunchAgents
 $ launchctl load ~/Library/LaunchAgents/homebrew.mxcl.mysql.plist
 ```
 
 Next, check if the MySQL service has been loaded:
 
-```bash
+```shellsession
 $ brew services list
 Name      Status  User   Plist
 mysql     started mhulse /Users/mhulse/Library/LaunchAgents/homebrew.mxcl.mysql.plist
@@ -82,26 +82,26 @@ mysql     started mhulse /Users/mhulse/Library/LaunchAgents/homebrew.mxcl.mysql.
 
 Verify the installed MySQL instance:
 
-```bash
+```shellsession
 $ mysql -V
 mysql  Ver 8.0.15 for osx10.14 on x86_64 (Homebrew)
 ```
 
 Next, set a root password and configure other options:
 
-```bash
+```shellsession
 $ mysql_secure_installation
 ```
 
 **Tip:** If you don’t want a root password, run:
 
-```bash
+```shellsession
 $ mysqladmin -u root -p<password> password ''
 ```
 
 Now you can connect to your database like so (use password you created when running `mysql_secure_installation` above):
 
-```bash
+```shellsession
 $ mysql -u root -p
 Welcome to the MySQL monitor.  Commands end with ; or \g.
 Your MySQL connection id is 12
@@ -141,7 +141,7 @@ See also: [[MySQL basic, tricks and techniques]]
 
 You could simply run:
 
-```bash
+```shellsession
 $ brew reinstall mysql
 ```
 
@@ -149,7 +149,7 @@ Or, if you want to uninstall everything and start fresh …
 
 Make sure to backup your local databases (assuming MySQL is running):
 
-```bash
+```shellsession
 # Create a backup of an entire Database Management System (DBMS):
 $ mysqldump --all-databases --single-transaction --quick --lock-tables=false > full-backup-$(date +%F).sql -u root -p
 # Back up a specific database. Replace db1 with the name of the database you want to back up:
@@ -158,7 +158,7 @@ $ mysqldump -u username -p db1 --single-transaction --quick --lock-tables=false 
 
 Uninstall:
 
-```bash
+```shellsession
 $ brew services stop mysql
 Stopping `mysql`... (might take a while)
 ==> Successfully stopped `mysql` (label: homebrew.mxcl.mysql)
@@ -176,13 +176,13 @@ $ brew doctor
 
 Unload previous MySQL auto-login (this file may not exist):
 
-```bash
+```shellsession
 $ launchctl unload -w ~/Library/LaunchAgents/homebrew.mxcl.mysql.plist
 ```
 
 Remove files (some of these paths may not exist):
 
-```bash
+```shellsession
 $ sudo rm /usr/local/mysql
 $ sudo rm -rf /usr/local/var/mysql
 $ sudo rm -rf /usr/local/mysql*
@@ -197,7 +197,7 @@ $ sudo rm -rf /private/var/db/receipts/*mysql*
 
 Remove previous MySQL configuration (this file may not exist):
 
-```bash
+```shellsession
 $ sudo nano /etc/hostconfig
 # Remove the line MYSQLCOM=-YES-
 # If file has not contents, just exit without saving (CTRL + X)
@@ -205,7 +205,7 @@ $ sudo nano /etc/hostconfig
 
 Couldn’t hurt to run:
 
-```bash
+```shellsession
 $ brew doctor
 $ brew update
 $ brew upgrade
