@@ -162,8 +162,12 @@ log_bin_trust_function_creators = 1' ~/.my.cnf
 Restart the Launch Agent:
 
 ```shellsession
-$ launchctl unload ~/Library/LaunchAgents/homebrew.mxcl.mysql.plist
-$ launchctl load ~/Library/LaunchAgents/homebrew.mxcl.mysql.plist
+$ brew services stop mysql
+# OR:
+# $ launchctl unload ~/Library/LaunchAgents/homebrew.mxcl.mysql.plist
+$ brew services start mysql
+# OR:
+# $ launchctl load ~/Library/LaunchAgents/homebrew.mxcl.mysql.plist
 ```
 
 That’s it! Use whatever tool you’d prefer for database management.
