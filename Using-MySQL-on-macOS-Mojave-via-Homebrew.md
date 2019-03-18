@@ -10,7 +10,7 @@ If it’s not already installed, install Homebrew:
 
 Check Homebrew’s default [“formulae” in it’s main repository](https://formulae.brew.sh/):
 
-```shell
+```ShellSession
 $ brew info mysql
 mysql: stable 8.0.15 (bottled)
 ...
