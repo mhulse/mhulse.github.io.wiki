@@ -65,7 +65,7 @@ $ brew services start mysql
 ==> Successfully started `mysql` (label: homebrew.mxcl.mysql)
 ```
 
-**Note:** The above command is equivulent to:
+**Note:** The above command is equivalent to:
 
 ```shellsession
 $ ln -sfv /usr/local/opt/mysql/*.plist ~/Library/LaunchAgents
@@ -129,6 +129,41 @@ mysql -u root -p<password> << "EOF"
   GRANT ALL PRIVILEGES ON *.* TO '<user>'@'%';
   FLUSH PRIVILEGES;
 EOF
+```
+
+Lastly, we can create our on `my.cnf` and adjust some settings:
+
+```shellsession
+$ my_print_defaults --help
+...
+Default options are read from the following files in the given order:
+/etc/my.cnf /etc/mysql/my.cnf /usr/local/etc/my.cnf ~/.my.cnf
+...
+```
+
+Copy `my.cnf` to your how directory as a hidden file:
+
+```shellsession
+$ cp /usr/local/etc/my.cnf ~/.my.cnf
+```
+
+Next, adjust settings (you could also just open the file and manually make changes):
+
+```shellsession
+# Allow connections from anywhere, not just localhost:
+$ sed -i '' 's/bind-address.*/bind-address = 0.0.0.0/' ~/.my.cnf
+# Relax the checking for non-deterministic functions (add or update line):
+grep -q '^log_bin_trust_function_creators' ~/.my.cnf \
+  && sed -i '' 's/log_bin_trust_function_creators.*/log_bin_trust_function_creators = 1/' ~/.my.cnf \
+  || sed -i '' '$ a\
+log_bin_trust_function_creators = 1' ~/.my.cnf
+```
+
+Restart the Launch Agent:
+
+```shellsession
+$ launchctl unload ~/Library/LaunchAgents/homebrew.mxcl.mysql.plist
+$ launchctl load ~/Library/LaunchAgents/homebrew.mxcl.mysql.plist
 ```
 
 That’s it! Use whatever tool you’d prefer for database management.
