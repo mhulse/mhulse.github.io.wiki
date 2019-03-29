@@ -1,3 +1,13 @@
+## Install the toolbox!
+
+- [Toolbox App: A control panel for your tools and projects](https://www.jetbrains.com/toolbox/app/)
+
+Use this to install any JetBrains app; have it uninstall your old/manually-installed JetBrain apps.
+
+You can use this to launch projects and set some prefs, like:
+
+![](https://user-images.githubusercontent.com/218624/55262087-f8093300-5229-11e9-8965-32173a750aa5.png)
+
 ## Syncing settings
 
 There are a couple of ways to do this:
@@ -69,7 +79,7 @@ Navigate to files, classes, symbols and even settings with: <kbd>Shift</kbd> + <
 
 <kbd>OPTION</kbd> + <kbd>ENTER</kbd> to see the available quick-fixes.
 
-## My installed plugins
+## My after-market installed plugins
 
 To get the following list, navigate to <kbd>Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>Installed</kbd>, select all using <kbd>CMD</kbd> + <kbd>A</kbd> and copy using <kbd>CMD</kbd> + <kbd>C</kbd>:
 
@@ -82,64 +92,6 @@ PostCSS support (183.3795.1)
 QuickJump (4.3)
 Rainbow Brackets (5.16)
 String Manipulation (6.1.143.000.0)
-AngularJS (183.5912.23)
-ASP (0.1)
-CoffeeScript (183.5912.23)
-Copyright (8.1)
-CSS Support (183.5912.23)
-Cucumber.js (0.1)
-Dart (183.5912.23)
-Docker integration (183.5912.23)
-EditorConfig (183.5912.23)
-EJS (183.5912.23)
-File Watchers (183.5912.23)
-Gherkin (999.999)
-Git Integration (8.1)
-GitHub (183.5912.23)
-Haml (183.5912.23)
-Handlebars/Mustache (183.5912.23)
-HTML Tools (2.0)
-HTTP Client (183.5912.23)
-IDE Settings Sync (183.5912.23)
-IntelliJ Configuration Script (183.5912.23)
-IntelliLang (8.0)
-Java Server Pages (JSP) Integration (1.0)
-JavaScript Debugger (1.0)
-JavaScript Intention Power Pack (0.9.4)
-JavaScript Support (1.0)
-Karma (183.5912.23)
-Less support (183.5912.23)
-LiveEdit (183.5912.23)
-Markdown support (183.5912.23)
-Mercurial Integration (10.0)
-Meteor (183.5912.23)
-Node.js Remote Interpreter (183.5912.23)
-NodeJS (183.5912.23)
-Performance Testing (183.5912.23)
-PhoneGap/Cordova Plugin (183.5912.23)
-Polymer & Web Components (999.999)
-Prettier (183.5912.23)
-Pug (ex-Jade) (183.5912.23)
-Refactor-X (2.01)
-Remote Hosts Access (183.5912.23)
-Sass support (183.5912.23)
-Settings Repository (183.5912.23)
-Spy-js (183.5912.23)
-SSH Remote Run (0.1)
-Stylus support (999.999)
-Subversion Integration (1.1)
-Task Management (1.0)
-Terminal (0.1)
-TextMate bundles support (183.5912.23)
-Time Tracking (1.0)
-tslint (183.5912.23)
-UML Support (1.0)
-Vagrant (183.5912.23)
-Vue.js (183.5912.23)
-W3C Validators (2.0)
-XPathView + XSLT Support (4)
-YAML (183.5912.23)
-Yeoman (183.5912.23)
 ```
 
 ## Links
