@@ -8,7 +8,7 @@ To freeze credit reports, visit 3 major credit reporting sites:
 
 Create account and place freeze. Cost: $10.00.
 
-To temporarily un-freeze, create a PIN that you can remember (or use password app to store).
+To temporarily un-freeze, create a PIN that you can remember (I recommend using a password app, like [1password](https://1password.com/), to store all of this information).
 
 If you end up not being able to verify your identity, do this:
 
