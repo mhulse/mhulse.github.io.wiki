@@ -19,7 +19,7 @@ If you end up not being able to verify your identity, do this:
 The form is sensitive; I input the right information but kept getting:  
 
 > We are currently unable to service your request. Please try again later.
-
+>
 > To reach a human for freeze: 888-298-0045 (M-F).
 
 Alternatively, [automated phone system](https://help.equifax.com/app/answers/detail/a_id/159/~/placing-a-security-freeze): 1-800-685-1111
