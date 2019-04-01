@@ -40,4 +40,4 @@ Phone call ends with "we have placed a freeze; you will receive mail with PIN nu
 
 ---
 
-**Tip!** I recommend using a password app, like [1password](https://1password.com/), to store the PINs you created from the above steps. 1password also allows you to store PDFs and other documents and notes. I like to export my emails as PDFs to and save everything thing related to my credit freeze in my 1password “vault”.
+**Here’s a tip!** I recommend using a password app, like [1password](https://1password.com/), to store the PINs you created from the above steps. 1password also allows you to store PDFs and other documents and notes. I like to export my emails as PDFs to and save everything thing related to my credit freeze in my 1password “vault”.
