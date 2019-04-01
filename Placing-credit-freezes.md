@@ -8,7 +8,7 @@ To freeze credit reports, visit 3 major credit reporting sites:
 
 Create account and place freeze. Cost: $10.00.
 
-To temporarily un-freeze, create a PIN that you can remember (I recommend using a password app, like [1password](https://1password.com/), to store all of this information).
+To temporarily un-freeze, create a PIN that you can remember.
 
 If you end up not being able to verify your identity, do this:
 
@@ -37,3 +37,7 @@ Call instead: 1 (888) 397-3742
 Go through the prompts … You’ll need your ssn#, mmddyyy, addy, payment/credit card info.
 
 Phone call ends with "we have placed a freeze; you will receive mail with PIN number to un-freeze. Goodbye".
+
+---
+
+**Tip!** I recommend using a password app, like [1password](https://1password.com/), to store the PINs you created from the above steps. 1password also allows you to store PDFs and other documents and notes. I like to export my emails as PDFs to and save everything thing related to my credit freeze in my 1password “vault”.
