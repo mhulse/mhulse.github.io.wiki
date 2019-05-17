@@ -249,9 +249,9 @@ Edit the following to match your needs (for HTTP, comment-in the first block of 
   RewriteCond %{HTTP_HOST} ^www\.(.*)$ [NC]
   RewriteRule ^(.*)$ https://%1$1 [R=301,L]
   SSLEngine on
-  SSLCertificateKeyFile /var/www/ssls/example.com/example.com.key
+  SSLCertificateKeyFile /var/www/ssls/example.com/example_com.key
   SSLCertificateFile /var/www/ssls/example.com/example_com.crt
-  SSLCertificateChainFile /var/www/ssls/example.com/example.com.ca-bundle
+  SSLCertificateChainFile /var/www/ssls/example.com/example_com.ca-bundle
   SSLProtocol -ALL +TLSv1.2
   SSLHonorCipherOrder Off
   SSLCipherSuite ECDH+AESGCM:ECDH+CHACHA20:ECDH+AES256:ECDH+AES128:!aNULL:!SHA1
