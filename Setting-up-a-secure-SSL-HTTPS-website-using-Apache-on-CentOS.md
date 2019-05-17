@@ -267,6 +267,8 @@ Check your configuration files to make sure nothing is broken:
 $ apachectl configtest
 ```
 
+**Note:** If you have multiple sites on your server, you may need to replace the `*` value of `VirtualHost` for an actual IP address.
+
 [Restart Apache](https://httpd.apache.org/docs/2.4/programs/apachectl.html#options):
 
 ```bash
