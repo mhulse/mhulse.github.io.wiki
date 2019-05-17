@@ -130,10 +130,24 @@ During the checkout process, you will be asked to upload your CSR file.
 
 You will need to verify your identity via your choice of options:
 
-1. E-mail verificaiton (they will then email you and ask you to verify by clicking on a link)
+1. E-mail verification (they will then email you and ask you to verify by clicking on a link)
 1. Verification file (they will send you a `txt` file that you upload to the public directory of your website)
 
-Once the checkout process is complete, they will then email you the certificate.
+Once the checkout process is complete, you will receive a verification email.
+
+### Verification e-mail
+
+#### Link
+
+If you chose to verify via e-mail, click the link they send in the verification e-mail.
+
+#### Text file
+
+If you chose to verify your identity with a verification `txt` file, navigate to your site’s public root and create a `.well-known/pki-validation` directory. Move the validation `txt` file into this directory.
+
+After a while (30 mins or up to 12-24 hours) you will get an email letting you know that your site has been validated and they will provide a zip file containing the needed cert files.
+
+**At this point, you can delete the `.well-known` directory.**
 
 ### Setup certificate files
 
@@ -143,14 +157,6 @@ Once you get the zip file from ssls.com, move them to your web server and put th
 - `example_com.crt`
 - `example_com.csr`
 - `example_com.key`
-
-### Verification file
-
-If you chose to verify your identity with a verfication `txt` file, navigate to your site’s public root and create a `.well-known/pki-validation` directory. Move the validation `txt` file into this directory.
-
-After a while (30 mins or up to 12-24 hours) you will get an email letting you know that your site has been validated.
-
-Once validated, you can delete the `.well-known` directory.
 
 ### Checking to see if things worked
 
