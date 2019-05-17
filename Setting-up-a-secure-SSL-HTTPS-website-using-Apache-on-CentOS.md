@@ -50,9 +50,9 @@ If you are renewing your cert …
 Open your site’s `.conf` file and find these lines:
 
 ```apacheconf
-SSLCertificateKeyFile /var/www/ssls/example.com/example.com.key
-SSLCertificateFile /var/www/ssls/example.com/example_com.crt
-SSLCertificateChainFile /var/www/ssls/example.com/example.com.ca-bundle
+SSLCertificateKeyFile /var/www/ssls/example.com/STAR_example.com.key
+SSLCertificateFile /var/www/ssls/example.com/STAR_example_com.crt
+SSLCertificateChainFile /var/www/ssls/example.com/STAR_example.com.ca-bundle
 ```
 
 Next, generate a new CSR (if `openssl` does not work, try using the full path, `/usr/bin/openssl`):
