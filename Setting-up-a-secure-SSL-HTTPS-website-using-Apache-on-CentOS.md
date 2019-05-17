@@ -50,15 +50,15 @@ If you are renewing your cert …
 Open your site’s `.conf` file and find these lines:
 
 ```apacheconf
-SSLCertificateKeyFile /var/www/ssls/example.com/STAR_example.com.key
-SSLCertificateFile /var/www/ssls/example.com/STAR_example_com.crt
-SSLCertificateChainFile /var/www/ssls/example.com/STAR_example.com.ca-bundle
+SSLCertificateKeyFile /var/www/ssls/star.example.com/STAR_example.com.key
+SSLCertificateFile /var/www/ssls/star.example.com/STAR_example_com.crt
+SSLCertificateChainFile /var/www/ssls/star.example.com/STAR_example.com.ca-bundle
 ```
 
 Next, generate a new CSR (if `openssl` does not work, try using the full path, `/usr/bin/openssl`):
 
 ```bash
-$ openssl req -new -key /var/www/ssls/example.com/STAR_example_com.key -out STAR_example_com.csr
+$ openssl req -new -key /var/www/ssls/star.example.com/STAR_example_com.key -out STAR_example_com.csr
 You are about to be asked to enter information that will be incorporated
 into your certificate request.
 What you are about to enter is what is called a Distinguished Name or a DN.
