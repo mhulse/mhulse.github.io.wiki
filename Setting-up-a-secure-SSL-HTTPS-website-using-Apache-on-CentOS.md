@@ -1,5 +1,3 @@
-# Setting up a secure website using Apache on CentOS
-
 For this tutorial, I will be using a fictitious site called “example.com”.
 
 ## Registrar settings
