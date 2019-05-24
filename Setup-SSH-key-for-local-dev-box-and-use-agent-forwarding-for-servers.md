@@ -47,14 +47,20 @@ $ ssh-add ~/.ssh/id_rsa
 # $ ssh-add -K ~/.ssh/id_rsa
 ```
 
-Reversing the above process is easy:
+**Note:** REVERSING the above process is easy:
 
 ```bash
 # Remove a specific identity:
 $ ssh-add -d ~/.ssh/id_rsa
-# Remove all identities:
+# Remove all identities (i.e. cached keys):
 $ ssh-add -D
 $ rm ~/.ssh/id_rsa*
+```
+
+Check your saved keys:
+
+```bash
+$ ssh-add -l
 ```
 
 ## Copy SSH key
@@ -154,4 +160,5 @@ You can also copy an existing `id_rsa` _private key_ to a server; as long as the
 - [Authenticating to GitHub / Checking for existing SSH keys](https://help.github.com/articles/checking-for-existing-ssh-keys/)
 - [Generating a new SSH key and adding it to the ssh-agent](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/#platform-mac)
 - [Authenticating to GitHub / Working with SSH key passphrases](https://help.github.com/articles/working-with-ssh-key-passphrases/)
-- [Using SSH agent forwarding]()
+- [Using SSH agent forwarding](https://developer.github.com/v3/guides/using-ssh-agent-forwarding/)
+- [Multiple SSH Keys settings for different github account](https://gist.github.com/jexchan/2351996)
