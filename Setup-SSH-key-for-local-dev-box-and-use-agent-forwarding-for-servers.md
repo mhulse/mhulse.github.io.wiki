@@ -72,6 +72,9 @@ Or, if you don’t have `pbcopy`, just cat the file and copy the output manually
 Confirm that your own SSH key is set up and working:
 
 ```bash
+# GitHub:
+$ ssh -T git@github.com
+# Bitbucket:
 $ ssh -T git@bitbucket.com
 ```
 
