@@ -85,7 +85,7 @@ Useful commands (enter into `$ mysql` command prompt):
 # Create a database:
 > CREATE DATABASE dbname CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 # If database already exists, and you forgot to set the character set and collation:
-ALTER DATABASE dbname CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+> ALTER DATABASE dbname CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 
 # User permission for specific database:
 > GRANT SELECT, INSERT, DELETE ON dbname.* TO 'user'@'localhost';
