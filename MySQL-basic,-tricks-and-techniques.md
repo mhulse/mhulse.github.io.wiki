@@ -89,7 +89,8 @@ Useful commands (enter into `$ mysql` command prompt):
 > GRANT SELECT, INSERT, DELETE ON dbname.* TO 'user'@'localhost';
 
 # Another example:
-GRANT CREATE TEMPORARY TABLES,
+GRANT
+CREATE TEMPORARY TABLES,
 DELETE,
 EXECUTE,
 GRANT OPTION,
