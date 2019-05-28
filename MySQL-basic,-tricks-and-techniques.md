@@ -83,7 +83,7 @@ Useful commands (enter into `$ mysql` command prompt):
 # user@localhost would only allow access from localhost. 
 
 # Create a database:
-> CREATE DATABASE dbname;
+> CREATE DATABASE dbname CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 
 # User permission for specific database:
 > GRANT SELECT, INSERT, DELETE ON dbname.* TO 'user'@'localhost';
