@@ -17,6 +17,8 @@ $ sudo -i
 $ sudo -s
 # Invoke login shell after switching user (resets most environment variables, providing a clean base):
 $ sudo su -
+# … or:
+$ sudo su
 # Same as above, more explicit:
 $ sudo su - root
 # ... or, to switch to another user account:
