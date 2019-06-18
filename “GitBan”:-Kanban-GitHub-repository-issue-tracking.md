@@ -1,3 +1,5 @@
+## Multi-person example
+
 ### 1) Start with a GitHub repo:
 
 ![gitban-02](https://cloud.githubusercontent.com/assets/218624/5590870/44d66980-90f7-11e4-9aca-433a60445219.png)
