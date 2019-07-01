@@ -1,30 +1,29 @@
 ## Track all the connections to a DB
 
 > Here’s an example of the query I was using to track all the connections to a DB:
-
+>
 > ```sql
 > SELECT id, User, Host, Command 
 > FROM information_schema.processlist 
 > WHERE user='dbuser';
 > ```
-
+>
 > You could always do:
-
+>
 > ```sql
 > SELECT *
 > FROM information_schema.processlist;
 > ```
-
+>
 > or:
-
+>
 > ```sql
 > SHOW PROCESSLIST;
 > ```
-
+>
 > … if you just want to see everything.
 
-h/t @PatrickRBailey
-
+– **h/t [@PatrickRBailey](https://github.com/PatrickRBailey)**
 
 ## Dumping and importing from/to MySQL in an UTF-8 safe way
 
