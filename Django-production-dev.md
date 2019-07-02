@@ -1,6 +1,4 @@
-I'm on a [WebFaction](https://www.webfaction.com/?aid=10444) server, using Apache, mod_wsgi 4.2.8/Python 3.4
-
----
+~~I’m on~~ **(USED TO BE ON, they were bought by GoDaddy, so currently looking (July 2019) for new hosting … Probably do an Amazon box …)** a [WebFaction](https://www.webfaction.com/?aid=10444) server, using Apache, mod_wsgi 4.2.8/Python 3.4.
 
 ## WebFaction control panel setup
 
@@ -8,7 +6,7 @@ Follow these steps:
 
 * [WebFaction: Django mod_wsgi 4.2.8 Python 3.4](https://github.com/mhulse/mhulse.github.io/wiki/WebFaction:-Django-mod_wsgi-4.2.8-Python-3.4)
 
----
+## `virtualenv` and `virtualenvwrapper`
 
 **!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!**  
 **!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!**
@@ -17,8 +15,6 @@ Follow these steps:
 
 **!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!**  
 **!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!**
-
-## `virtualenv` and `virtualenvwrapper`
 
 First, ssh to server and clone repo:
 
@@ -91,26 +87,24 @@ Activate your virtualenv:
 $ workon repower
 ```
 
----
-
-### Clone git repo
+## Clone git repo
 
 ```bash
 $ cd ~/webapps/appname_root
 $ git clone git@bitbucket.org:user/repo.git
 ```
 
-### Default Django settings file
+## Default Django settings file
 
 * [Specify a default Django settings file using `pyvenv`](https://github.com/mhulse/mhulse.github.io/wiki/WebFaction-Django-Python-tips-notes#specify-a-default-django-settings-file-using-pyvenv)
 
-### IF USING BITBUCKET
+## IF USING BITBUCKET
 
 Do this:
 
 * [SSH key bitbucket](https://github.com/mhulse/mhulse.github.io/wiki/WebFaction-Django-Python-tips-notes#ssh-key-bitbucket)
 
-### Django project/app setup
+## Django project/app setup
 
 Navigate to your version controlled git-installed project and **enable your virtual environment**:
 
@@ -142,7 +136,7 @@ $ herr
 
 Keep this tab open and keep tabs on server errors as this will help you debug your setup.
 
-### Apache setup
+## Apache setup
 
 Server setup stuffs follow …
 
@@ -238,8 +232,6 @@ application = get_wsgi_application()
 
 Put the above in your project's `wsgi.py`.
 
-Restart Apache:
-
 Restart apache:
 
 ```bash
@@ -254,11 +246,9 @@ And it couldn't hurt to reload your profile:
 $ source ~/.bash_profile
 ```
 
-### Static files
+## Static files
 
----
-
-### THIS PART WAS COMPLETED IN ABOVE STEPS
+**THIS PART WAS COMPLETED IN ABOVE STEPS**
 
 Create a `Static only (no .htaccess)` app:
 
@@ -276,8 +266,6 @@ In your "common" or "base" settings file, use:
 STATIC_ROOT = join(dirname(dirname(SITE_ROOT)), 'repower_static')
 ```
 
----
-
 Next, run:
 
 ```bash
@@ -288,7 +276,7 @@ Boom!
 
 **Note:** You can use `--dry-run` to test `collectstatic` before anything gets copied.
 
-### Database
+## Database
 
 Assuming you already created that and have your `secrets.py` setup properly:
 
@@ -296,7 +284,7 @@ Assuming you already created that and have your `secrets.py` setup properly:
 $ python manage.py migrate
 ```
 
-### User
+## User
 
 Finally, create a super user so you can login to your admin:
 
@@ -306,7 +294,7 @@ $ python manage.py createsuperuser
 
 … and follow on-screen instructions.
 
-### Other?
+## Other?
 
 From here, it's a matter of pushing/pulling Git changes and running `$ python manage.py migrate appname` (on production) or `$ python manage.py makemigrations appname` (on local)!
 
