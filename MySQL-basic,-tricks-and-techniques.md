@@ -103,6 +103,11 @@ Useful commands (enter into `$ mysql` command prompt):
 # List mysql users:
 > SELECT User FROM mysql.user;
 
+# Drop a user:
+> DROP USER IF EXISTS user;
+# Drop multiple users:
+> DROP USER IF EXISTS user1, user2, user3;
+
 # Create a user:
 > CREATE USER 'user'@'localhost' IDENTIFIED BY 'password';
 
