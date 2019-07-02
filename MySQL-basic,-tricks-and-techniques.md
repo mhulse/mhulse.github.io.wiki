@@ -147,4 +147,7 @@ GRANT ALL PRIVILEGES ON foo_assessment_tool.* TO 'foo_user'@'%';
 # List tables in database:
 > USE dbname;
 > SHOW TABLES;
+
+# Drop/delete a database:
+> DROP DATABASE IF EXISTS family_talk;
 ```
