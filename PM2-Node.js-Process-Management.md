@@ -33,6 +33,9 @@ $ pm2 resurrect
 # To view running apps (should be root user, but may be others):
 $ pm2 list
 
+# See details of a process (0 = <process-name|process-id>):
+$ pm2 show 0
+
 # Remove app from PM2:
 $ pm2 delete site.com
 
