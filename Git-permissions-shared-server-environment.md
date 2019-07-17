@@ -1,3 +1,5 @@
+## Workflow example
+
 This is totally dependent on your organization, but here’s one example:
 
 - Create developer group (this is useful for non-Apache stuff).
@@ -5,7 +7,7 @@ This is totally dependent on your organization, but here’s one example:
 - Add user to apache, wheel and developer groups
 - Make group of repo developer (and owner can be any of the users in that group)
 
-## Git stuff:
+## Code example
 
 ```bash
 chgrp -R <group-name> <project_dir>/      # Change files and directories’ group
