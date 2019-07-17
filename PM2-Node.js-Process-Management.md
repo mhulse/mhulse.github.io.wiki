@@ -17,6 +17,8 @@ $ pm2 start server.js --name site.com --watch
 
 # Restart a node process by name:
 $ pm2 restart site.com
+# Restart process by id, and rename it:
+$ pm2 restart 3 --name new-name --watch
 
 # To save your list of running apps so they start when server gets restarted:
 $ pm2 save
