@@ -1,3 +1,33 @@
+## Clone and backup a database
+
+```bash
+# Use the `--no-data` flag if you just want the table structure.
+$ mysqldump -u root -p my_database -r /home/mhulse/my_database.sql
+```
+
+Open MySQL shell `mysql -u root -p` and:
+
+```mysql
+> CREATE DATABASE my_database_copy;
+> USE my_database_copy;
+> SOURCE /home/mhulse/my_database.20190716.sql;
+```
+
+Give an existing user access to the database:
+
+```mysql
+> GRANT ALL PRIVILEGES ON my_database_copy.* TO 'my_user'@'localhost';
+> FLUSH PRIVILEGES;
+```
+
+… or, create a new user:
+
+```mysql
+> CREATE USER 'my_user'@'localhost' IDENTIFIED BY 'some_password';
+> GRANT ALL PRIVILEGES ON my_database_copy.* TO 'new_my_user'@'localhost';
+> FLUSH PRIVILEGES;
+```
+
 ## Track all the connections to a DB
 
 > Here’s an example of the query I was using to track all the connections to a DB:
