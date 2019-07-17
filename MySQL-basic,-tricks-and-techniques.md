@@ -1,3 +1,29 @@
+## Show which database is currently in use
+
+Use `SELECT DATABASE();`. The default database when logging in to the MySQL shell is `NULL`.
+
+Example:
+
+```bash
+mysql> SELECT DATABASE();
++------------+
+| DATABASE() |
++------------+
+| NULL       |
++------------+
+1 row in set (0.00 sec)
+
+mysql> use mysql
+
+mysql> SELECT DATABASE();
++------------+
+| DATABASE() |
++------------+
+| mysql      |
++------------+
+1 row in set (0.00 sec)
+```
+
 ## Clone and backup a database
 
 ```bash
