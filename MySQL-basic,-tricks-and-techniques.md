@@ -1,3 +1,12 @@
+## Enter into mysql prompt
+
+In this case, `root` is the user:
+
+```bash
+$ mysql -u root -p
+# Probably no password if using root, so just hit return.
+```
+
 ## Show which database is currently in use
 
 Use `SELECT DATABASE();`. The default database when logging in to the MySQL shell is `NULL`.
@@ -52,6 +61,24 @@ Give an existing user access to the database:
 > CREATE USER 'my_user'@'localhost' IDENTIFIED BY 'some_password';
 > GRANT ALL PRIVILEGES ON my_database_copy.* TO 'new_my_user'@'localhost';
 > FLUSH PRIVILEGES;
+```
+
+## Temp backup table
+
+Using a temporary store of the old data in case your attempted update/insert business fails/introduces a bug:
+
+```sql
+# Creates a backup table with the same schema:
+> create table session_content_backup LIKE session_content
+# Copy the existing data over to the new backup table:
+> insert into session_content_backup SELECT * FROM session_content
+# Deletes the existing data, while preserving data in the backup:
+> truncate session_content
+#
+# DO YOUR UPDATE/INSERT here!
+#
+# Clean-up time:
+> drop table session_content_backup
 ```
 
 ## Track all the connections to a DB
@@ -112,24 +139,6 @@ $ scp ./output/2018-05-29-foo.sql <user>@111.11.111.11:/var/www/project/2018-05-
 $ 'mysql -h 111.11.111.11 -u <user> -p<password> -D <database_name>' -BAq < foo.sql > ./output/2018-05-29-foo.sql
 ```
 
-## Temp backup table
-
-Using a temporary store of the old data in case your attempted update/insert business fails/introduces a bug:
-
-```sql
-# Creates a backup table with the same schema:
-> create table session_content_backup LIKE session_content
-# Copy the existing data over to the new backup table:
-> insert into session_content_backup SELECT * FROM session_content
-# Deletes the existing data, while preserving data in the backup:
-> truncate session_content
-#
-# DO YOUR UPDATE/INSERT here!
-#
-# Clean-up time:
-> drop table session_content_backup
-```
-
 ## Dump and load sql
 
 ```bash
@@ -141,42 +150,56 @@ $ mysql -u root < dump.sql
 
 **Note:** `-p` = prompt for password (default, so this option may be omitted). For no prompt, you can include the password like using `-p<password>` (no space between the `-p` and `<`!) This also works: `--password=pass_val`.
 
-## Misc.
-
-Enter into mysql prompt using (in this case, `root` is the user):
-
-```bash
-$ mysql -u root -p
-# Probably no password if using root, so just hit return.
-```
-
-Useful commands (enter into `$ mysql` command prompt):
+## Import SQL
 
 ```mysql
-# List databases:
-> SHOW DATABASES;
+USE dbname;
+SET autocommit=0;
+source dbname.sql;
+COMMIT;
+```
 
-# List mysql users:
-> SELECT User FROM mysql.user;
+## List all databases
 
-# Drop a user:
-> DROP USER IF EXISTS user;
+```mysql
+SHOW DATABASES;
+```
+
+## Create a database
+
+```mysql
+CREATE DATABASE dbname CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+# If database already exists, and you forgot to set the character set and collation:
+ALTER DATABASE dbname CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+```
+
+## List mysql users
+
+```mysql
+SELECT User FROM mysql.user;
+```
+
+## Drop user(s)
+
+```mysql
+DROP USER IF EXISTS user;
 # Drop multiple users:
-> DROP USER IF EXISTS user1, user2, user3;
+DROP USER IF EXISTS user1, user2, user3;
+```
 
-# Create a user:
-> CREATE USER 'user'@'localhost' IDENTIFIED BY 'password';
+## Create a user
 
+```mysql
+CREATE USER 'user'@'localhost' IDENTIFIED BY 'password';
 # Note: user@% would allow access from all locations.
 # user@localhost would only allow access from localhost. 
+```
 
-# Create a database:
-> CREATE DATABASE dbname CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-# If database already exists, and you forgot to set the character set and collation:
-> ALTER DATABASE dbname CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+## User permissions
 
+```mysql
 # User permission for specific database:
-> GRANT SELECT, INSERT, DELETE ON dbname.* TO 'user'@'localhost';
+GRANT SELECT, INSERT, DELETE ON dbname.* TO 'user'@'localhost';
 
 # Another example:
 GRANT
@@ -195,19 +218,21 @@ ON foo_assessment_tool.* TO 'foo_user' @'localhost';
 GRANT ALL PRIVILEGES ON foo_assessment_tool.* TO 'foo_user'@'%';
 
 # When finished with permission changes:
-> FLUSH PRIVILEGES;
+FLUSH PRIVILEGES;
 
 # View grants:
-> SHOW GRANTS FOR 'user'@'localhost';
+SHOW GRANTS FOR 'user'@'localhost';
+```
 
-# Import SQL:
-> USE dbname;
-> SET autocommit=0; source dbname.sql; COMMIT;
+# List tables in database
 
-# List tables in database:
-> USE dbname;
-> SHOW TABLES;
+```mysql
+USE my_database;
+SHOW TABLES;
+```
 
-# Drop/delete a database:
-> DROP DATABASE IF EXISTS family_talk;
+## Drop/delete a database
+
+```mysql
+DROP DATABASE IF EXISTS my_database;
 ```
