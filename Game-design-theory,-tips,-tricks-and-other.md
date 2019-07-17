@@ -1,4 +1,6 @@
-## Notes from [Learn low poly modeling in blender for video games!](https://www.udemy.com/learn-low-poly-modeling-in-blender-for-video-games-in-1-hour), by John Bura.
+**Notes from [Learn low poly modeling in blender for video games!](https://www.udemy.com/learn-low-poly-modeling-in-blender-for-video-games-in-1-hour), by John Bura.**
+
+## General tips
 
 Aesthetic is the general look/feel of your level, model, scene or overall game.
 
