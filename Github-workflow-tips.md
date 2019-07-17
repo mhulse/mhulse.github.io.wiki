@@ -1,7 +1,7 @@
 **Last modified Jan 25, 2015**  
 Edited on July 17, 2019 to fix formatting
 
-**These notes are tailored for using [GitHub for Mac](http://mac.github.com/)**
+**Some of these notes are tailored for using [GitHub for Mac](http://mac.github.com/)**
 
 ## TOC
 
@@ -31,7 +31,7 @@ Edited on July 17, 2019 to fix formatting
 	- [How to check for changes on remote (origin) git repository?](Github-workflow-tips#q-how-to-check-for-changes-on-remote-origin-git-repository)
 	- [Q: How do I change a folder name in a repository that's a Git sub-module of another repository?](Github-workflow-tips#q-how-do-i-change-a-folder-name-in-a-repository-thats-a-git-sub-module-of-another-repository)
 
-## Quick links:
+## Quick links
 
 * [Using Git](https://help.github.com/categories/19/articles) / [GitHub Flavored Markdown](https://help.github.com/articles/github-flavored-markdown)
 * [10 Tips to Push Your Git Skills to the Next Level](http://www.sitepoint.com/10-tips-git-next-level/)
@@ -125,11 +125,11 @@ The nice thing about this workflow is that you can let your `master` branch be s
 
 It's pretty simple if you do it via a repo's **Branches** tab on the web; once there, just click on the **Compare** button.
 
-## Q: I'm using a Mac and [`.DS_Store`](http://en.wikipedia.org/wiki/.DS_Store) files suck, what should I do?
+## Q: I'm using a Mac and `.DS_Store` files suck, what should I do?
 
 **A:** Here's what I do:
 
-> If you don’t want OS X mucking up your Git repo with DS_Store files, you can set up a global ignore file. As per freshsauce, you simply execute the following two commands:
+> If you don’t want OS X mucking up your Git repo with [`.DS_Store`](http://en.wikipedia.org/wiki/.DS_Store) files, you can set up a global ignore file. As per freshsauce, you simply execute the following two commands:
 
 ```
 git config --global core.excludesfile ~/.gitignore
