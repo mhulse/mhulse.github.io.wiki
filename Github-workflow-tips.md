@@ -1,3 +1,8 @@
+**Last modified Jan 25, 2015**  
+Edited on July 17, 2019 to fix formatting
+
+## TOC
+
 - [Quick links](Github-workflow-tips#quick-links)
 - [How-to Q/A (using GitHub for Mac)](Github-workflow-tips#how-to-qa-using-github-for-mac)
 	- [What is a `gh-pages` branch and what does it do?](Github-workflow-tips#q-what-is-a-gh-pages-branch-and-what-does-it-do)
@@ -24,25 +29,21 @@
 	- [How to check for changes on remote (origin) git repository?](Github-workflow-tips#q-how-to-check-for-changes-on-remote-origin-git-repository)
 	- [Q: How do I change a folder name in a repository that's a Git sub-module of another repository?](Github-workflow-tips#q-how-do-i-change-a-folder-name-in-a-repository-thats-a-git-sub-module-of-another-repository)
 
----
-
-### Quick links:
+## Quick links:
 
 * [Using Git](https://help.github.com/categories/19/articles) / [GitHub Flavored Markdown](https://help.github.com/articles/github-flavored-markdown)
 * [10 Tips to Push Your Git Skills to the Next Level](http://www.sitepoint.com/10-tips-git-next-level/)
 
----
+## How-to Q/A (using [GitHub for Mac](http://mac.github.com/)):
 
-### How-to Q/A (using [GitHub for Mac](http://mac.github.com/)):
-
-##### Q: What is a `gh-pages` branch and what does it do?
+### Q: What is a `gh-pages` branch and what does it do?
 
 **A:** A `gh-pages` branch is the repo name that GitHub uses to publish the contents of your branch to the web.  
 For example: `http://registerguard.github.io/repo-name/demo/index.html`
 
 In other words, if you want to have GitHub host a demo page of your repo, **FROM** your repo (useing their servers), then you need to create a `gh-pages` branch on your repo (you'll also need create a website for your user/organization account in order for `gh-pages` to work ... see below).
 
-##### Q: How do I setup a website for my user or organization account?
+### Q: How do I setup a website for my user or organization account?
 
 **A:** That's pretty easy:
 
@@ -52,9 +53,7 @@ In other words, if you want to have GitHub host a demo page of your repo, **FROM
 1. Create new/publish a `gh-pages` branch, set it as the default (see below) and delete your `master` branch (optional, but only the `gh-pages` branch will be visible as a web page).
 1. After a few minutes you should be able to access your files via http://username.github.com or http://organization.github.com (depending on which one you setup).
 
----
-
-##### Q: I want my repository to have a `gh-pages` branch only!
+### Q: I want my repository to have a `gh-pages` branch only!
 
 **A:** You'll need to create a `gh-pages` branch and delete your `master` branch.
 
@@ -63,9 +62,7 @@ In other words, if you want to have GitHub host a demo page of your repo, **FROM
 1. Go to the repo's admin interface via the GitHub website and choose `gh-pages` as your default branch.
 1. Now you can safely delete the `master` branch using GitHub for Mac.
 
----
-
-##### Q: How do I keep my `master` branch and add a `gh-pages` branch that mirrors the `master` branch?
+### Q: How do I keep my `master` branch and add a `gh-pages` branch that mirrors the `master` branch?
 
 **A:** Here's how I do it:
 
@@ -76,9 +73,7 @@ http://registerguard.com/repo-name/some-folder/some-file.ext (for example).
 
 It's a manual process, but GitHub's mac UI makes it rather painless.
 
----
-
-##### Q: How do I tag my branch with a version number and "freeze" a commit for future downloads?
+### Q: How do I tag my branch with a version number and "freeze" a commit for future downloads?
 
 **A:** You'll have to do this via terminal:
 
@@ -110,9 +105,7 @@ More information on tagging here:
 * [Git Ready: Tagging](http://gitready.com/beginner/2009/02/03/tagging.html)
 * [2.6 Git Basics - Tagging](http://git-scm.com/book/en/Git-Basics-Tagging)
 
----
-
-##### Q: I'm constantly checking things in and out of my `master` branch... Is this out of the ordinary?
+### Q: I'm constantly checking things in and out of my `master` branch... Is this out of the ordinary?
 
 **A:** Short answer? No. Long answer?
 
@@ -124,9 +117,7 @@ Inspired by that article, I've opted to create a `develop` branch for repositori
 
 The nice thing about this workflow is that you can let your `master` branch be stable, and use your `develop` branch for the frequent check-in/outs. When you're ready to update `master` with the latest stable release, just merge `develop` into `master` and `master` into `gh-pages`.
 
----
-
-##### Q: How do I compare my `xxx` branch to my `yyy` branch???
+### Q: How do I compare my `xxx` branch to my `yyy` branch???
 
 **A:** There's some good info here:
 
@@ -134,9 +125,7 @@ The nice thing about this workflow is that you can let your `master` branch be s
 
 It's pretty simple if you do it via a repo's **Branches** tab on the web; once there, just click on the **Compare** button.
 
----
-
-##### Q: I'm using a Mac and [`.DS_Store`](http://en.wikipedia.org/wiki/.DS_Store) files suck, what should I do?
+### Q: I'm using a Mac and [`.DS_Store`](http://en.wikipedia.org/wiki/.DS_Store) files suck, what should I do?
 
 **A:** Here's what I do:
 
@@ -149,11 +138,9 @@ echo .DS_Store >> ~/.gitignore
 
 [How to globally ignore .DS_Store when using Git](http://www.aidanfindlater.com/how-to-globally-ignore-ds_store-when-using-git)
 
----
+### Q: How do I globally tell Git to ignore specific types of files?
 
-##### Q: How do I globally tell Git to ignore specific types of files?
-
-See `.DS_Store` comments above, then [read this](https://help.github.com/articles/ignoring-files).
+**A:** See `.DS_Store` comments above, then [read this](https://help.github.com/articles/ignoring-files).
 
 On OS X Mountain Lion, the `.gitignore_global` file is located here:
 
@@ -163,9 +150,7 @@ On OS X Mountain Lion, the `.gitignore_global` file is located here:
 
 **Note:** It's probably best to (also) add a `.gitignore` file to your repo; reasoning: You can't say for sure what type of setup someone has on the other end (i.e. someone forks your code and does a pull request). It's best just to include a `.gitignore` (and `.gitattributes`) and then you don't have to worry about rouge files. :)
 
----
-
-##### Q: How do I add a sidebar and/or footer to my WIKI pages?
+### Q: How do I add a sidebar and/or footer to my WIKI pages?
 
 **A:** Create pages named `_sidebar` and `_footer` (I think `_header` will work as well).
 
@@ -177,15 +162,11 @@ To edit these "special" pages, you can modify the URI directly, like so:
 
 Alternatively, when you go to edit any page in your WIKI, the `_sidebar` and `_footer` pages are available to edit at the bottom of the page.
 
----
-
-##### Q: What's your general workflow for branches?
+### Q: What's your general workflow for branches?
 
 **A:** I work on `develop` and when it's stable I'll merge it to `master` and then I'll merge `master` to `gh-pages`. Pretty simple. :)
 
----
-
-##### Q: How to create a "fresh" branch?
+### Q: How to create a "fresh" branch?
 
 **A:** Currently, you'll have to use terminal to do this.
 
@@ -218,9 +199,7 @@ Or, use GitHub for Mac to download the repo, follow the above instructions, remo
 
 [Official documentation here](https://help.github.com/articles/creating-project-pages-manually).
 
----
-
-##### Q: How do I generate git.io short url for repos?
+### Q: How do I generate git.io short url for repos?
 
 **A:** Use:
 
@@ -247,9 +226,7 @@ Location: http://git.io/t
 
 More [info here](https://github.com/blog/985-git-io-github-url-shortener).
 
----
-
-##### Q: Alternatives to the `master`/`develop` branch workflow mentioned above?
+### Q: Alternatives to the `master`/`develop` branch workflow mentioned above?
 
 **A:** Yes! I've seen some repos that use the `master` branch as their "unstable" repo, and they've got a "version" branch that's "stable".
 
@@ -261,17 +238,13 @@ In essence, this is the opposite of the workflow I'm using (where `master` branc
 
 The one drawback to my workflow is that my `gh-pages` branch is based on `master` (for demo purposes). I really wish there was a `gh-demo-pages` branch. :D
 
----
-
-##### Q: Can commit messages contain references to issues?
+### Q: Can commit messages contain references to issues?
 
 **A:** Yes! Just use #XX where "XX" is the issue number. This shortcut also works in issues themselves and their comments.
 
 **Note:** If you reference an issue number in a commit then that issue will get closed automatically.
 
----
-
-##### Q: How do I resolve merge conflicts?
+### Q: How do I resolve merge conflicts?
 
 **A:** Crack open terminal and run:
 
@@ -295,9 +268,7 @@ More info here:
 
 [How to resolve Git merge conflict](http://stackoverflow.com/a/9574423/922323)
 
----
-
-##### Q: How do I start a read-only repo on a server?
+### Q: How do I start a read-only repo on a server?
 
 **A:** Log onto your server and make sure `git` is installed:
 
@@ -343,9 +314,7 @@ $ git status
 
 ... does not apply to "read-only" repos.
 
----
-
-##### Q: I want to reference another repo from my repo ... How can I version control code inside of another repo?
+### Q: I want to reference another repo from my repo ... How can I version control code inside of another repo?
 
 **A:** Use git submodules!
 
@@ -362,9 +331,7 @@ Here's some quick tips:
 
 **Note:** You might consider using `https`, instead of `git@`, as the latter won't require authentication. Choose wisely. :)
 
----
-
-##### Q: How do I setup Brew (Mac) to be the default Git command/resource?
+### Q: How do I setup Brew (Mac) to be the default Git command/resource?
 
 **A:** Easy!
 
@@ -402,9 +369,7 @@ Now, start a new terminal session and run the above `$ git --version` and `$ whi
 
 See here for more [tips on using Brew](https://github.com/registerguard/registerguard.github.com/wiki/Brew-Node-NPM-Grunt-tips).
 
----
-
-##### Q: OMG! I've commited sensitive information to my repo/wiki, how can I undo????
+### Q: OMG! I've commited sensitive information to my repo/wiki, how can I undo????
 
 **A:** Yah, that sucks ...
 
@@ -442,9 +407,7 @@ The same/more info can be found here:
 
 [how to delete all commit history in github](http://stackoverflow.com/a/13716732/922323)
 
----
-
-##### Q: How to clone a specific branch?
+### Q: How to clone a specific branch?
 
 **A:** If you have `git` >= `1.7.10`:
 
@@ -454,9 +417,7 @@ $ git clone -b mybranch --single-branch git://sub.domain.com/repo.git
 
 [stackoverflow: Clone only one branch](http://stackoverflow.com/a/14930421/922323)
 
----
-
-##### Q: How to check for changes on remote (origin) git repository?
+### Q: How to check for changes on remote (origin) git repository?
 
 **A:** Some of these have been stated already, but these work well when used together:
 
@@ -489,9 +450,7 @@ $ git remote update && git status
 
 * [git: check if pull needed](http://stackoverflow.com/questions/3258243/git-check-if-pull-needed/3278427#3278427)
 
----
-
-##### Q: How do I change a folder name in a repository that's a Git sub-module of another repository?
+### Q: How do I change a folder name in a repository that's a Git sub-module of another repository?
 
 **A:**
 
@@ -502,5 +461,3 @@ $ git remote update && git status
 * Push back to GitHub.
 
 Done.
-
----
