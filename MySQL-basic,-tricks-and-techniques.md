@@ -224,7 +224,7 @@ FLUSH PRIVILEGES;
 SHOW GRANTS FOR 'user'@'localhost';
 ```
 
-# List tables in database
+## List tables in database
 
 ```mysql
 USE my_database;
