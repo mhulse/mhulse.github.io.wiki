@@ -1,8 +1,7 @@
-**Note to RG staff:** There's also some [Django tips found in our private "Tracker" repo's WIKI](https://github.com/registerguard/tracker/wiki).
+**Last modified: Jan 25, 2015**  
+Updated to fix formatting on July 17, 2019
 
----
-
-### How to delete template cache fragment
+## How to delete template cache fragment
 
 Navigate to your Django project.
 
@@ -31,9 +30,7 @@ True
 
 Done!
 
----
-
-### How to delete template cache fragment ([original version](https://docs.google.com/document/d/1n8BB0Nwscydi_druvUIhfqNt68o_S9MgY_mFbWUbYVo/edit?usp=sharing))
+## How to delete template cache fragment
 
 Kill the template fragment cache:
 
@@ -58,9 +55,8 @@ The hashlib argument below can be empty, i.e. ''
 True
 >>> cache.delete(cache_key)
 ```
----
 
-### Kill a page URL cache
+## Kill a page URL cache
 
 ```py
 >>> from django.core.cache import cache
@@ -79,9 +75,7 @@ True
 False
 ```
 
----
-
-### How to update a Django model
+## How to update a Django model
 
 1. Prepare your fixture:
 
@@ -108,6 +102,7 @@ False
 => DROP TABLE "dox_pagestatus" cascade;
 => DROP TABLE "dox_page" cascade;
 => COMMIT;
+```
 
  **Note:** We've found that it is best to add `cascade` at the end of each line/statement.
  
@@ -122,4 +117,3 @@ False
 That's it! You should have fresh data. Check you admin. If something went wrong, load the backup data and/or fix the fixture you were trying to import.
 
 If all goes well, you can `exit` from both windows.
-
