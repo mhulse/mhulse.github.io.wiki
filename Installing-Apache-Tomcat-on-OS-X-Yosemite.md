@@ -2,9 +2,7 @@ There’s a couple of solutions for local Apache Tomcat development on a Mac.
 
 **I prefer, and suggest, [option #3](#option-3-just-tomcat) below.**
 
----
-
-### Do this first!
+## Do this first!
 
 Though, before installation, install and setup Java.
 
@@ -29,11 +27,9 @@ Though, before installation, install and setup Java.
 
 The above steps apply to all options listed below.
 
----
+## Option #1: Bitnami’s Tomcat
 
-### Option #1: [Bitnami](https://bitnami.com/)’s Tomcat
-
-One advantage to using the Bitnami Tomcat installer is that it comes with:
+One advantage to using the [Bitnami](https://bitnami.com/) Tomcat installer is that it comes with:
 
 * Apache 2.4.10
 * Apache Tomcat 7.0.57
@@ -43,7 +39,7 @@ One advantage to using the Bitnami Tomcat installer is that it comes with:
 * PHP 5.4.34
 * PHPMyAdmin 4.2.9.1
 
-#### Installation instructions:
+### Installation instructions:
 
 1. [Download and install](https://bitnami.com/stack/tomcat/installer) the Bitnami “Tomcat 8.0.18-0 Dev (64-bit)” OS X installer (or, get the version that matches the version on the live server).
 1. Once installed, symlink your version-controlled JSP app to the `webapps` folder of the Tomcat installation. For example, I keep my repos in `~/github/organization-or-team`:
@@ -69,7 +65,7 @@ One advantage to using the Bitnami Tomcat installer is that it comes with:
 
 Check out the `README.txt` file at the root of Bitnami’s Tomcat install for more useful information.
 
-### Option #2: Homebrew
+## Option #2: Homebrew
 
 You can install Tomcat using [Homebrew](http://brew.sh/).
 
@@ -88,18 +84,18 @@ $ catalina stop
 $ catalina -h
 ```
 
-#### Complete installation instructions:
+### Complete installation instructions:
 
 * [[Installing Apache Tomcat using Homebrew on OS X Yosemite]]
 
-### Option #3: Just Tomcat
+## Option #3: Just Tomcat
 
 I consider this to be the best middle-ground option because:
 
 * It does not come with all of the overhead as the Bitnami installer.
 * It’s easier to edit core files, unlike the Homebrew option.
 
-#### Installation instructions:
+### Installation instructions:
 
 1. Make sure Java is installed and `JAVA_HOME` environment variable is available.
 1. Visit <http://tomcat.apache.org/>.
