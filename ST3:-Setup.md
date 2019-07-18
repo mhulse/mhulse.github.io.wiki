@@ -1,22 +1,22 @@
 _Note to ST2 users: [How can I uninstall Sublime Text 2 on Mac OS X 10.8?](http://www.sublimetext.com/forum/viewtopic.php?f=3&t=10390)_
 
-### [Official ST3 Docs](http://www.sublimetext.com/docs/3/)
-
-#### 1. Install!
+## 1. Install!
 
 Download [from here](http://www.sublimetext.com/3).
 
-#### 2. Get package control!
+## 2. Get package control!
 
 Download instructions [found here](https://sublime.wbond.net/installation).
 
-#### 3. [Enhance](https://github.com/titoBouzout/SideBarEnhancements/tree/st3) the sidebar!
+## 3. Enhance the sidebar!
+
+[Sidebar Enhancements](https://github.com/titoBouzout/SideBarEnhancements/tree/st3)
 
 1. Do: <kbd>Command</kbd> `+` <kbd>Shift</kbd> `+` <kbd>P</kbd>.
 2. Type <samp>install</samp> and select "**Package Control: Install Package**".
 3. Type <samp>sidebar</samp> and select "**SideBarEnhancements**".
 
-#### 4. Get [Soda](https://github.com/buymeasoda/soda-theme)!
+## 4. Get [Soda](https://github.com/buymeasoda/soda-theme)!
 
 1. Following the same steps from above ...
 1. Install the package "**Theme - Soda**".
@@ -24,7 +24,7 @@ Download instructions [found here](https://sublime.wbond.net/installation).
 1. Download and install Soda's [Syntax Highlighting Colour Schemes](https://github.com/buymeasoda/soda-theme#syntax-highlighting-colour-schemes).
 1. Restart ST3.
 
-#### Settings' goodness!
+## Settings’ goodness!
 
 Copy/paste/replace the contents of your settings file with:
 
@@ -118,7 +118,7 @@ Copy/paste/replace the contents of your settings file with:
 }
 ```
 
-#### 5. Modify theme!
+## 5. Modify theme!
 
 1. Do <kbd>Sublime Text</kbd> `>` <kbd>Preferences</kbd> `>` <kbd>Browse Packages...</kbd>.
 1. Open folder `User/`.
@@ -156,7 +156,7 @@ Copy/paste/replace the contents of your settings file with:
 </dict>
 ```
 
-#### Key bindings!
+## Key bindings!
 
 In <kbd>Preferences</kbd> `>` <kbd>Key Bindings - User</kbd>:
 
@@ -174,13 +174,12 @@ In <kbd>Preferences</kbd> `>` <kbd>Key Bindings - User</kbd>:
 ]
 ```
 
----
+## See also
 
-See also: [ST2: Setup](https://github.com/registerguard/registerguard.github.com/wiki/ST2%3A-Setup)
+[ST2: Setup](https://github.com/registerguard/registerguard.github.com/wiki/ST2%3A-Setup)
 
----
+### Links
 
-### Links:
-
+* [Official ST3 Docs](http://www.sublimetext.com/docs/3/)
 * [Sublime Text Config: The best way to configure sublime text.](http://eduardolopes.github.io/sublime-config/)
 * [Setting Up Sublime Text 3 for Full Stack Python Development](https://realpython.com/blog/python/setting-up-sublime-text-3-for-full-stack-python-development/)
