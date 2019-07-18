@@ -16,7 +16,9 @@ Download instructions [found here](https://sublime.wbond.net/installation).
 2. Type <samp>install</samp> and select "**Package Control: Install Package**".
 3. Type <samp>sidebar</samp> and select "**SideBarEnhancements**".
 
-## 4. Get [Soda](https://github.com/buymeasoda/soda-theme)!
+## 4. Get Soda
+
+[Soda](https://github.com/buymeasoda/soda-theme)!
 
 1. Following the same steps from above ...
 1. Install the package "**Theme - Soda**".
