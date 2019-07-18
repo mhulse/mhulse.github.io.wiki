@@ -4,7 +4,9 @@
 
 To freeze credit reports, visit 3 major credit reporting sites:
 
-### 1. [freeze.transunion.com](https://freeze.transunion.com)
+### 1. TransUnion
+
+**Visit:** [freeze.transunion.com](https://freeze.transunion.com)
 
 Create account and place freeze. Cost: $10.00.
 
@@ -14,7 +16,9 @@ If you end up not being able to verify your identity, do this:
 
 > Please contact us at (888) 909-8872 to initiate your security freeze transaction by phone.
 
-### 2. [freeze.equifax.com](https://www.freeze.equifax.com)
+### 2. Equifax
+
+**Visit:** [freeze.equifax.com](https://www.freeze.equifax.com)
 
 The form is sensitive; I input the right information but kept getting:  
 
@@ -24,7 +28,9 @@ The form is sensitive; I input the right information but kept getting:
 
 Alternatively, [automated phone system](https://help.equifax.com/app/answers/detail/a_id/159/~/placing-a-security-freeze): 1-800-685-1111
 
-### 3. [experian.com/freeze](http://www.experian.com/freeze)
+### 3. Experian
+
+**Visit:** [experian.com/freeze](http://www.experian.com/freeze)
 
 Click “Add a security freeze”.
 
