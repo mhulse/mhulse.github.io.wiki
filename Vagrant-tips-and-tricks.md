@@ -121,11 +121,11 @@ Alternatively, you can use [Transmit](https://panic.com/transmit/):
 
 … once you have the server connection saved, select it, and choose <kbd>Servers</kbd> > <kbd>Mount as Disk...</kbd>
 
-## Connect to VM MySQL using SSH tunnel and [MySQL Workbench](https://dev.mysql.com/downloads/workbench/)
+## Connect to VM MySQL using SSH tunnel and MySQL Workbench
 
 The following tip [found here](https://www.barrykooij.com/connect-mysql-vagrant-machine/#comment-86263).
 
-In Workbench (or any MySQL tool) select connection method (Standard TCP/IP over SSH).
+In [MySQL Workbench](https://dev.mysql.com/downloads/workbench/) (or any MySQL tool) select connection method (Standard TCP/IP over SSH).
 
 Port is usually `2222` for vagrant SSH:
 
