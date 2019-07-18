@@ -119,7 +119,7 @@ Install local Bower dependencies (via npm):
 $ npm run bower install
 ```
 
-### Belated TL;DR:
+**Belated TL;DR:**
 
 If you were to take the complete json files listed above, put them in `foo/`, then you could run:
 
