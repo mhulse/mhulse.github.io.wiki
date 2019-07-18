@@ -1,10 +1,12 @@
-# Note: I have noticed that the brew cask installation does not install the most recent versions of the apps; I have since uninstalled the cask versions and just downloaded the `dmg` installers from their respective download pages.
+## Notice!
 
-## Java bits:
+**I have noticed that the brew cask installation does not install the most recent versions of the apps; I have since uninstalled the cask versions and just downloaded the `dmg` installers from their respective download pages.**
+
+## Java bits
 
 - [[Java-sdkman-maven-gradle-(and-spring-boot)]]
 
-## Use Homebrew to install Android dev tools:
+## Use Homebrew to install Android dev tools
 
 ```bash
 $ brew cask install android-sdk
