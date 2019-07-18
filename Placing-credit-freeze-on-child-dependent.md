@@ -8,7 +8,7 @@ What follows is an incomplete work in progress …
 
 **Update July 2019:** I never ended up doing this as I don’t feel comfortable mailing my son’s documents to the various credit bureaus. :(
 
-## Guide
+## How-to guide
 
 > … you need to contact the three credit reporting agencies directly and ask them to create a credit report. And then immediately put a freeze on it. Equifax, TransUnion and Experian will create a file at your request and may charge a fee for the freeze based on your state.
 
