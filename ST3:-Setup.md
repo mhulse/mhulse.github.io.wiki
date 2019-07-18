@@ -180,7 +180,7 @@ In <kbd>Preferences</kbd> `>` <kbd>Key Bindings - User</kbd>:
 
 [ST2: Setup](https://github.com/registerguard/registerguard.github.com/wiki/ST2%3A-Setup)
 
-### Links
+## Links
 
 * [Official ST3 Docs](http://www.sublimetext.com/docs/3/)
 * [Sublime Text Config: The best way to configure sublime text.](http://eduardolopes.github.io/sublime-config/)
