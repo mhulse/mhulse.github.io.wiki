@@ -1,6 +1,6 @@
-## Install [Homebrew](https://brew.sh/)
+## Install Homebrew
 
-If it’s not already installed, install Homebrew:
+If it’s not already installed, install [Homebrew](https://brew.sh/):
 
 ```shellsession
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
