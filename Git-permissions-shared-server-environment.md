@@ -2,10 +2,10 @@
 
 This is totally dependent on your organization, but here’s one example:
 
-- Create developer group (this is useful for non-Apache stuff).
-- Add the apache user to developer group
-- Add user to apache, wheel and developer groups
-- Make group of repo developer (and owner can be any of the users in that group)
+- Create `developer` group (this is useful for non-Apache stuff)
+- Add the `apache` user to `developer` group
+- Add user(s) to `apache`, `wheel` and `developer` groups
+- Make the group of the repo `developer` (and owner can be any of the users in that group)
 
 ## Code example
 
