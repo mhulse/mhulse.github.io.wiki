@@ -1,4 +1,4 @@
-# June, 2017 update: [[Setup SSH key for local dev box and use agent forwarding for servers]]
+**June, 2017 update: [[Setup SSH key for local dev box and use agent forwarding for servers]]**
 
 ## Create/setup the key on your server:
 
