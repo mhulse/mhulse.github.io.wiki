@@ -13,5 +13,5 @@ Now you can quickly access local development files/servers on OS X from your And
 * http://10.1.10.185:8080 (my Tomcat server)
 * http://mhulse2.local:8080 (IBID)
 
-### SEE ALSO: [[Use SquidMan to access vhosts on Mac]]
+**SEE ALSO: [[Use SquidMan to access vhosts on Mac]]**
 
