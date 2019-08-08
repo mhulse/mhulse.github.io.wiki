@@ -41,8 +41,10 @@ $ pm2 show 0
 # Remove app from PM2:
 $ pm2 delete site.com
 
-# To view app error logs:
+# To view all app/process logs:
 $ pm2 log --lines 500
+# Or, view a specific app/process via process-name:
+$ pm2 logs site.com --lines 500
 
 # More information about a specific application:
 $ pm2 info site.com
