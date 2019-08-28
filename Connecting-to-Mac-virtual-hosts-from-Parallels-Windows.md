@@ -24,7 +24,7 @@ Edit the HOSTS file on the Windows side:
 
 Done!
 
-### Useful:
+**Useful:**
 
 * [Thread: Access Mac OS10.6 Virtual Hosts Using Parallels 5.0](http://forum.parallels.com/showthread.php?98075-Access-Mac-OS10-6-Virtual-Hosts-Using-Parallels-5-0&p=425529&viewfull=1#post425529)
 * [Changing your hosts file in Vista](http://geekswithblogs.net/thibbard/archive/2006/12/13/changingyourhostsfileinvista.aspx)
