@@ -2,7 +2,7 @@ Below are notes from the perspective of a Ruby noobie; I can't guarantee anythin
 
 ---
 
-### TL;DR:
+### TL;DR
 
 Assuming everything Ruby is installed:
 
@@ -51,6 +51,17 @@ $ \curl -L https://get.rvm.io | bash -s stable --ignore-dotfiles
 # on to the end of this command.
 ```
 
+Added the below to my `.bash_profile`:
+
+```bash
+# Add RVM to PATH for scripting:
+export PATH=${PATH}:$HOME/.rvm/bin
+
+if [[ -s $HOME/.rvm/scripts/rvm ]]; then
+  source $HOME/.rvm/scripts/rvm;
+fi
+```
+
 Upgrade RVM:
 
 ```bash
@@ -61,17 +72,6 @@ If you want the latest version of RVM (may not be stable):
 
 ```bash
 $ rvm get master
-```
-
-Added the below to my `.bash_profile`:
-
-```bash
-# Add RVM to PATH for scripting:
-export PATH=${PATH}:$HOME/.rvm/bin
-
-if [[ -s $HOME/.rvm/scripts/rvm ]]; then
-  source $HOME/.rvm/scripts/rvm;
-fi
 ```
 
 Test if everything is working:
