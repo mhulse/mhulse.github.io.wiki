@@ -12,9 +12,19 @@ Never add so much weight that your form is thrown off.
 
 - Hurdler Stretch (for knee)
 - Side Leg Raise
-- Neck lifts
+- Neck Lifts
 - Dead Bug Excercise
-- Plank core stabilization
+- Plank (core stabilization)
+
+### Optional
+
+- Side Stretch
+- Reach and Pull
+- Shoulder Circles
+- Shoulder Stretch
+- Calf Stretch
+- Thigh Stretch
+- Hamstring Stretch
 
 ## Everyday routine (optional as supersets)
 
@@ -100,3 +110,14 @@ Lie flat, slightly lift neck and roll head and chin towards chest; hold for as l
 Keep back straight and stick butt out and up in air. Keep bar over middle of feet and lift bar along body, pulling into crotch at end with some back curvature.
 
 When warming up with no weigths, don’t go all the way down (pretend like there’s weights on the bar).
+
+### Guidelines for stretching
+
+- Continue to breathe slowly and rhythmically
+- Stretch only to the point of mild tension
+- Move slowly when stretching and never bounce
+- Stretch daily to maintain good flexibility and range of motion
+- A “warm” muscle will stretch better than a “cold” muscle
+- Hold the stretch on big muscles (leg muscles) for at least 15 seconds
+- If anything hurts, **don’t do it!**
+
