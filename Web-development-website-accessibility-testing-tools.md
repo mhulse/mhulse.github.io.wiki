@@ -1,0 +1,52 @@
+# Website accessibility testing tools
+
+## axe
+
+> axe: Accessibility for Development Teams
+
+- [Marketing page](https://www.deque.com/axe/)
+- [Chrome installation page](https://chrome.google.com/webstore/detail/axe-web-accessibility-tes/lhdoppojpmngadmnindnejefpokejbdd?hl=en-US)
+
+To start testing for accessibility, open the browser’s Developer Tools, navigate to the aXe tab, and run an analysis on a webpage.
+
+## Accessibility Insights for Web
+
+> Accessibility Insights for Web helps developers quickly find and fix accessibility issues. Learn more about Accessibility Insights at <https://aka.ms/accessibilityinsights>
+
+- [Homepage](https://accessibilityinsights.io/)
+- [Chrome installation page](https://chrome.google.com/webstore/detail/accessibility-insights-fo/pbjjkligggfmakdaogkfomddhfmpjeni?hl=en)
+
+The default keyboard shortcut to launch Accessibility Insights for Web is <kbd>control</kbd> + <kbd>shift</kbd> + <kbd>K</kbd>.
+
+## Chrome Audits
+
+> The Audits panel is now powered by [Lighthouse](https://developers.google.com/web/tools/lighthouse). Lighthouse provides a comprehensive set of tests for measuring the quality of your web pages.
+
+- [DevTools Release Notes (Chrome 60 )](https://developers.google.com/web/updates/2017/05/devtools-release-notes#lighthouse)
+- [Lighthouse](https://github.com/GoogleChrome/lighthouse)
+
+**Run it:** Open Chrome DevTools, select the Audits panel, and hit "Run audits".
+
+## macOS VoiceOver
+
+> Every Mac is built with assistive technologies to support people who are blind or have low vision. The VoiceOver screen reader describes exactly what’s happening on your screen. Hover Text lets you instantly magnify a selection of text. And Display Accommodations support color blindness and other vision needs.
+
+- [Homepage](https://www.apple.com/accessibility/mac/vision/)
+- [WebAIM: Using VoiceOver to Evaluate Web Accessibility](https://webaim.org/articles/voiceover/)
+
+VoiceOver works best with Safari. If you try to use it with any other browser, it may work for some things, but not as consistently as with Safari.
+
+You must enable full keyboard accessibility before testing with Safari. Keyboard accessibility is NOT enabled by default on a Mac. Your accessibility and screen reader test results will be inaccurate if you do not enable keyboard accessibility in the following two places:
+
+1. **System Settings:** <kbd>Keyboard</kbd> > <kbd>Shortcuts</kbd> > <kbd>Full Keyboard Access</kbd> > <kbd>All controls</kbd>
+1. **Safari Settings:** <kbd>Advanced</kbd> > <kbd>Accessibility</kbd> > “Press Tab to highlight each item on a webpage”
+
+Once the above steps are complete, open a webpage in Safari and enable the VoiceOver utility using the <kbd>F5</kbd> key (if on laptop, you may need to hold <kbd>fn</kbd> + <kbd>command</kbd> + <kbd>F5</kbd>).
+
+The VoiceOver Activation keys (called **VO** keys) are <kbd>control</kbd> + <kbd>option</kbd>. These keys are used to access special VoiceOver commands and functions.
+
+Use the **VO** keys and the arrow keys to navigate the page.
+
+**See:** [VoiceOver User Guide](https://help.apple.com/voiceover/mac/)
+
+Disable the VoiceOver utility using the <kbd>F5</kbd> key.
