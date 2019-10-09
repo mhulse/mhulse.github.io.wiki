@@ -101,7 +101,7 @@ Never add so much weight that your form is thrown off.
 
 Don’t go past thighs parallel to floor. Keep knees over feet, and push thighs outward. Feet at 15º angles.
 
-### Dead Bug
+### Neck Lift
 
 Lie flat, slightly lift neck and roll head and chin towards chest; hold for as long as possible.
 
