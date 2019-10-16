@@ -15,6 +15,7 @@ Never add so much weight that your form is thrown off.
 - Neck Lifts
 - Dead Bug Exercise
 - Plank (core stabilization)
+- Dumbbell Lunge
 
 ### Optional
 
@@ -88,6 +89,7 @@ Never add so much weight that your form is thrown off.
 - [Standing Upright Row with a Curl Bar in 2 Options](https://youtu.be/9WqYx0E4Lbc)
 - [How to do the DEAD BUG: technique and common mistakes](https://youtu.be/2MdnSrFrks0)
 - [How to Perform the Deadlift for Growth (5 Mistakes You’re Probably Making)](https://youtu.be/ytGaGIn3SjE)
+- [How To: Dumbbell Stepping Lunge](https://youtu.be/D7KaRcUTQeE)
 
 ## Video Channels
 
