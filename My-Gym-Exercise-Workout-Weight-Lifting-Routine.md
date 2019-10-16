@@ -13,7 +13,7 @@ Never add so much weight that your form is thrown off.
 - Hurdler Stretch (for knee)
 - Side Leg Raise
 - Neck Lifts
-- Dead Bug Excercise
+- Dead Bug Exercise
 - Plank (core stabilization)
 
 ### Optional
@@ -89,11 +89,20 @@ Never add so much weight that your form is thrown off.
 - [How to do the DEAD BUG: technique and common mistakes](https://youtu.be/2MdnSrFrks0)
 - [How to Perform the Deadlift for Growth (5 Mistakes You’re Probably Making)](https://youtu.be/ytGaGIn3SjE)
 
+## Video Channels
+
+- [Mind Pump TV](https://www.youtube.com/channel/UChVak8_IyuqcErdf_jQUOHA)
+
+## Programs
+
+- [Jacked Street by Power Athlete](https://marketplace.trainheroic.com/#/team/Welbourn-Team-1430446861)
+
 ## Links
 
 - [Get Fully Shredded With This 30 Minute Bodyweight Circuit Workout](https://www.menshealth.com/fitness/a28451088/bodyweight-fat-burning-workout/)
 - [How to Build the Perfect Circuit Training Workout](https://www.shape.com/fitness/workouts/how-build-perfect-circuit-workout)
 - [5 Exercises for Healthy Hips](https://www.verywellhealth.com/exercises-for-healthy-hips-2696613)
+- [What Is a Superset and How Can You Put It In Your Workout?](https://www.shape.com/fitness/tips/superset-definition-superset-workout)
 
 ## Notes
 
