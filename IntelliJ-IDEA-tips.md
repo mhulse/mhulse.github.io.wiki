@@ -8,7 +8,7 @@ When you open a file, reveal it in the sidebar too.
 
 ![](https://user-images.githubusercontent.com/218624/68422602-5ea5e600-0155-11ea-85d1-bd4823cac835.png)
 
-Alternatively, you can use <kbd>Navigate</kbd> `>` <kbd>Select in...</kbd> `>` <kbd>Project View</kbd>
+Alternatively, you can use: <kbd>Navigate</kbd> `>` <kbd>Select in...</kbd> `>` <kbd>Project View</kbd>
 
 ### Sync settings to your JetBrains account
 
