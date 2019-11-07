@@ -16,8 +16,6 @@ Install [Fira Code](https://github.com/tonsky/FiraCode) on your system.
 
 ![](https://user-images.githubusercontent.com/218624/53663573-f2b0cc80-3c1a-11e9-9736-f466778375f8.png)
 
-dateLastAppLogin
-
 ### Gradle tool window
 
 <kbd>View</kbd> -> <kbd>Tool Windows</kbd> -> <kbd>Gradle</kbd>
