@@ -8,7 +8,7 @@ If you don’t have an `.editorconfig` setup (see below) you might want to adjus
 
 ![](https://user-images.githubusercontent.com/218624/68432587-9454ca00-0169-11ea-9d44-b62ff2aa9968.png)
 
-![](https://user-images.githubusercontent.com/218624/68432314-0e388380-0169-11ea-82e5-3bb8b882b30b.png)
+![](https://user-images.githubusercontent.com/218624/68432690-cc5c0d00-0169-11ea-9244-baf7f0dcef65.png)
 
 ### Autoscroll from source
 
