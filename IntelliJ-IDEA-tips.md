@@ -2,6 +2,14 @@
 
 ## General UI setup
 
+### Better/larger editor font
+
+Install [Fira Code](https://github.com/tonsky/FiraCode) on your system.
+
+- <kbd>IDE Settings</kbd> `>` <kbd>Editor</kbd> `>` <kbd>Font</kbd>
+
+![image](https://user-images.githubusercontent.com/218624/68420986-4da7a580-0152-11ea-9edb-a33f681a03aa.png)
+
 ### Wrap selection in parens/curly braces/etc.
 
 - <kbd>IDE Settings</kbd> `>` <kbd>Editor</kbd> `>` <kbd>General</kbd> `>` <kbd>Smart Keys</kbd> `>` <kbd>Surround selection on typing quote or brace</kbd>
