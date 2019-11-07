@@ -6,7 +6,7 @@
 
 If you don’t have an `.editorconfig` setup (see below) you might want to adjust these whitespace display/settings:
 
-![](https://user-images.githubusercontent.com/218624/68432441-48a22080-0169-11ea-8a71-ee7de393a3d3.png)
+![](https://user-images.githubusercontent.com/218624/68432587-9454ca00-0169-11ea-9d44-b62ff2aa9968.png)
 
 ![](https://user-images.githubusercontent.com/218624/68432314-0e388380-0169-11ea-82e5-3bb8b882b30b.png)
 
