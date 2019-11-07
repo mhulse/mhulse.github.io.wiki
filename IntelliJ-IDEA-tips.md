@@ -2,6 +2,14 @@
 
 ## General UI setup
 
+### Whitespace
+
+If you don’t have an `.editorconfig` setup (see below) you might want to adjust these whitespace display/settings:
+
+![](https://user-images.githubusercontent.com/218624/68432441-48a22080-0169-11ea-8a71-ee7de393a3d3.png)
+
+![](https://user-images.githubusercontent.com/218624/68432314-0e388380-0169-11ea-82e5-3bb8b882b30b.png)
+
 ### Autoscroll from source
 
 When you open a file, reveal it in the sidebar too.
