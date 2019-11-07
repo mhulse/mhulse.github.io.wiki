@@ -2,6 +2,14 @@
 
 ## General UI setup
 
+### Autoscroll from source
+
+When you open a file, reveal it in the sidebar too.
+
+![](https://user-images.githubusercontent.com/218624/68422602-5ea5e600-0155-11ea-85d1-bd4823cac835.png)
+
+Alternatively, you can use <kbd>Navigate</kbd> `>` <kbd>Select in...</kbd> `>` <kbd>Project View</kbd>
+
 ### Sync settings to your JetBrains account
 
 Enable this option via the <kbd>File</kbd> menu; login using your JetBrains account.
@@ -16,7 +24,7 @@ Install [Fira Code](https://github.com/tonsky/FiraCode) on your system.
 
 - <kbd>IDE Settings</kbd> `>` <kbd>Editor</kbd> `>` <kbd>Font</kbd>
 
-![image](https://user-images.githubusercontent.com/218624/68420986-4da7a580-0152-11ea-9edb-a33f681a03aa.png)
+![](https://user-images.githubusercontent.com/218624/68420986-4da7a580-0152-11ea-9edb-a33f681a03aa.png)
 
 ### Wrap selection in parens/curly braces/etc.
 
