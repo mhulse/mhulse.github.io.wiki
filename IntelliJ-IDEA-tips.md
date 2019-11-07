@@ -2,6 +2,14 @@
 
 ## General UI setup
 
+### Sync settings to your JetBrains account
+
+Enable this option via the <kbd>File</kbd> menu; login using your JetBrains account.
+
+![](https://user-images.githubusercontent.com/218624/68421603-6ebcc600-0153-11ea-8b1d-1dcd36a14b75.png)
+
+Note that you will have to select this option to login, and then select it again to enable it.
+
 ### Better/larger editor font
 
 Install [Fira Code](https://github.com/tonsky/FiraCode) on your system.
