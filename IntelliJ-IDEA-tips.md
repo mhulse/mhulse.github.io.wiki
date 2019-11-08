@@ -204,3 +204,7 @@ Hold down <kbd>COMMAND</kbd> to make whatever you’re hovering over clickable (
 ### Copy smart
 
 Copy class smartly using contextual menu and it will refactor the copied code contextually
+
+### Quickly navigate forwards and backwards
+
+<kbd>OPTION</kbd> + <kbd>COMMAND</kbd> + <kbd>LEFT ARROW</kbd> OR <kbd>RIGHT ARROW</kbd>
