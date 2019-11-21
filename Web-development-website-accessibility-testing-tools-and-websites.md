@@ -1,3 +1,12 @@
+## Web Developer browser extension.
+
+- [Chrome Web Store: Extensions > Web Developer](https://chrome.google.com/webstore/detail/web-developer/bfbameneiokkgbdmiekhjnmfkcnldhhm)
+
+Useful functions:
+
+1. Outline > Outline Tables (e.g. differentiate between “layout” and “data” tables)
+1. Miscellaneous > Linearize page (e.g. show page in DOM order to verify layout tables still have the correct reading order)
+
 ## Nu Html Checker
 
 - [Nu Html Checker Form](https://validator.w3.org/nu/)
