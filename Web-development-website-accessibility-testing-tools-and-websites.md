@@ -4,8 +4,8 @@
 
 Useful functions:
 
-1. Outline > Outline Tables (e.g. differentiate between “layout” and “data” tables)
-1. Miscellaneous > Linearize page (e.g. show page in DOM order to verify layout tables still have the correct reading order)
+1. <kbd>Outline</kbd> > <kbd>Outline Tables</kbd> (e.g. differentiate between “layout” and “data” tables)
+1. <kbd>Miscellaneous</kbd> > <kbd>Linearize page</kbd> (e.g. show page in DOM order to verify layout tables still have the correct reading order)
 
 ## Nu Html Checker
 
