@@ -1,4 +1,22 @@
-# Website accessibility testing tools
+## Nu Html Checker
+
+- [Nu Html Checker Form](https://validator.w3.org/nu/)
+- [About the Nu Html Checker](https://validator.w3.org/nu/about.html)
+
+Add the two bookmarklets to your browser bookmarks:
+
+- Check serialized DOM of current page
+- Check for WCAG 2.0 parsing compliance
+
+Run the first bookmarklet in the browser tab containing your target page. It will send the page’s DOM to the checker and show the results in a new browser tab.
+
+Run the second bookmarklet in the browser tab containing the checker results. It will filter the results to show only WCAG parsing errors.
+
+Examine the filtered results to verify that there are no errors related to:
+
+- Missing start or end tags
+- Duplicate attributes
+- Improper nesting of elements
 
 ## axe
 
