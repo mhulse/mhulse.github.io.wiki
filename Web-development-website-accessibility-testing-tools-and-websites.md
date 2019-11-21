@@ -1,4 +1,4 @@
-## Web Developer browser extension.
+## Web Developer browser extension
 
 - [Chrome Web Store: Extensions > Web Developer](https://chrome.google.com/webstore/detail/web-developer/bfbameneiokkgbdmiekhjnmfkcnldhhm)
 
