@@ -2,6 +2,10 @@
 
 ## General UI setup
 
+### zsh shell
+
+![](https://user-images.githubusercontent.com/218624/69764483-4823f680-1125-11ea-8265-d9d61b8d760c.png)
+
 ### Whitespace
 
 If you don’t have an `.editorconfig` setup (see below) you might want to adjust these whitespace display/settings:
