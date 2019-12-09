@@ -83,3 +83,7 @@ Use the **VO** keys and the arrow keys to navigate the page.
 **See:** [VoiceOver User Guide](https://help.apple.com/voiceover/mac/)
 
 Disable the VoiceOver utility using the <kbd>F5</kbd> key.
+
+## Links
+
+- [Accessibility Tips for Web Developers](https://dev.to/addyosmani/accessibility-tips-for-web-developers-4cn0)
