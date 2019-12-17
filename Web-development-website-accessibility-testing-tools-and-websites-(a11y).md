@@ -1,3 +1,9 @@
+## Text spacing bookmarklet
+
+> Users must be able to adjust text spacing with no loss of content or functionality.
+
+-[text spacing bookmarklet](https://www.html5accessibility.com/tests/tsbookmarklet.html)
+
 ## Colour Contrast Analyser
 
 > The Colour Contrast Analyser (CCA) helps you determine the legibility of text and the contrast of visual elements, such as graphical controls and visual indicators.
