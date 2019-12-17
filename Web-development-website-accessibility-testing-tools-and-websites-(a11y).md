@@ -2,7 +2,7 @@
 
 > Users must be able to adjust text spacing with no loss of content or functionality.
 
--[text spacing bookmarklet](https://www.html5accessibility.com/tests/tsbookmarklet.html)
+- [text spacing bookmarklet](https://www.html5accessibility.com/tests/tsbookmarklet.html)
 
 ## Colour Contrast Analyser
 
