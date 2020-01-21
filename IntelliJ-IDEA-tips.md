@@ -2,6 +2,12 @@
 
 ## Tips
 
+### Navigating to Action menu
+
+This is like Atom or VS Code’s “Command Palette”:
+
+<kbd>CMD</kbd> + <kbd>SHIFT</kbd> + <kbd>A</kbd>
+
 ### Killing test server process
 
 If your Jetty/other server doesn’t shut down properly, and you run into conflicting ports, then run `lsof -i:<port number>`; once process is found, use `kill -9 <process id>`
