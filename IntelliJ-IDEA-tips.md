@@ -1,5 +1,35 @@
 **See also:** [[macOS Java Android dev setup (Android Studio, Intellij Community Edition, etc.)]]
 
+## Tips
+
+### Killing test server process
+
+If your Jetty/other server doesn’t shut down properly, and you run into conflicting ports, then run `lsof -i:<port number>`; once process is found, use `kill -9 <process id>`
+
+### Contextual options
+
+Option + Enter for contextual options based selected context
+
+### Open file
+
+Hit <kbd>SHIFT</kbd> twice and search for file by typing its name.
+
+### Multi-select (like Atom/Sublime)
+
+<kbd>CTRL</kbd> + <kbd>G</kbd> or <kbd>SHIFT</kbd> + <kbd>CTRL</kbd> + <kbd>G</kbd> to multi-select
+
+### Jump to definition
+
+Hold down <kbd>COMMAND</kbd> to make whatever you’re hovering over clickable (if it’s a class, you can click to jump to that definition).
+
+### Copy smart
+
+Copy class smartly using contextual menu and it will refactor the copied code contextually
+
+### Quickly navigate forwards and backwards
+
+<kbd>OPTION</kbd> + <kbd>COMMAND</kbd> + <kbd>LEFT ARROW</kbd> OR <kbd>RIGHT ARROW</kbd>
+
 ## General UI setup
 
 ### zsh shell
@@ -182,33 +212,3 @@ Next, IDEA will process your new project and open the IDE window.
 1. Now you can run the project using the green “debug” or “run” icons:
 
     ![](https://user-images.githubusercontent.com/218624/45113784-22fe2f00-b100-11e8-8337-f47a2deb40a3.png)
-
-## Tips
-
-### Killing test server process
-
-If your Jetty/other server doesn’t shut down properly, and you run into conflicting ports, then run `lsof -i:<port number>`; once process is found, use `kill -9 <process id>`
-
-### Contextual options
-
-Option + Enter for contextual options based selected context
-
-### Open file
-
-Hit <kbd>SHIFT</kbd> twice and search for file by typing its name.
-
-### Multi-select (like Atom/Sublime)
-
-<kbd>CTRL</kbd> + <kbd>G</kbd> or <kbd>SHIFT</kbd> + <kbd>CTRL</kbd> + <kbd>G</kbd> to multi-select
-
-### Jump to definition
-
-Hold down <kbd>COMMAND</kbd> to make whatever you’re hovering over clickable (if it’s a class, you can click to jump to that definition).
-
-### Copy smart
-
-Copy class smartly using contextual menu and it will refactor the copied code contextually
-
-### Quickly navigate forwards and backwards
-
-<kbd>OPTION</kbd> + <kbd>COMMAND</kbd> + <kbd>LEFT ARROW</kbd> OR <kbd>RIGHT ARROW</kbd>
