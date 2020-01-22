@@ -5,7 +5,7 @@ $ curl -s "https://get.sdkman.io" | bash
 $ source ~/.sdkman/bin/sdkman-init.sh
 # Check available java versions:
 $ sdk list java
-$ sdk install java 8.0.181-oracle
+$ sdk install java 13.0.1-open
 $ sdk install gradle
 $ sdk install maven
 ```
