@@ -2,6 +2,10 @@
 
 ## Tips
 
+### Wrap selection in tag
+
+Make your selection and then: <kbd>CMD</cmd> + <kbd>M</kbd>
+
 ### Searching for things
 
 **Specifically, files:**
