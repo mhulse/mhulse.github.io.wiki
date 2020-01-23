@@ -4,7 +4,7 @@
 
 ### Wrap selection in tag
 
-Make your selection and then: <kbd>CMD</cmd> + <kbd>M</kbd>
+Make your selection and then: <kbd>CMD</kbd> + <kbd>M</kbd>
 
 ### Searching for things
 
