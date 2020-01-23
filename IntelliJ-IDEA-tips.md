@@ -32,6 +32,10 @@ This is like Atom or VS Code’s “Command Palette”:
 
 <kbd>CMD</kbd> + <kbd>SHIFT</kbd> + <kbd>A</kbd>
 
+**Bonus!** If you’re on a Mac, disable these system shortcuts:
+
+![](https://user-images.githubusercontent.com/218624/73020634-e4dbdb00-3dda-11ea-9b76-725d09cac01c.png)
+
 ### Killing test server process
 
 If your Jetty/other server doesn’t shut down properly, and you run into conflicting ports, then run `lsof -i:<port number>`; once process is found, use `kill -9 <process id>`
