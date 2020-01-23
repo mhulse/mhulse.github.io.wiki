@@ -2,6 +2,26 @@
 
 ## Tips
 
+### Searching for things
+
+**Specifically, files:**
+
+<kbd>SHIFT</kbd> + <kbd>CMD</kbd> + <kbd>O</kbd>
+
+**Files and folders:**
+
+Hit <kbd>SHIFT</kbd> twice and search for file or folder by typing its name.
+
+### Find and replace
+
+**Find:**
+
+<kbd>SHIFT</kbd> + <kbd>CMD</kbd> + <kbd>F</kbd>
+
+**Find and replace:**
+
+<kbd>SHIFT</kbd> + <kbd>CMD</kbd> + <kbd>R</kbd>
+
 ### Navigating to Action menu
 
 This is like Atom or VS Code’s “Command Palette”:
@@ -15,10 +35,6 @@ If your Jetty/other server doesn’t shut down properly, and you run into confli
 ### Contextual options
 
 Option + Enter for contextual options based selected context
-
-### Open file
-
-Hit <kbd>SHIFT</kbd> twice and search for file by typing its name.
 
 ### Multi-select (like Atom/Sublime)
 
