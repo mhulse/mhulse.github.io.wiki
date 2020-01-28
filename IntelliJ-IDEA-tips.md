@@ -46,7 +46,7 @@ Option + Enter for contextual options based selected context
 
 ### Multi-select (like Atom/Sublime)
 
-<kbd>CTRL</kbd> + <kbd>G</kbd> or <kbd>SHIFT</kbd> + <kbd>CTRL</kbd> + <kbd>G</kbd> to multi-select
+<kbd>CTRL</kbd> + <kbd>G</kbd> or <kbd>CTRL</kbd> + <kbd>CMD</kbd> + <kbd>G</kbd> to multi-select
 
 ### Jump to definition
 
