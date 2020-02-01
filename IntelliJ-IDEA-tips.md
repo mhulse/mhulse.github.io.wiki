@@ -2,6 +2,12 @@
 
 ## Tips
 
+### Move caret to top or bottom of open file
+
+You’ll have to remove the default <kbd>CMD</kbd> + <kbd>UP</kbd> and <kbd>CMD</kbd> + <kbd>DOWN</kbd> shortcuts.
+
+**See:** [Odd command + up arrow hotkey change](https://intellij-support.jetbrains.com/hc/en-us/community/posts/206608139-Odd-command-up-arrow-hotkey-change)
+
 ### Wrap selection in tag
 
 Make your selection and then: <kbd>CMD</kbd> + <kbd>M</kbd>
