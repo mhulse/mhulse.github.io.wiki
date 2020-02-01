@@ -2,6 +2,10 @@
 
 ## Tips
 
+### Move forwards or backwards through caret history
+
+<kbd>CMD</kbd> + <kbd>OPTION</kbd> + <kbd>LEFT</kbd> or <kbd>RIGHT</kbd>
+
 ### Move caret to top or bottom of open file
 
 You’ll have to remove the default <kbd>CMD</kbd> + <kbd>UP</kbd> and <kbd>CMD</kbd> + <kbd>DOWN</kbd> shortcuts.
