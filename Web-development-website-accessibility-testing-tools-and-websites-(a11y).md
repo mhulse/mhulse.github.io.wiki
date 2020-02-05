@@ -55,7 +55,7 @@ To start testing for accessibility, open the browser’s Developer Tools, naviga
 - [Homepage](https://accessibilityinsights.io/)
 - [Chrome installation page](https://chrome.google.com/webstore/detail/accessibility-insights-fo/pbjjkligggfmakdaogkfomddhfmpjeni?hl=en)
 
-The default keyboard shortcut to launch Accessibility Insights for Web is <kbd>control</kbd> + <kbd>shift</kbd> + <kbd>K</kbd>.
+The default keyboard shortcut to launch Accessibility Insights for Web is <kbd>CMD</kbd> + <kbd>SHIFT</kbd> + <kbd>K</kbd>.
 
 ## Chrome Audits
 
