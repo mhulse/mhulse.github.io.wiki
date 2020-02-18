@@ -1,5 +1,13 @@
 **See also:** [[macOS Java Android dev setup (Android Studio, Intellij Community Edition, etc.)]]
 
+## JetBrains Toolbox App
+
+I recommend using the [JetBrians Toolbox App](https://www.jetbrains.com/toolbox-app/) to manage your JetBrains apps (like IntelliJ IDEA).
+
+If not already using, you have to uninstall your existing version, and then install the toolbox. From there, you can choose JetBrains apps to install.
+
+There’s also a project management tab, which makes it easy to open and switch between projects.
+
 ## Tips
 
 ### Move forwards or backwards through caret history
