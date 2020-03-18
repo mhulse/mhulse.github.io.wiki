@@ -6,13 +6,13 @@ If **you** need to run different versions of Hugo, I highly recommend this appro
 
 Download desired Hugo releases from here: [gohugoio / hugo: releases](https://github.com/gohugoio/hugo/releases)
 
-## 2. Rename the executables to something easy to remember, for example:
+ename the executables to something easy to remember, for example:
 
 ![](https://user-images.githubusercontent.com/218624/77000472-b0395b00-6915-11ea-92ab-a6878717a16c.png)
 
 **Optional:** Run `ln -s hugo67e hugo` so you have a default `hugo` command.
 
-## 3. Add to your path
+## 2. Add to your path
 
 I put the above executables in `~/scripts`.
 
@@ -34,6 +34,6 @@ function reload() {
 }
 ```
 
-## 4. Run Hugo!
+## 3. Run Hugo!
 
 Now, you can use `hugo serve` or `hugo54 serve`.
