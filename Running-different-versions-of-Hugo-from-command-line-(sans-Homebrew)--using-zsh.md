@@ -6,7 +6,7 @@ If **you** need to run different versions of Hugo, I highly recommend this appro
 
 Download desired Hugo releases from here: [gohugoio / hugo: releases](https://github.com/gohugoio/hugo/releases)
 
-ename the executables to something easy to remember, for example:
+Rename the executables to something easy to remember, for example:
 
 ![](https://user-images.githubusercontent.com/218624/77000472-b0395b00-6915-11ea-92ab-a6878717a16c.png)
 
