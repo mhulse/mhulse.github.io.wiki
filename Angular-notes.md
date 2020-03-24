@@ -9,3 +9,10 @@
 > Use components to generate chunks of HTML code, and define them as custom HTML elements. Use directives to modify the behavior or the appearance of an existing HTML element, and use an attribute to activate the directive.
 >
 > – https://www.beyondjava.net/angular-components-non-standard-selectors
+
+- `#` = Template reference variable (declares DOM elements as variables: `<div #myDiv>blah</div>`)
+- `()` = Event binding
+- `[]` = Property binding
+- `[()]` = Two-way property binding
+- `{{ }}` = Interpolation
+- `*` = Structural directives
