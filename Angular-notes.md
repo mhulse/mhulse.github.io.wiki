@@ -10,6 +10,8 @@
 >
 > – https://www.beyondjava.net/angular-components-non-standard-selectors
 
+## Template syntax
+
 - `#` = Template reference variable (declares DOM elements as variables: `<div #myDiv>blah</div>`)
 - `()` = Event binding
 - `[]` = Property binding
