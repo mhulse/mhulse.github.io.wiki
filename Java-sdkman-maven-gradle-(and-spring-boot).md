@@ -10,13 +10,9 @@ $ sdk install gradle
 $ sdk install maven
 ```
 
-You may need to add this to your profile:
+You may need to add this to your profile (`.bash_profile` or `.zshrc` if using zsh):
 
 ```bash
-# Java
-# You may need to run:
-# $ java --request
-# and click “More Info…” to visit the Java Developer Kit download website.
 export JRE_HOME=$(/usr/libexec/java_home)
 export JAVA_HOME=$(/usr/libexec/java_home)
 ```
