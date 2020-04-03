@@ -22,4 +22,31 @@ If you see:
 
 ## Downgrading Java
 
+If you see:
+
+```
+$ gradle clean
+Starting a Gradle Daemon (subsequent builds will be faster)
+e: /Users/mhulse/…/settings.gradle.kts:3:18: Unresolved reference: BuildConfig
+FAILURE: Build failed with an exception.
+* Where:
+Settings file '/Users/mhulse/…/settings.gradle.kts' line: 3
+* What went wrong:
+Script compilation error:
+  Line 3:               maven { setUrl(BuildConfig.badgrMavenRepoUrl) }
+                           ^ Unresolved reference: BuildConfig
+1 error
+* Try:
+Run with --stacktrace option to get the stack trace. Run with --info or --debug option to get more log output. Run with --scan to get full insights.
+* Get more help at https://help.gradle.org
+```
+
+Try downgrading to a lesser Java version:
+
+1. Install a Java version manager, like sdkman: [[Java sdkman maven gradle (and spring boot)]]
+1. Check your current Java version: `$ java -version`
+1. Run `$ sdk list java` and then `$ sdk install java 12.0.2-open`
+1. Open IntelliJ project and set SDK path: <kbd>File</kbd> > <kbd>Project Structure…</kbd>
+ ![image](https://user-images.githubusercontent.com/218624/78409952-f0f4cd80-75bf-11ea-9327-f525213c9dc1.png)
+
 
