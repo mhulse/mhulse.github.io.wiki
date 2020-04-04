@@ -1,10 +1,14 @@
-## These screenshots via [@nqthqn](https://github.com/nqthqn)
+## Screenshot of preferences
+
+**Provided by [@nqthqn](https://github.com/nqthqn)** 👍 
 
 ![1](https://user-images.githubusercontent.com/218624/78461319-bef57100-767c-11ea-94ce-98610653d045.png)
 
 ![2](https://user-images.githubusercontent.com/218624/78461320-bf8e0780-767c-11ea-9fb2-a10fc74d09c6.png)
 
 ![3](https://user-images.githubusercontent.com/218624/78461321-c0269e00-767c-11ea-9a06-b8b2efec2965.png)
+
+## Notes
 
 > <kbd>SHIFT</kbd> + <kbd>COMMAND</kbd> + <kbd>V</kbd> interferes with paste without formatting into google docs (for example)
 >
