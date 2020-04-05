@@ -1,4 +1,4 @@
-For when I'm looking for ways to categorize or name CSS stuff.
+For when I'm looking for ways to categorize or name things related to code/programming/css:
 
 ### Police/Fire radio codes
 
