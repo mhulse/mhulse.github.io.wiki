@@ -12,7 +12,7 @@
 
 ![](https://user-images.githubusercontent.com/218624/78814980-6d066100-7984-11ea-85b3-a8b8651b065e.png)
 
-**Tests directories and files:**
+**Test directory and files:**
 
 ![](https://user-images.githubusercontent.com/218624/78816875-2bc38080-7987-11ea-972d-85a3f3dceb2d.png)
 
