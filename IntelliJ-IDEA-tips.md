@@ -2,13 +2,17 @@
 
 ## File Colors
 
+**Auto-generated files:**
+
+![](https://user-images.githubusercontent.com/218624/78818855-274c9700-798a-11ea-8909-668b43586b94.png)
+
 <kbd>Preferences</kbd> > <kbd>Appearance & Behavior</kbd> > <kbd>File Colors</kbd>
 
 **Ignored by VCS (e.g. `.gitignore` excluded files):**
 
 ![](https://user-images.githubusercontent.com/218624/78814980-6d066100-7984-11ea-85b3-a8b8651b065e.png)
 
-**Tests:**
+**Tests directories and files:**
 
 ![](https://user-images.githubusercontent.com/218624/78816875-2bc38080-7987-11ea-972d-85a3f3dceb2d.png)
 
