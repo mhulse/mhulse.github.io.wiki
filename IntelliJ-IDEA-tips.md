@@ -1,6 +1,6 @@
 **See also:** [[macOS Java Android dev setup (Android Studio, Intellij Community Edition, etc.)]]
 
-## Colors
+## File Colors
 
 <kbd>Preferences</kbd> > <kbd>Appearance & Behavior</kbd> > <kbd>File Colors</kbd>
 
