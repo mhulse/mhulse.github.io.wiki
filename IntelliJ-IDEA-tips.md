@@ -4,7 +4,7 @@
 
 **Auto-generated files:**
 
-![](https://user-images.githubusercontent.com/218624/78818855-274c9700-798a-11ea-8909-668b43586b94.png)
+![](https://user-images.githubusercontent.com/218624/78819067-7b577b80-798a-11ea-9363-1ed394a5c031.png)
 
 <kbd>Preferences</kbd> > <kbd>Appearance & Behavior</kbd> > <kbd>File Colors</kbd>
 
