@@ -4,9 +4,11 @@
 
 **April, 2020:** For some reason, Netflix episode numbers are one ahead of IMDB?
 
-- [Shore Leave](https://www.imdb.com/title/tt0708446/)
-- [The Galileo Seven](https://www.imdb.com/title/tt0708465/)
-- [Tomorrow Is Yesterday](https://www.imdb.com/title/tt0708484/)
+- [S1E15 Shore Leave](https://www.imdb.com/title/tt0708446/)
+- [S1E16 The Galileo Seven](https://www.imdb.com/title/tt0708465/)
+- [S1E19 Tomorrow Is Yesterday](https://www.imdb.com/title/tt0708484/)
+- [S1E22 Space Seed](https://www.imdb.com/title/tt0708447/) (A MUST SEE, especially if you want to watch [Star Trek II: The Wrath of Khan](https://en.wikipedia.org/wiki/Star_Trek_II:_The_Wrath_of_Khan)!!!!!)
+- [S1E23 A Taste of Armageddon](https://www.imdb.com/title/tt0708414/)
 
 ## The Office (USA)
 
