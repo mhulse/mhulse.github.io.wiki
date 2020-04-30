@@ -9,6 +9,7 @@
 - [S1E19 Tomorrow Is Yesterday](https://www.imdb.com/title/tt0708484/)
 - [S1E22 Space Seed](https://www.imdb.com/title/tt0708447/) (A MUST SEE, especially if you want to watch [Star Trek II: The Wrath of Khan](https://en.wikipedia.org/wiki/Star_Trek_II:_The_Wrath_of_Khan)!!!!!)
 - [S1E23 A Taste of Armageddon](https://www.imdb.com/title/tt0708414/)
+- [S1E28][The City on the Edge of Forever](https://www.imdb.com/title/tt0708455/)
 
 ## The Office (USA)
 
