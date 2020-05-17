@@ -1,3 +1,24 @@
+## Commands
+
+```
+tmux ls — list sessions
+tmux a 0 — attach to a running session (0 is target)
+mod v — split vertial (new pane)
+mod h - split horiz. (new pane)
+mod x - kill pane
+mod z - zoom in/out pane
+mod q - show pane numbers
+mod c - new window
+mod > - switch to next window
+mod < - switch to previous window
+mod w - list windows
+mod f - find window
+mod ? - list shortcuts
+mod r - reload config
+```
+
+## Resurrect
+
 https://github.com/tmux-plugins/tpm
 https://github.com/tmux-plugins/tmux-resurrect
 
