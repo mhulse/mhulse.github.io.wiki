@@ -11,6 +11,8 @@
 - [S1E23 A Taste of Armageddon](https://www.imdb.com/title/tt0708414/)
 - [S1E28 The City on the Edge of Forever](https://www.imdb.com/title/tt0708455/)
 
+… and then, season 2 starts to get a little lame around episode 7.
+
 ## The Office (USA)
 
 Season 3 and 4 in general is pretty damn good.
