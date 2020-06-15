@@ -1,6 +1,6 @@
 **SEE ALSO:** [[Stop junk (snail) mail!]]
 
-## How-to guide
+## How-to freeze my credit guide
 
 To freeze credit reports, visit 3 major credit reporting sites:
 
@@ -27,6 +27,25 @@ The form is sensitive; I input the right information but kept getting:
 > To reach a human for freeze: 888-298-0045 (M-F).
 
 Alternatively, [automated phone system](https://help.equifax.com/app/answers/detail/a_id/159/~/placing-a-security-freeze): 1-800-685-1111
+
+**I have found that Equifax’s credit freeze management forms are tricky; I’d suggest just calling and speaking to a human.**
+
+#### Change of address
+
+Include cover letter, indicate full name, current address, new address (they accept PO box addresses), phone number, and reason why sending documents (e.g. ”update current address on credit report”). You must include photo copies of:
+
+1. Drivers license 
+1. Any ID with SSN on it and a photo OR W2 form (SSN card)
+1. Any utility bill
+
+Fax: 1-888-826-0725
+
+… OR …
+
+Attn: Equifax Dispute Dept.
+PO Box 740256
+Atlanta Georgia
+30374-0256
 
 ### 3. Experian
 
