@@ -79,12 +79,6 @@ The default keyboard shortcut to launch Accessibility Insights for Web is <kbd>C
 
 VoiceOver works best with Safari. If you try to use it with any other browser, it may work for some things, but not as consistently as with Safari.
 
-You must enable full keyboard accessibility before testing with Safari:
-
-1. Open Safari Preferences.
-1. Select Advanced.
-1. In “Accessibility:”, check the box next to “Press Tab to highlight each item on a webpage”.
-
 Keyboard accessibility is NOT enabled by default on a Mac! Your accessibility and screen reader test results will be inaccurate if you do not enable keyboard accessibility in the following two places:
 
 1. **System Settings:** <kbd>Keyboard</kbd> > <kbd>Shortcuts</kbd> > <kbd>Full Keyboard Access</kbd> > <kbd>All controls</kbd>
