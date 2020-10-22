@@ -26,6 +26,10 @@ There’s also a project management tab, which makes it easy to open and switch 
 
 ## Tips
 
+### Recent Files
+
+<kbd>CMD</kbd> + <kbd>E</kbd>
+
 ### Move forwards or backwards through caret history
 
 <kbd>CMD</kbd> + <kbd>OPTION</kbd> + <kbd>LEFT</kbd> or <kbd>RIGHT</kbd>
