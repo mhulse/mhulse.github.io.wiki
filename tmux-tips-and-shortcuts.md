@@ -1,10 +1,8 @@
 ## Conf
 
+The tips in this document revolve around the mods made to tmux via the `.tmux.conf` found here:
+
 https://github.com/nqthqn/dotfiles
-
-## Cheat
-
-https://gist.github.com/MohamedAlaa/2961058
 
 ## Commands
 
@@ -39,3 +37,7 @@ prefix + Ctrl-r - restore
 ```
 
 More coming ...
+
+## Links
+
+- https://gist.github.com/MohamedAlaa/2961058
