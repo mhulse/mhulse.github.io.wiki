@@ -41,6 +41,10 @@ prefix + Ctrl-r - restore
 
 More coming ...
 
+## iTerm + tmux tips
+
+- [With tmux on OSX, how can I make command+k clear more gracefully?](https://superuser.com/a/1036168/201992)
+
 ## Links
 
 - https://gist.github.com/MohamedAlaa/2961058
