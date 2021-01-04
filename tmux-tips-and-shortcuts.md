@@ -24,6 +24,9 @@ mod f - find window
 mod ? - list shortcuts
 mod r - reload config
 mod t - rename window
+mod T - rename session
+mod ( - previous session
+mod ) - next session
 ```
 
 ## Resurrect
