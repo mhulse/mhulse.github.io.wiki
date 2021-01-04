@@ -2,6 +2,10 @@
 
 https://github.com/nqthqn/dotfiles
 
+## Cheat
+
+https://gist.github.com/MohamedAlaa/2961058
+
 ## Commands
 
 [![](https://user-images.githubusercontent.com/218624/82140670-4e964f80-97e5-11ea-8adb-1f0165651945.jpg)](https://user-images.githubusercontent.com/218624/82140670-4e964f80-97e5-11ea-8adb-1f0165651945.jpg)
