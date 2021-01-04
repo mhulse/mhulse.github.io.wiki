@@ -21,7 +21,7 @@ mod w - list windows
 mod f - find window
 mod ? - list shortcuts
 mod r - reload config
-mod :rename-window <new-name>
+mod t - rename window
 ```
 
 ## Resurrect
