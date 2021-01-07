@@ -8,6 +8,7 @@ $ sdk list java
 $ sdk install java 13.0.1-open
 $ sdk install gradle
 $ sdk install maven
+$ sdk install sbt
 ```
 
 You may need to add this to your profile (`.bash_profile` or `.zshrc` if using zsh):
