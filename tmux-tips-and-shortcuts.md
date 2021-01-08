@@ -10,7 +10,7 @@ https://github.com/nqthqn/dotfiles
 
 ```
 tmux ls — list sessions
-tmux a 0 — attach to a running session (0 is target)
+tmux a -t 0 — attach to a running session (0 is target)
 mod d - exit/detach from current tmux session (tmux detach also works)
 mod T - rename session
 mod ( - previous session
