@@ -11,22 +11,23 @@ https://github.com/nqthqn/dotfiles
 ```
 tmux ls — list sessions
 tmux a 0 — attach to a running session (0 is target)
-mod v — split vertial (new pane)
-mod h - split horiz. (new pane)
-mod x - kill pane
-mod z - zoom in/out pane
-mod q - show pane numbers
+mod d - exit/detach from current tmux session (tmux detach also works)
+mod T - rename session
+mod ( - previous session
+mod ) - next session
 mod c - new window
 mod > - switch to next window
 mod < - switch to previous window
 mod w - list windows
 mod f - find window
+mod t - rename window
+mod v — split vertial (new pane)
+mod h - split horiz. (new pane)
+mod x - kill pane
+mod z - zoom in/out pane
+mod q - show pane numbers
 mod ? - list shortcuts
 mod r - reload config
-mod t - rename window
-mod T - rename session
-mod ( - previous session
-mod ) - next session
 ```
 
 ## Resurrect
