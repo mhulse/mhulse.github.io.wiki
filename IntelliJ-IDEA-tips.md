@@ -110,6 +110,8 @@ Copy class smartly using contextual menu and it will refactor the copied code co
 
 ![](https://user-images.githubusercontent.com/218624/69764483-4823f680-1125-11ea-8265-d9d61b8d760c.png)
 
+If zsh has been installed via Homebrew: `/usr/local/bin/zsh`
+
 ### Whitespace
 
 If you don’t have an `.editorconfig` setup (see below) you might want to adjust these whitespace display/settings:
