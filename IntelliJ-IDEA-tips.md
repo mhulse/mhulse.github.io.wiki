@@ -26,6 +26,12 @@ There’s also a project management tab, which makes it easy to open and switch 
 
 ## Tips
 
+### Visual guides
+
+<kbd>Preferences</kbd> + <kbd>Code Style</kbd> + <kbd>General</kbd> > <kbd>Visual Guides</kbd>
+
+I use the value `36,72,144`, which is based on Python’s PEP 8 style guide’s “[Maximum Line Length](https://www.python.org/dev/peps/pep-0008/#maximum-line-length)”
+
 ### Recent Files
 
 <kbd>CMD</kbd> + <kbd>E</kbd>
