@@ -48,6 +48,10 @@ You’ll have to remove the default <kbd>CMD</kbd> + <kbd>UP</kbd> and <kbd>CMD<
 
 ### Wrap selection in tag
 
+![](https://user-images.githubusercontent.com/218624/105030427-a0dcdf80-5a08-11eb-994e-a95c8eda7c54.png)
+
+Note that by changing this mapped key, it will remove the existing (annoying) map of minimizing window to dock.
+
 Make your selection and then: <kbd>CMD</kbd> + <kbd>M</kbd>
 
 ### Searching for things
