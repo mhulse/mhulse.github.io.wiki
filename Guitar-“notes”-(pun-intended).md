@@ -27,21 +27,20 @@ Sharps and flats are the same things depending on how you look at a note. For ex
 * `B#`, `Cb`, `E#` and `Fb` do not exist
 * `B#` is essentially `C` (never refer to `C` as `Cb` or `B#`)
 
-Going up low `E` string (from 0/open to the 12th fret) would translate to:
+Playing each note up low `E` string (from 0/open to the 12th fret – _a full octave_) would translate to:
 
-| up | down |
-| :-: | :-: |
-
-1. `E` = open string
-1. `F` = 1st fret
-1. `F#` = 2nd fret
-1. `G` = 3rd fret
-1. `G#` = 4th fret
-1. `A` = 5th fret
-1. `A#` = 6th fret
-1. `B` = 7th fret
-1. `C` = 8th fret
-1. `C#` = 9th fret
-1. `D` = 10th fret
-1. `D#` = 11th fret
-1. `E` = 12th fret  
+fret | up | fret | down |
+| :-: | :-: | :-: | :-: |
+| 0 | `E` | 12 | `E`
+| 1 | `F` | 11 | Eb |
+| 2 | `F#` | 10 | D |
+| 3 | `G` | 9 | Db |
+| 4 | `G#` | 8 | C |
+| 5 | `A` | 7 | B |
+| 6 | `A#` | 6 | Bb |
+| 7 | `B` | 5 | A |
+| 8 | `C` | 4 | G |
+| 9 | `C#` | 3 | G |
+| 10 | `D` | 2 | Gb |
+| 11 | `D#` | 1 | F |
+| 12 | `E` | 0 | E |
