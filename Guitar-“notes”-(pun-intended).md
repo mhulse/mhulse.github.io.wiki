@@ -44,3 +44,13 @@ fret | up | fret | down |
 | 10 | `D` | 2 | `Gb` |
 | 11 | `D#` | 1 | `F` |
 | 12 | `E` | 0 | `E` |
+
+### Naturals
+
+Notes without sharps `♯` or flats `♭` are called “naturals“ `♮`: `A`, `B`, `C`, `D`, `E`, `F`, and `G`.
+
+*Rules:*
+
+1. 2 frets (i.e. whole-step) between A and B, C and D, F and G, and G and A (this is also true for sharps/flats: C# to D#).
+1. There is one fret between B and C, and E and F. 
+1. This 1 fret space is called a half-step (Ex. the distance between C# and D is a half-step.)
