@@ -52,5 +52,9 @@ Notes without sharps `♯` or flats `♭` are called “naturals“ `♮`: `A`, 
 *Rules:*
 
 1. 2 frets (i.e. whole-step) between A and B, C and D, F and G, and G and A (this is also true for sharps/flats: C# to D#).
-1. There is one fret between B and C, and E and F. 
+1. There is one fret between B and C, and E and F (i.e. there are no sharps or flats, just two naturals separated by a half-step).
 1. This 1 fret space is called a half-step (Ex. the distance between C# and D is a half-step.)
+
+## Links
+
+* [Guitar Notes: Everything a Beginner NEEDS to Know](https://acousticlife.tv/guitar-notes-for-beginners/)
