@@ -1,5 +1,13 @@
 **See also:** [[macOS Java Android dev setup (Android Studio, Intellij Community Edition, etc.)]]
 
+## Method Separators
+
+> In Preferences > Editor > General > Appearance, check the Show method separators box.
+>
+> Change the separator color: See Preferences > Editor > Color Scheme > General > Code > Method separator color > Foreground
+>
+> – [Draw lines between methods in code editor of IntelliJ](https://stackoverflow.com/a/52013182/922323)
+
 ## File Colors
 
 **Auto-generated files:**
