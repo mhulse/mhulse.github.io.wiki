@@ -6,6 +6,8 @@ $ source ~/.sdkman/bin/sdkman-init.sh
 # Check available java versions:
 $ sdk list java
 $ sdk install java 13.0.1-open
+# OR, install [AdoptOpenJDK LTS](https://adoptopenjdk.net/):
+$ sdk install java $(sdk list java | grep -o "11\.[0-9]*\.[0-9]*\.hs-adpt" | head -1)
 $ sdk install gradle
 $ sdk install maven
 $ sdk install sbt
