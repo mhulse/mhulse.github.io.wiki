@@ -9,9 +9,9 @@ https://github.com/nqthqn/dotfiles
 [![](https://user-images.githubusercontent.com/218624/82140670-4e964f80-97e5-11ea-8adb-1f0165651945.jpg)](https://user-images.githubusercontent.com/218624/82140670-4e964f80-97e5-11ea-8adb-1f0165651945.jpg)
 
 ```
-`tmux ls` — list sessions
-`tmux a -t <name-or-id-target-session>` — attach to a running session
-mod : `kill-session -t <name-or-id-target-session>` - deletes session
+tmux ls — list sessions
+tmux a -t <name-or-id-target-session> — attach to a running session
+mod : kill-session -t <name-or-id-target-session> - deletes session
 mod d - exit/detach from current tmux session (tmux detach also works)
 mod T - rename session
 mod ( - previous session
