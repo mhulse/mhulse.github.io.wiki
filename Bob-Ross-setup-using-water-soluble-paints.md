@@ -42,6 +42,16 @@ Bob Ross uses a standard 18" by 24" (3:4 ratio):
 * 30" x 40"
 * 36" x 48"
 
+## Mediums
+
+* [Artisan Water Mixable Oil Linseed Oil](https://www.dickblick.com/items/00459-2204)
+
+In order to replicate Bob’s “wet on wet” technique, just add linseed oil to the titanium white and use that as a base.
+
+## Cleanup
+
+If you stick with the water mixable linseed oil medium, you can just use dish soap and water.
+
 ## Resource links
 
 * [Bob Ross Tools & Colors](https://www.twoinchbrush.com/tools)
