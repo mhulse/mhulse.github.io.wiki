@@ -19,6 +19,31 @@ Titanium White                     | [Titanium White](https://www.dickblick.com/
 Van Dyke Brown                     | [Raw Umber](https://www.dickblick.com/items/00462-8073)
 Yellow Ochre                       | [Yellow Ochre](https://www.dickblick.com/items/00462-4043)
 
+## Brushes
+
+* [Background, Size 2"](https://www.dickblick.com/items/05231-1002)
+* [Fan Blender, Size 6](https://www.dickblick.com/items/05231-1006)
+* [Script Liner, Size 2](https://www.dickblick.com/items/05231-0000)
+
+## Palette Knives
+
+* [Painting Knife - 1" x 3 3/4"](https://www.dickblick.com/items/03116-0010)
+* [Painting Knife - 1 1/4" x 3 3/4"](https://www.dickblick.com/items/03116-0000)
+
+## Canvases
+
+Bob Ross uses a standard 18" by 24" (3:4 ratio):
+
+* 3" x 4"
+* 6" x 8"
+* 9" x 12"
+* 12" x 16"
+* 18" x 24"
+* 30" x 40"
+* 36" x 48"
+
 ## Resource links
 
+* [Bob Ross Tools & Colors](https://www.twoinchbrush.com/tools)
 * [What were the names of the colors Bob used to paint with?](https://www.reddit.com/r/HappyTrees/comments/2qxx1k/what_were_the_names_of_the_colors_bob_used_to/)
+* [Water mixable oils - in the style of the TV painters](http://donketchek.blogspot.com/2010/08/water-mixable-oils-in-style-of-tv.html)
