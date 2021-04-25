@@ -59,6 +59,20 @@ If you stick with the water mixable linseed oil medium, you can just use dish so
 * [KLOPFENSTEIN Art Equipment MFG.](https://www.klopfensteinart.com/)
 * [Pacific Arc Easels](https://www.pacificarc.us/products/easel-and-accessories/easels)
 
+## Artist tutorial videos
+
+* [Byron Pickering Art](https://www.youtube.com/user/pickeringart) (the best for painting the sea)
+* [Richard Robinson Studio](https://www.youtube.com/user/rvalentinorobinson)
+* [Andrew Tischler](https://www.youtube.com/c/AndrewTischlerArt) (great for learning about painting outdoors)
+* [Bill Cramer Art](https://www.instagram.com/billcramerart/)
+* [Janhendrik Dolsma](https://www.youtube.com/user/janhendrikdolsma)
+* [Steve Atkinson Fine Art](https://www.youtube.com/c/DrawPaintRepeat)
+* [Bill Davidson](https://www.billdavidson.biz/)
+* [Nial Adams](https://www.youtube.com/c/NialAdams)
+* [Alexander Art- The Home of Bill Alexander](https://www.youtube.com/c/AAlexanderArt)
+
+Thanks to [Neale Quenzel](http://www.artinthevalley.net/neale-quenzel.html) for all of the above artist links!
+
 ## Resource links
 
 * [Bob Ross Tools & Colors](https://www.twoinchbrush.com/tools)
