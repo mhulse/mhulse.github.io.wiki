@@ -56,6 +56,7 @@ If you stick with the water mixable linseed oil medium, you can just use dish so
 
 * [STRADA Easels](https://www.stradaeasel.com/collections/strada-easels)
 * [New Wave u.go Pochade Box](https://newwaveart.com/pages/shop-all-u-go-plein-air)
+* [KLOPFENSTEIN Art Equipment MFG.](https://www.klopfensteinart.com/)
 
 ## Resource links
 
