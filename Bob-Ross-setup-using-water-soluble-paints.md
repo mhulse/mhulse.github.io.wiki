@@ -52,6 +52,11 @@ In order to replicate Bob’s “wet on wet” technique, just add linseed oil t
 
 If you stick with the water mixable linseed oil medium, you can just use dish soap and water.
 
+## Easels
+
+* [STRADA Easels](https://www.stradaeasel.com/collections/strada-easels)
+* [New Wave u.go Pochade Box](https://newwaveart.com/pages/shop-all-u-go-plein-air)
+
 ## Resource links
 
 * [Bob Ross Tools & Colors](https://www.twoinchbrush.com/tools)
