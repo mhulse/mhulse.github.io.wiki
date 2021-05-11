@@ -13,7 +13,7 @@ There are several major paint manufacturers of water-mixable oil paints:
 * Daniel Smith
 * Reeves
 
->  Each brand seems to have its quirks. I use a mix of Max, Cobra, and Duo paints.
+>  Each brand seems to have its quirks. I use a mix of Max, Cobra, and Duo paints.  
 > — [Outdoor Painter: Working Out the Kinks of Water-Mixable Oils](https://www.outdoorpainter.com/working-out-the-kinks-of-water-mixable-oils/)
 
 Bob Ross Brand                     | Winsor & Newton Brand
