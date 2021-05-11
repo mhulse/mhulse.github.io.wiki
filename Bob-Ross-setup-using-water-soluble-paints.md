@@ -2,6 +2,20 @@ I have created a [wish list on Dick Blick](https://www.dickblick.com/lists/wishl
 
 ## Paints
 
+There are several major paint manufacturers of water-mixable oil paints:
+
+* [Grumbacher Max](https://www.dickblick.com/products/grumbacher-max-artists-water-miscible-oil-colors) — nice, great colors, but can be stiff
+* [Holbien Duo](https://www.dickblick.com/products/holbein-duo-aqua-water-soluble-oils/) — very nice, a bit more expensive
+* [Winsor & Newton Artisan](https://www.dickblick.com/products/winsor-newton-artisan-water-mixable-oil-paints/) — can be smelly, contains only “hue” colors, and has somewhat less pigment load, also can remain sticky when dry
+* [Royal Talens Cobra](https://www.dickblick.com/products/royal-talens-cobra-study-water-mixable-oil-colors/) — newer brand, very nice buttery consistency, yet some colors are “off” such as the too-pale cadmium yellows and a too-strident French ultramarine
+* Weber (sOil)
+* Lukas (Berlin)
+* Daniel Smith
+* Reeves
+
+>  Each brand seems to have its quirks. I use a mix of Max, Cobra, and Duo paints.
+> — [Outdoor Painter: Working Out the Kinks of Water-Mixable Oils](https://www.outdoorpainter.com/working-out-the-kinks-of-water-mixable-oils/)
+
 Bob Ross Brand                     | Winsor & Newton Brand
 :--------------------------------- | :--------------------
 Alizarin Crimson                   | [Permanent Alizarin Crimson](https://www.dickblick.com/items/00462-3393)
