@@ -27,6 +27,10 @@
 - [The Lights of Zetar](https://www.imdb.com/title/tt0708468/)
 - [The Way to Eden](https://www.imdb.com/title/tt0708482/)
 
+### Star Trek TNG
+
+- [S1E11 The Big Good-Bye](https://www.imdb.com/title/tt0708787/) (holodeck episode)
+
 ### The Office (USA)
 
 Season 3 and 4 in general is pretty damn good.
