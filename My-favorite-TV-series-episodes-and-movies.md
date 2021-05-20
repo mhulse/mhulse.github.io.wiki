@@ -30,6 +30,7 @@
 ### Star Trek TNG
 
 - [S1E11 The Big Good-Bye](https://www.imdb.com/title/tt0708787/) (holodeck episode)
+- [S1E12 Datalore](https://www.imdb.com/title/tt0708698/) (Data origins story)
 
 ### The Office (USA)
 
