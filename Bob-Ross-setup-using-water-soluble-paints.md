@@ -76,6 +76,7 @@ Note that these are easels and pochade boxes that I’ve found and appreciated:
 * [Pacific Arc Easels](https://www.pacificarc.us/products/easel-and-accessories/easels)
 * [Guerrilla Painter: Pochade Boxes](https://guerrillapainter.com/collections/pochade-boxes)
 * [LederEasel](https://www.ledereasel.com/)
+* [Artist Easels by Artristic](https://artristic.com/)
 
 ## Artist tutorial videos
 
@@ -88,6 +89,7 @@ Note that these are easels and pochade boxes that I’ve found and appreciated:
 * [Bill Davidson](https://www.billdavidson.biz/)
 * [Nial Adams](https://www.youtube.com/c/NialAdams)
 * [Alexander Art- The Home of Bill Alexander](https://www.youtube.com/c/AAlexanderArt)
+* [The Swing Easel: Rotating One-Arm Easel](https://www.etsy.com/listing/470056675/rotating-one-arm-easel-the-swing-easel)
 
 Thanks to [Neale Quenzel](http://www.artinthevalley.net/neale-quenzel.html) for all of the above artist links!
 
