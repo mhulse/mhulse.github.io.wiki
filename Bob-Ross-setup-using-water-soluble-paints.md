@@ -68,11 +68,14 @@ If you stick with the water mixable linseed oil medium, you can just use dish so
 
 ## Easels
 
+Note that these are easels and pochade boxes that I’ve found and appreciated:
+
 * [STRADA Easels](https://www.stradaeasel.com/collections/strada-easels)
 * [New Wave u.go Pochade Box](https://newwaveart.com/pages/shop-all-u-go-plein-air)
 * [KLOPFENSTEIN Art Equipment MFG.](https://www.klopfensteinart.com/)
 * [Pacific Arc Easels](https://www.pacificarc.us/products/easel-and-accessories/easels)
 * [Guerrilla Painter: Pochade Boxes](https://guerrillapainter.com/collections/pochade-boxes)
+* [LederEasel](https://www.ledereasel.com/)
 
 ## Artist tutorial videos
 
