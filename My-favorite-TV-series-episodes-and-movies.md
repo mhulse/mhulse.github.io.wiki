@@ -31,6 +31,16 @@
 
 - [S1E11 The Big Good-Bye](https://www.imdb.com/title/tt0708787/) (holodeck episode)
 - [S1E12 Datalore](https://www.imdb.com/title/tt0708698/) (Data origins story)
+- [Where No One Has Gone Before](https://www.imdb.com/title/tt0708842) (this one kinda sucks, but if you like Wesley, then this is a must see)
+- [Justice](https://www.imdb.com/title/tt0708739) (another classic Wesley story)
+- [Datalore](https://www.imdb.com/title/tt0708698) (must-see Data origins story)
+- [Coming of Age](https://www.imdb.com/title/tt0708690) (another Wesley story, but it’s worth watching as it ties in to the episode titled “Conspiracy“)
+- [Symbiosis](https://www.imdb.com/title/tt0708781) (fun meth head alien story)
+- [Skin Of Evil](https://www.imdb.com/title/tt0708776) (episode sucks, but must see as this is Tasha’s last episode as a regular)
+- [Conspiracy](https://www.imdb.com/title/tt0708691) (the most gruesome episode in TNG history)
+
+
+
 
 ### The Office (USA)
 
