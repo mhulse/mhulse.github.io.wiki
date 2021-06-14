@@ -79,7 +79,7 @@ Note that these are easels and pochade boxes that I’ve found and appreciated:
 * [Artist Easels by Artristic](https://artristic.com/)
 * [LederEasel](https://www.ledereasel.com/)
 
-## Artist tutorial videos
+## Artist tutorial links
 
 * [Byron Pickering Art](https://www.youtube.com/user/pickeringart) (the best for painting the sea)
 * [Richard Robinson Studio](https://www.youtube.com/user/rvalentinorobinson)
@@ -89,7 +89,7 @@ Note that these are easels and pochade boxes that I’ve found and appreciated:
 * [Steve Atkinson Fine Art](https://www.youtube.com/c/DrawPaintRepeat)
 * [Bill Davidson](https://www.billdavidson.biz/)
 * [Nial Adams](https://www.youtube.com/c/NialAdams)
-* [Alexander Art- The Home of Bill Alexander](https://www.youtube.com/c/AAlexanderArt)
+* [Alexander Art - The Home of Bill Alexander](https://www.youtube.com/c/AAlexanderArt)
 * [The Swing Easel: Rotating One-Arm Easel](https://www.etsy.com/listing/470056675/rotating-one-arm-easel-the-swing-easel)
 
 Thanks to [Neale Quenzel](http://www.artinthevalley.net/neale-quenzel.html) for all of the above artist links!
@@ -99,3 +99,4 @@ Thanks to [Neale Quenzel](http://www.artinthevalley.net/neale-quenzel.html) for 
 * [Bob Ross Tools & Colors](https://www.twoinchbrush.com/tools)
 * [What were the names of the colors Bob used to paint with?](https://www.reddit.com/r/HappyTrees/comments/2qxx1k/what_were_the_names_of_the_colors_bob_used_to/)
 * [Water mixable oils - in the style of the TV painters](http://donketchek.blogspot.com/2010/08/water-mixable-oils-in-style-of-tv.html)
+* [My Favorite Plein Air Easel and Palette](https://www.masteroilpainting.com/plein-air-easel-palette/)
