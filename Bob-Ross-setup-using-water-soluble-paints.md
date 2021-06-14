@@ -77,6 +77,7 @@ Note that these are easels and pochade boxes that I’ve found and appreciated:
 * [Guerrilla Painter: Pochade Boxes](https://guerrillapainter.com/collections/pochade-boxes)
 * [LederEasel](https://www.ledereasel.com/)
 * [Artist Easels by Artristic](https://artristic.com/)
+* [LederEasel](https://www.ledereasel.com/)
 
 ## Artist tutorial videos
 
