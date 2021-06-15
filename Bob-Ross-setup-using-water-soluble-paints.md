@@ -1,6 +1,13 @@
-I have created a [wish list on Dick Blick](https://www.dickblick.com/lists/wishlist/3RDB128KGFD6W/publicview/) to make it easy to purchase everything.
+Documenting art supplies, tips and techniques one could use in order to replicate Bob Ross painting style using water soluable oil paints.
+
+## Tips
+
+* In order to replicate Bob’s “wet on wet” technique, just add linseed oil to the titanium white and use that as a base.
+* If you stick with the water mixable linseed oil medium, you can just use dish soap and water.
 
 ## Paints
+
+### Brands
 
 There are several major paint manufacturers of water-mixable oil paints:
 
@@ -15,6 +22,10 @@ There are several major paint manufacturers of water-mixable oil paints:
 
 >  Each brand seems to have its quirks. I use a mix of Max, Cobra, and Duo paints.  
 > — [Outdoor Painter: Working Out the Kinks of Water-Mixable Oils](https://www.outdoorpainter.com/working-out-the-kinks-of-water-mixable-oils/)
+
+* **Note:** “Hue” paints are cheaper than the non-hue paints! A hue indicates a color that is made up of different pigments than the original. Even being made up of different components, hues are very close to the true color.
+
+### Winsor & Newton Artisan
 
 Bob Ross Brand                     | Winsor & Newton Brand
 :--------------------------------- | :--------------------
@@ -33,18 +44,42 @@ Titanium White                     | [Titanium White](https://www.dickblick.com/
 Van Dyke Brown                     | [Raw Umber](https://www.dickblick.com/items/00462-8073)
 Yellow Ochre                       | [Yellow Ochre](https://www.dickblick.com/items/00462-4043)
 
-* **Note:** “Hue” paints are cheaper than the non-hue paints! A hue indicates a color that is made up of different pigments than the original. Even being made up of different components, hues are very close to the true color.
+**Medium:** [Artisan Water Mixable Oil Linseed Oil](https://www.dickblick.com/items/00459-2204)
 
-## Brushes
+**Wishlist:** [Winsor & Newton Artisan Water Soluble Oil Paint Supplies](https://www.dickblick.com/lists/wishlist/3RDB128KGFD6W/publicview/) via Dick Blick
+
+### Holbien Duo
+
+Bob Ross Brand                     | Holbien Duo
+:--------------------------------- | :--------------------
+Alizarin Crimson                   | [Alizarin Crimson](https://www.dickblick.com/items/00494-3063)
+Burnt Umber                        | [Burnt Umber](https://www.dickblick.com/items/00494-8053)
+Cadmium Yellow                     | [Cadmium Yellow](https://www.dickblick.com/items/00494-4203)
+Dark Sienna                        | [Burnt Sienna](https://www.dickblick.com/items/00494-8043)
+Indian Yellow                      | [Indian Yellow](https://www.dickblick.com/items/00494-4743)
+Midnight Black                     | [Ivory Black Hue](https://www.dickblick.com/items/00494-2263)
+Permanent/Bright Red               | [Cadmium Red](https://www.dickblick.com/items/00494-3333)
+Phthalo Blue                       | [Phthalo Blue](https://www.dickblick.com/items/00494-5213)
+Phthalo Green                      | [Phthalo Green](https://www.dickblick.com/items/00494-7803)
+Prussian Blue                      | [Prussian Blue](https://www.dickblick.com/items/00494-5223)
+Sap Green                          | [Sap Green](https://www.dickblick.com/items/00494-7093)
+Titanium White                     | [Titanium White](https://www.dickblick.com/items/00494-1025)
+Van Dyke Brown                     | [Raw Umber](https://www.dickblick.com/items/00494-8073)
+Yellow Ochre                       | [Yellow Ochre](https://www.dickblick.com/items/00494-4043)
+
+**Medium:** [Holbein Duo Aqua Linseed Oil](https://www.dickblick.com/items/00494-0002)
+
+**Wishlist:** [Holbein Duo Aqua Water Soluble Oil Paints](https://www.dickblick.com/lists/wishlist/T3D2HTU1GUEQE/publicview/)
+
+## Brushes & Palette Knives
 
 * [Background, Size 2"](https://www.dickblick.com/items/05231-1002)
 * [Fan Blender, Size 6](https://www.dickblick.com/items/05231-1006)
 * [Script Liner, Size 2](https://www.dickblick.com/items/05231-0000)
-
-## Palette Knives
-
 * [Painting Knife - 1" x 3 3/4"](https://www.dickblick.com/items/03116-0010)
 * [Painting Knife - 1 1/4" x 3 3/4"](https://www.dickblick.com/items/03116-0000)
+
+**Wishlist:** [Brushes & Palette Knives](https://www.dickblick.com/lists/wishlist/RRB2JH1FGCFAE/publicview/)
 
 ## Canvases
 
@@ -57,16 +92,6 @@ Bob Ross uses a standard 18" by 24" (3:4 ratio):
 * 18" x 24"
 * 30" x 40"
 * 36" x 48"
-
-## Mediums
-
-* [Artisan Water Mixable Oil Linseed Oil](https://www.dickblick.com/items/00459-2204)
-
-In order to replicate Bob’s “wet on wet” technique, just add linseed oil to the titanium white and use that as a base.
-
-## Cleanup
-
-If you stick with the water mixable linseed oil medium, you can just use dish soap and water.
 
 ## Easels
 
@@ -94,7 +119,7 @@ Note that these are easels and pochade boxes that I’ve found and appreciated:
 * [Alexander Art - The Home of Bill Alexander](https://www.youtube.com/c/AAlexanderArt)
 * [The Swing Easel: Rotating One-Arm Easel](https://www.etsy.com/listing/470056675/rotating-one-arm-easel-the-swing-easel)
 
-Thanks to [Neale Quenzel](http://www.artinthevalley.net/neale-quenzel.html) for all of the above artist links!
+_Thanks to [Neale Quenzel](http://www.artinthevalley.net/neale-quenzel.html) for all of the above artist links!_
 
 ## Resource links
 
