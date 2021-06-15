@@ -107,6 +107,7 @@ Note that these are easels and pochade boxes that I’ve found and appreciated:
 * [LederEasel](https://www.ledereasel.com/)
 * [American Easel: Solid Oak Professional](https://americaneasel.com/solidoakprofessional.aspx)
 * [Soltek Easel 2.0](https://soltekarts.com/) (not out yet, but could be a contender)
+* [COULTER EASEL](https://www.artboxandpanel.com/collections/16679)
 
 ## Artist tutorial links
 
