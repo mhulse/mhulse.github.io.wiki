@@ -110,6 +110,7 @@ Note that these are easels and pochade boxes that I’ve found and appreciated:
 * [COULTER EASEL](https://www.artboxandpanel.com/collections/16679)
 * [Take It Easel](https://www.takeiteasel.com/)
 * [The Daytripper](https://www.prolificpainter.com/)
+* [En Plein Air Pro](https://enpleinairpro.com/)
 
 ## Artist tutorial links
 
