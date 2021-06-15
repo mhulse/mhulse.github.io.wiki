@@ -109,6 +109,7 @@ Note that these are easels and pochade boxes that I’ve found and appreciated:
 * [Soltek Easel 2.0](https://soltekarts.com/) (not out yet, but could be a contender)
 * [COULTER EASEL](https://www.artboxandpanel.com/collections/16679)
 * [Take It Easel](https://www.takeiteasel.com/)
+* [The Daytripper](https://www.prolificpainter.com/)
 
 ## Artist tutorial links
 
