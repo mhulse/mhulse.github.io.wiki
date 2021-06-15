@@ -33,6 +33,8 @@ Titanium White                     | [Titanium White](https://www.dickblick.com/
 Van Dyke Brown                     | [Raw Umber](https://www.dickblick.com/items/00462-8073)
 Yellow Ochre                       | [Yellow Ochre](https://www.dickblick.com/items/00462-4043)
 
+* **Note:** “Hue” paints are cheaper than the non-hue paints! A hue indicates a color that is made up of different pigments than the original. Even being made up of different components, hues are very close to the true color.
+
 ## Brushes
 
 * [Background, Size 2"](https://www.dickblick.com/items/05231-1002)
