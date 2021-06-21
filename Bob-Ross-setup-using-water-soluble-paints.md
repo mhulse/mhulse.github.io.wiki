@@ -93,6 +93,10 @@ Bob Ross uses a standard 18" by 24" (3:4 ratio):
 * 30" x 40"
 * 36" x 48"
 
+#### Panel/canvas options
+
+* [1/4 in. x 2 ft. x 4 ft. PureBond Mahogany Plywood Project Panel](https://www.homedepot.com/p/203553009) – Formaldehyde-free, patch-free, no toxic fumes, water-resistant, and Home Depot will cut it for you and deliver the panels to your home for free if you order more than $45 worth. You can oil paint directly on the panel without primer!
+
 ## Easels
 
 Note that these are easels and pochade boxes that I’ve found and appreciated:
