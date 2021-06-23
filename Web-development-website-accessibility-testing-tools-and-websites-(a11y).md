@@ -10,9 +10,9 @@
 
 ## Colour Contrast Analyser
 
-> The Colour Contrast Analyser (CCA) helps you determine the legibility of text and the contrast of visual elements, such as graphical controls and visual indicators.
+> Contraste is a simple app for checking the accessibility of text against the Web Content Accessibility Guidelines (WCAG).
 
-- [Marketing page](https://developer.paciellogroup.com/resources/contrastanalyser/)
+- [Marketing page](https://contrasteapp.com/)
 
 ## Web Developer browser extension
 
