@@ -9,6 +9,10 @@
 
 ## TV Series
 
+### How I Met Your Mother
+
+- [S4E2](https://www.imdb.com/title/tt1256181/)
+
 ### Star Trek (original series)
 
 **My advice:** Don’t watch the pilot, as you’ll have to watch this episode again later in the season (The Menagerie: Part 1 and Part II). In fact, the episodes start getting pretty damn good after this two-part episode. If you’re hardcore, it’s probably worth it to watch all episodes (including the pilot episode), because you’ll appreciate the later episodes more. But, if you’re wanting to cut out a lot of bad episodes, then skip ahead.
