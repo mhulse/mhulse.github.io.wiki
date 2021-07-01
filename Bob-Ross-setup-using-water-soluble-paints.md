@@ -1,3 +1,5 @@
+# Read this first: [WATER-MIXABLE OILS: VIBRANT COLOURS, EASY-CLEANUP AND THEY NEEDN’T BE STICKY](https://www.jacksonsart.com/blog/2020/04/21/water-mixable-oils-vibrant-colours-easy-cleanup-and-they-neednt-be-sticky/)
+
 Documenting art supplies, tips and techniques one could use in order to replicate Bob Ross painting style using water soluable oil paints.
 
 ## Tips
