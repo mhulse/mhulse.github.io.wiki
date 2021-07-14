@@ -42,9 +42,7 @@
 - [Symbiosis](https://www.imdb.com/title/tt0708781) (fun meth head alien story)
 - [Skin Of Evil](https://www.imdb.com/title/tt0708776) (episode sucks, but must see as this is Tasha’s last episode as a regular)
 - [Conspiracy](https://www.imdb.com/title/tt0708691) (the most gruesome episode in TNG history)
-
-
-
+- [The Ensigns of Command](https://www.imdb.com/title/tt0708796/)
 
 ### The Office (USA)
 
