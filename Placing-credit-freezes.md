@@ -68,3 +68,14 @@ Phone call ends with "we have placed a freeze; you will receive mail with PIN nu
 **Here’s a tip!** I recommend using a password app, like [1password](https://1password.com/), to store the PINs you created from the above steps. 1password also allows you to store PDFs and other documents and notes. I like to export my emails as PDFs to and save everything related to my credit freeze in my 1password shared family “vault”.
 
 **If you have family members, don’t hesitate to help them freeze their credit as well!** Just make sure they have access to the PINs needed to (temporarily/permanently) un-freeze their credit.
+
+## Placing fraud alert
+
+If you know or suspect you have had your personal identification information stolen, you can visit Experian:
+
+https://www.experian.com/fraud/center.html
+
+Once you submit a temporary fraud alert (1 year), they will:
+
+* Remove your name and address from prescreened offer mailing lists for six months
+* Share your request with the other nationwide consumer credit reporting companies, Equifax and TransUnion, and you should receive confirmation directly from them
