@@ -79,3 +79,9 @@ Once you submit a temporary fraud alert (1 year), they will:
 
 * Remove your name and address from prescreened offer mailing lists for six months
 * Share your request with the other nationwide consumer credit reporting companies, Equifax and TransUnion, and you should receive confirmation directly from them
+
+In case you need it, here is contact info of each agency:
+
+- **Equifax:** [https://www.equifax.com/personal/credit-report-services/] | 800-685-1111
+- **Experian:** [https://www.experian.com/help/] | 888-397-3742
+- **TransUnion:** [https://www.transunion.com/credit-help] | 888-909-8872
