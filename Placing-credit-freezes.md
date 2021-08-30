@@ -82,6 +82,6 @@ Once you submit a temporary fraud alert (1 year), they will:
 
 In case you need it, here is contact info of each agency:
 
-- **Equifax:** [https://www.equifax.com/personal/credit-report-services/] | 800-685-1111
-- **Experian:** [https://www.experian.com/help/] | 888-397-3742
-- **TransUnion:** [https://www.transunion.com/credit-help] | 888-909-8872
+- **Equifax:** https://www.equifax.com/personal/credit-report-services/ | 800-685-1111
+- **Experian:** https://www.experian.com/help/ | 888-397-3742
+- **TransUnion:** https://www.transunion.com/credit-help | 888-909-8872
