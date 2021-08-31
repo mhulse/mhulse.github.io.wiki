@@ -77,7 +77,7 @@ https://www.experian.com/fraud/center.html
 
 Once you submit a temporary fraud alert (1 year), they will:
 
-* Remove your name and address from prescreened offer mailing lists for six months
+* Remove your name and address from prescreened offer mailing lists for six months (see also: [Stop junk (snail) mail! OptOutPrescreen.com](https://github.com/mhulse/mhulse.github.io/wiki/Stop-junk-%28snail%29-mail%21#optoutprescreencom))
 * Share your request with the other nationwide consumer credit reporting companies, Equifax and TransUnion, and you should receive confirmation directly from them
 
 In case you need it, here is contact info of each agency:
