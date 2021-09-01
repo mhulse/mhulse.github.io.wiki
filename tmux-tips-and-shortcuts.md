@@ -31,6 +31,18 @@ mod ? - list shortcuts
 mod r - reload config
 ```
 
+## Split window into 3 stacked panes left, and one large on right
+
+```
+prefix + Ctrl-(dash)
+prefix + Ctrl-(dash)
+prefix + Ctrl-(dash)
+tmux select-layout even-vertical 
+prefix + Shift-(colon) splitw -fh
+```
+
+See: [Super Guide to the split-window tmux Subcommand (and Beyond)](https://gist.github.com/sdondley/b01cc5bb1169c8c83401e438a652b84e#creating-a-new-pane-on-the-left-right-top-or-bottom-of-a-window-with--f--b-and--h-options)
+
 ## Resurrect
 
 https://github.com/tmux-plugins/tpm
