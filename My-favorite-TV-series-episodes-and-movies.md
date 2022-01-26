@@ -6,6 +6,8 @@
 * Uncut Gems
 * Good Time
 * Leaving Las Vegas
+* Barry Lyndon
+* Paper Moon
 
 ## TV Series
 
