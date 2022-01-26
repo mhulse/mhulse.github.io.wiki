@@ -9,6 +9,11 @@
 * Barry Lyndon
 * Paper Moon
 
+Honorable mentions:
+
+* Thunderbolt and Lightfoot
+* The Onion Field
+
 ## TV Series
 
 ### How I Met Your Mother
