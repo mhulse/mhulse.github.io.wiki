@@ -34,6 +34,20 @@ There’s also a project management tab, which makes it easy to open and switch 
 
 ## Tips
 
+F4 contextual über jump to source (found under View menu)
+
+CTRL + H for class hierarchy
+
+COMMAND + SHIFT + A (search for hierarchy)
+
+COMMAND + OPTION + arrow keys (square brackets may work too) to jump back and forth
+
+Hold OPTION to insert cursor in multiple spots
+
+When auto completing, hit TAB rather than ENTER (tab will replace rather than add)
+
+OPTION + ENTER for contextual options based selected context
+
 ### Visual guides
 
 <kbd>Preferences</kbd> + <kbd>Code Style</kbd> + <kbd>General</kbd> > <kbd>Visual Guides</kbd>
