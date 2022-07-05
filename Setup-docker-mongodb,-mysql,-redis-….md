@@ -1,11 +1,13 @@
-```
-$ docker pull mongo
-$ docker pull mysql
-$ docker pull redis
+```zsh
+docker pull mongo
+docker pull mysql
+docker pull redis
 
 # List installed images:
-$ docker images
+docker images
 ```
+
+**Note:** The above is probably not needed if you use `docker-compose` …
 
 Put a foo-docker-compose.yml somewhere on your path:
 
