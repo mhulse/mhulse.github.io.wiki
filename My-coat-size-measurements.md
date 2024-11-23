@@ -3,7 +3,7 @@
 - Chest all the way around 44"
 - Natural waist: 42"
 - Hips: 47.5"
-- Arm length: 32"
+- Arm length: 35"
 
 ## Older
 
