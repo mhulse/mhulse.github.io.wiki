@@ -1,10 +1,11 @@
 ## 2024
 
-Chest all the way around 44"
-Natural waist: 42"
-Hips: 47.5"
-Arm length: 23"-24"
+- Chest all the way around 44"
+- Natural waist: 42"
+- Hips: 47.5"
+- Arm length: 23"-24"
 
+## Older
 
 So, 24" to 25":
 
